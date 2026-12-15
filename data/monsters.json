@@ -1,0 +1,5253 @@
+{
+  "slime": {
+    "name": "Слизень",
+    "icon": "🟢",
+    "level": 1,
+    "hpBase": 5,
+    "stats": {
+      "str": 6,
+      "dex": 6,
+      "con": 12,
+      "int": 2,
+      "wis": 4,
+      "cha": 2
+    },
+    "armor": 0,
+    "desc": "Желеобразный комок. Медлителен, но живуч.",
+    "attacks": [
+      {
+        "name": "Слизистый удар",
+        "weight": 70,
+        "min": 1,
+        "max": 2,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт вязким щупальцем"
+      },
+      {
+        "name": "Кислотный плевок",
+        "weight": 30,
+        "min": 1,
+        "max": 2,
+        "stat": "int",
+        "school": "magic",
+        "text": "плюётся кислотой",
+        "apply": {
+          "effect": "poison",
+          "chance": 30,
+          "turns": 2
+        }
+      }
+    ],
+    "xp": 8,
+    "gold": [
+      0,
+      3
+    ],
+    "loot": [
+      {
+        "item": "slime_gel",
+        "chance": 70,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "healing_herb",
+        "chance": 15
+      },
+      {
+        "item": "small_potion",
+        "chance": 8
+      }
+    ]
+  },
+  "big_slime": {
+    "name": "Большой слизень",
+    "icon": "🟩",
+    "level": 1,
+    "hpBase": 8,
+    "stats": {
+      "str": 8,
+      "dex": 5,
+      "con": 14,
+      "int": 3,
+      "wis": 5,
+      "cha": 2
+    },
+    "armor": 0,
+    "desc": "Разросшийся слизень. Удары ощутимее.",
+    "attacks": [
+      {
+        "name": "Тяжёлый шлепок",
+        "weight": 65,
+        "min": 1,
+        "max": 3,
+        "stat": "str",
+        "school": "physical",
+        "text": "обрушивается всем телом"
+      },
+      {
+        "name": "Кислотный плевок",
+        "weight": 35,
+        "min": 1,
+        "max": 3,
+        "stat": "int",
+        "school": "magic",
+        "text": "плюётся кислотой",
+        "apply": {
+          "effect": "poison",
+          "chance": 45,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 14,
+    "gold": [
+      1,
+      5
+    ],
+    "loot": [
+      {
+        "item": "slime_gel",
+        "chance": 90,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "raw_gem",
+        "chance": 6
+      },
+      {
+        "item": "small_potion",
+        "chance": 12
+      }
+    ]
+  },
+  "goblin": {
+    "name": "Гоблин",
+    "icon": "👺",
+    "level": 1,
+    "hpBase": 6,
+    "stats": {
+      "str": 9,
+      "dex": 12,
+      "con": 9,
+      "int": 6,
+      "wis": 7,
+      "cha": 5
+    },
+    "armor": 0,
+    "desc": "Мелкий, злой и вертлявый.",
+    "attacks": [
+      {
+        "name": "Удар дубинкой",
+        "weight": 65,
+        "min": 1,
+        "max": 3,
+        "stat": "str",
+        "school": "physical",
+        "text": "размахивается дубинкой"
+      },
+      {
+        "name": "Подлый укол",
+        "weight": 35,
+        "min": 1,
+        "max": 2,
+        "stat": "dex",
+        "school": "physical",
+        "text": "колет из-за спины",
+        "apply": {
+          "effect": "bleed",
+          "chance": 30,
+          "turns": 2
+        }
+      }
+    ],
+    "xp": 14,
+    "gold": [
+      2,
+      8
+    ],
+    "loot": [
+      {
+        "item": "goblin_ear",
+        "chance": 60
+      },
+      {
+        "item": "goblin_tooth",
+        "chance": 40
+      },
+      {
+        "item": "small_potion",
+        "chance": 15
+      },
+      {
+        "item": "wooden_club",
+        "chance": 6
+      },
+      {
+        "item": "cloth_scrap",
+        "chance": 30
+      }
+    ]
+  },
+  "goblin_guard": {
+    "name": "Гоблин-стражник",
+    "icon": "🤺",
+    "level": 1,
+    "hpBase": 12,
+    "boss": true,
+    "stats": {
+      "str": 12,
+      "dex": 10,
+      "con": 12,
+      "int": 6,
+      "wis": 8,
+      "cha": 8
+    },
+    "armor": 1,
+    "desc": "Охраняет выход из подземелья. Крупнее и злее остальных.",
+    "attacks": [
+      {
+        "name": "Тяжёлый удар",
+        "weight": 55,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт со всей силы"
+      },
+      {
+        "name": "Ржавый клинок",
+        "weight": 30,
+        "min": 1,
+        "max": 3,
+        "stat": "dex",
+        "school": "physical",
+        "text": "режет ржавым клинком",
+        "apply": {
+          "effect": "bleed",
+          "chance": 40,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Удар щитом",
+        "weight": 15,
+        "min": 1,
+        "max": 2,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт щитом",
+        "apply": {
+          "effect": "weaken",
+          "chance": 60,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 30,
+    "gold": [
+      8,
+      16
+    ],
+    "loot": [
+      {
+        "item": "guard_badge",
+        "chance": 100
+      },
+      {
+        "item": "health_potion",
+        "chance": 35
+      },
+      {
+        "item": "short_sword",
+        "chance": 15
+      },
+      {
+        "item": "leather_armor",
+        "chance": 15
+      },
+      {
+        "item": "emerald_green",
+        "chance": 2
+      }
+    ]
+  },
+  "rat": {
+    "name": "Крыса",
+    "icon": "🐀",
+    "level": 2,
+    "hpBase": 6,
+    "stats": {
+      "str": 7,
+      "dex": 11,
+      "con": 6,
+      "int": 3,
+      "wis": 5,
+      "cha": 4
+    },
+    "armor": 0,
+    "desc": "Мелкая, наглая и голодная.",
+    "attacks": [
+      {
+        "name": "Укус",
+        "weight": 75,
+        "min": 1,
+        "max": 2,
+        "stat": "dex",
+        "school": "physical",
+        "text": "кусает за ногу"
+      },
+      {
+        "name": "Заразный укус",
+        "weight": 25,
+        "min": 1,
+        "max": 1,
+        "stat": "dex",
+        "school": "physical",
+        "text": "кусает грязными зубами",
+        "apply": {
+          "effect": "disease",
+          "chance": 25,
+          "turns": 4
+        }
+      }
+    ],
+    "xp": 3,
+    "gold": [
+      2,
+      3
+    ],
+    "loot": [
+      {
+        "item": "rat_tail",
+        "chance": 50
+      },
+      {
+        "item": "rat_fur",
+        "chance": 35
+      },
+      {
+        "item": "bread",
+        "chance": 8
+      },
+      {
+        "item": "small_potion",
+        "chance": 6
+      }
+    ]
+  },
+  "giant_rat": {
+    "name": "Гигантская крыса",
+    "icon": "🐀",
+    "level": 3,
+    "hpBase": 5,
+    "stats": {
+      "str": 11,
+      "dex": 12,
+      "con": 10,
+      "int": 4,
+      "wis": 9,
+      "cha": 7
+    },
+    "armor": 0,
+    "desc": "Размером с собаку.",
+    "attacks": [
+      {
+        "name": "Рваный укус",
+        "weight": 70,
+        "min": 2,
+        "max": 3,
+        "stat": "str",
+        "school": "physical",
+        "text": "рвёт плоть",
+        "apply": {
+          "effect": "bleed",
+          "chance": 30,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Бросок",
+        "weight": 30,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "прыгает на грудь"
+      }
+    ],
+    "xp": 6,
+    "gold": [
+      2,
+      6
+    ],
+    "loot": [
+      {
+        "item": "rat_fur",
+        "chance": 60,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "rat_tail",
+        "chance": 40
+      },
+      {
+        "item": "small_potion",
+        "chance": 10
+      },
+      {
+        "item": "rat_hide",
+        "chance": 3
+      }
+    ]
+  },
+  "plague_rat": {
+    "name": "Чумная крыса",
+    "icon": "🐀",
+    "level": 3,
+    "hpBase": 6,
+    "stats": {
+      "str": 9,
+      "dex": 14,
+      "con": 8,
+      "int": 7,
+      "wis": 10,
+      "cha": 8
+    },
+    "armor": 0,
+    "desc": "Шерсть клочьями, глаза мутные.",
+    "attacks": [
+      {
+        "name": "Чумной укус",
+        "weight": 65,
+        "min": 1,
+        "max": 1,
+        "stat": "dex",
+        "school": "physical",
+        "text": "кусает",
+        "apply": {
+          "effect": "disease",
+          "chance": 50,
+          "turns": 5
+        }
+      },
+      {
+        "name": "Царапина",
+        "weight": 35,
+        "min": 1,
+        "max": 1,
+        "stat": "dex",
+        "school": "physical",
+        "text": "царапает когтями"
+      }
+    ],
+    "xp": 6,
+    "gold": [
+      2,
+      6
+    ],
+    "loot": [
+      {
+        "item": "plague_vial",
+        "chance": 40
+      },
+      {
+        "item": "rat_tail",
+        "chance": 50
+      },
+      {
+        "item": "antidote",
+        "chance": 10
+      }
+    ],
+    "mods": {
+      "evasion": 2
+    }
+  },
+  "rat_king": {
+    "name": "Крысиный король",
+    "icon": "👑",
+    "level": 4,
+    "hpBase": 18,
+    "stats": {
+      "str": 13,
+      "dex": 10,
+      "con": 12,
+      "int": 10,
+      "wis": 11,
+      "cha": 12
+    },
+    "armor": 0,
+    "desc": "Сросшиеся хвостами крысы с короной на голове.",
+    "attacks": [
+      {
+        "name": "Грызня",
+        "weight": 50,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "рвёт со всех сторон",
+        "apply": {
+          "effect": "bleed",
+          "chance": 35,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Удар хвостами",
+        "weight": 30,
+        "min": 1,
+        "max": 3,
+        "stat": "str",
+        "school": "physical",
+        "text": "хлещет хвостами",
+        "apply": {
+          "effect": "weaken",
+          "chance": 50,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Королевская чума",
+        "weight": 20,
+        "min": 2,
+        "max": 4,
+        "stat": "dex",
+        "school": "physical",
+        "text": "кусает заражёнными зубами",
+        "apply": {
+          "effect": "disease",
+          "chance": 70,
+          "turns": 5
+        }
+      }
+    ],
+    "xp": 38,
+    "gold": [
+      8,
+      26
+    ],
+    "loot": [
+      {
+        "item": "rat_crown",
+        "chance": 100
+      },
+      {
+        "item": "rat_fang_dagger",
+        "chance": 12
+      },
+      {
+        "item": "rat_hide",
+        "chance": 12
+      },
+      {
+        "item": "health_potion",
+        "chance": 40
+      },
+      {
+        "item": "plague_vial",
+        "chance": 60,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "dungeon_key",
+        "chance": 25
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 15
+    }
+  },
+  "goblin_miner": {
+    "name": "Гоблин-шахтёр",
+    "icon": "⛏️",
+    "level": 3,
+    "hpBase": 6,
+    "stats": {
+      "str": 14,
+      "dex": 7,
+      "con": 11,
+      "int": 5,
+      "wis": 7,
+      "cha": 7
+    },
+    "armor": 0,
+    "desc": "С киркой наперевес.",
+    "attacks": [
+      {
+        "name": "Удар киркой",
+        "weight": 70,
+        "min": 1,
+        "max": 2,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт киркой"
+      },
+      {
+        "name": "Бросок камня",
+        "weight": 30,
+        "min": 4,
+        "max": 5,
+        "stat": "dex",
+        "school": "physical",
+        "text": "швыряет камень"
+      }
+    ],
+    "xp": 6,
+    "gold": [
+      2,
+      6
+    ],
+    "loot": [
+      {
+        "item": "copper_ore",
+        "chance": 55,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "tin_ore",
+        "chance": 25
+      },
+      {
+        "item": "coal",
+        "chance": 30
+      },
+      {
+        "item": "rusty_pickaxe",
+        "chance": 8
+      },
+      {
+        "item": "goblin_ear",
+        "chance": 40
+      },
+      {
+        "item": "small_potion",
+        "chance": 10
+      },
+      {
+        "item": "hearty_stew",
+        "chance": 6
+      }
+    ]
+  },
+  "goblin_archer": {
+    "name": "Гоблин-лучник",
+    "icon": "🏹",
+    "level": 3,
+    "hpBase": 5,
+    "stats": {
+      "str": 9,
+      "dex": 14,
+      "con": 8,
+      "int": 7,
+      "wis": 10,
+      "cha": 8
+    },
+    "armor": 0,
+    "desc": "Стреляет из тёмных ниш.",
+    "attacks": [
+      {
+        "name": "Выстрел",
+        "weight": 65,
+        "min": 1,
+        "max": 1,
+        "stat": "dex",
+        "school": "physical",
+        "text": "пускает стрелу"
+      },
+      {
+        "name": "Отравленная стрела",
+        "weight": 35,
+        "min": 1,
+        "max": 1,
+        "stat": "dex",
+        "school": "physical",
+        "text": "стреляет отравленной стрелой",
+        "apply": {
+          "effect": "poison",
+          "chance": 40,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 6,
+    "gold": [
+      2,
+      6
+    ],
+    "loot": [
+      {
+        "item": "goblin_tooth",
+        "chance": 40
+      },
+      {
+        "item": "cloth_scrap",
+        "chance": 30
+      },
+      {
+        "item": "hunting_bow",
+        "chance": 3
+      },
+      {
+        "item": "small_potion",
+        "chance": 10
+      },
+      {
+        "item": "fire_flask",
+        "chance": 5
+      }
+    ]
+  },
+  "goblin_shaman": {
+    "name": "Гоблин-шаман",
+    "icon": "🔮",
+    "level": 4,
+    "hpBase": 6,
+    "stats": {
+      "str": 6,
+      "dex": 9,
+      "con": 7,
+      "int": 14,
+      "wis": 12,
+      "cha": 10
+    },
+    "armor": 0,
+    "desc": "Бормочет проклятия над костями.",
+    "attacks": [
+      {
+        "name": "Тёмный снаряд",
+        "weight": 60,
+        "min": 1,
+        "max": 2,
+        "stat": "int",
+        "school": "magic",
+        "text": "швыряет тёмный сгусток"
+      },
+      {
+        "name": "Сглаз",
+        "weight": 40,
+        "min": 1,
+        "max": 1,
+        "stat": "int",
+        "school": "magic",
+        "text": "шепчет проклятие",
+        "apply": {
+          "effect": "curse",
+          "chance": 60,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 9,
+    "gold": [
+      2,
+      7
+    ],
+    "loot": [
+      {
+        "item": "goblin_totem",
+        "chance": 25
+      },
+      {
+        "item": "mana_shard",
+        "chance": 20
+      },
+      {
+        "item": "small_mana",
+        "chance": 15
+      },
+      {
+        "item": "goblin_ear",
+        "chance": 40
+      }
+    ]
+  },
+  "goblin_brute": {
+    "name": "Гоблин-громила",
+    "icon": "👹",
+    "level": 4,
+    "hpBase": 6,
+    "stats": {
+      "str": 12,
+      "dex": 6,
+      "con": 14,
+      "int": 5,
+      "wis": 9,
+      "cha": 8
+    },
+    "armor": 1,
+    "desc": "Огромный даже для гоблина.",
+    "attacks": [
+      {
+        "name": "Дробящий удар",
+        "weight": 70,
+        "min": 1,
+        "max": 2,
+        "stat": "str",
+        "school": "physical",
+        "text": "обрушивает кулак"
+      },
+      {
+        "name": "Топот",
+        "weight": 30,
+        "min": 1,
+        "max": 1,
+        "stat": "str",
+        "school": "physical",
+        "text": "топчет ногами",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 45,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 9,
+    "gold": [
+      2,
+      7
+    ],
+    "loot": [
+      {
+        "item": "goblin_dagger_scrap",
+        "chance": 50
+      },
+      {
+        "item": "iron_ore",
+        "chance": 30
+      },
+      {
+        "item": "goblin_cleaver",
+        "chance": 6
+      },
+      {
+        "item": "goblin_mail",
+        "chance": 4
+      },
+      {
+        "item": "health_potion",
+        "chance": 12
+      },
+      {
+        "item": "smith_hammer",
+        "chance": 5
+      }
+    ],
+    "boss": true
+  },
+  "goblin_chief": {
+    "name": "Вожак Гроук",
+    "icon": "👑",
+    "level": 5,
+    "hpBase": 16,
+    "stats": {
+      "str": 13,
+      "dex": 10,
+      "con": 12,
+      "int": 10,
+      "wis": 11,
+      "cha": 12
+    },
+    "armor": 1,
+    "desc": "Вожак шахтёров. Его боятся даже свои.",
+    "attacks": [
+      {
+        "name": "Удар кувалдой",
+        "weight": 45,
+        "min": 3,
+        "max": 5,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт кувалдой"
+      },
+      {
+        "name": "Подлый удар",
+        "weight": 30,
+        "min": 3,
+        "max": 5,
+        "stat": "dex",
+        "school": "physical",
+        "text": "бьёт в спину",
+        "apply": {
+          "effect": "bleed",
+          "chance": 45,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Боевой клич",
+        "weight": 25,
+        "min": 1,
+        "max": 3,
+        "stat": "str",
+        "school": "physical",
+        "text": "орёт в лицо",
+        "apply": {
+          "effect": "weaken",
+          "chance": 65,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 45,
+    "gold": [
+      10,
+      32
+    ],
+    "loot": [
+      {
+        "item": "goblin_cleaver",
+        "chance": 25
+      },
+      {
+        "item": "goblin_mail",
+        "chance": 18
+      },
+      {
+        "item": "iron_pickaxe",
+        "chance": 12
+      },
+      {
+        "item": "iron_ore",
+        "chance": 80,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "health_potion",
+        "chance": 50
+      },
+      {
+        "item": "goblin_totem",
+        "chance": 40
+      },
+      {
+        "item": "steel_pickaxe",
+        "chance": 6
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 15
+    }
+  },
+  "skeleton": {
+    "name": "Скелет",
+    "icon": "💀",
+    "level": 5,
+    "hpBase": 14,
+    "stats": {
+      "str": 11,
+      "dex": 8,
+      "con": 11,
+      "int": 6,
+      "wis": 7,
+      "cha": 13
+    },
+    "armor": 0,
+    "desc": "Гремящие кости.",
+    "attacks": [
+      {
+        "name": "Ржавый меч",
+        "weight": 65,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "рубит ржавым мечом"
+      },
+      {
+        "name": "Удар костью",
+        "weight": 35,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт костью"
+      }
+    ],
+    "xp": 9,
+    "gold": [
+      3,
+      9
+    ],
+    "loot": [
+      {
+        "item": "bone",
+        "chance": 60,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "grave_dust",
+        "chance": 20
+      },
+      {
+        "item": "bone_club",
+        "chance": 4
+      },
+      {
+        "item": "small_potion",
+        "chance": 8
+      },
+      {
+        "item": "old_medallion",
+        "chance": 2
+      }
+    ]
+  },
+  "zombie": {
+    "name": "Зомби",
+    "icon": "🧟",
+    "level": 5,
+    "hpBase": 19,
+    "stats": {
+      "str": 12,
+      "dex": 6,
+      "con": 14,
+      "int": 5,
+      "wis": 9,
+      "cha": 8
+    },
+    "armor": 0,
+    "desc": "Медленный, но терпеливый.",
+    "attacks": [
+      {
+        "name": "Тяжёлый удар",
+        "weight": 60,
+        "min": 1,
+        "max": 3,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт тяжёлой рукой"
+      },
+      {
+        "name": "Заразное касание",
+        "weight": 40,
+        "min": 1,
+        "max": 1,
+        "stat": "str",
+        "school": "physical",
+        "text": "хватает гнилыми руками",
+        "apply": {
+          "effect": "disease",
+          "chance": 55,
+          "turns": 5
+        }
+      }
+    ],
+    "xp": 11,
+    "gold": [
+      3,
+      9
+    ],
+    "loot": [
+      {
+        "item": "rotten_flesh",
+        "chance": 70
+      },
+      {
+        "item": "bone",
+        "chance": 30
+      },
+      {
+        "item": "antidote",
+        "chance": 10
+      },
+      {
+        "item": "grave_dust",
+        "chance": 15
+      },
+      {
+        "item": "stamina_tonic",
+        "chance": 6
+      }
+    ],
+    "mods": {
+      "evasion": -3
+    }
+  },
+  "ghost": {
+    "name": "Привидение",
+    "icon": "👻",
+    "level": 6,
+    "hpBase": 10,
+    "stats": {
+      "str": 10,
+      "dex": 15,
+      "con": 9,
+      "int": 14,
+      "wis": 11,
+      "cha": 14
+    },
+    "armor": 0,
+    "desc": "Проходит сквозь стены.",
+    "attacks": [
+      {
+        "name": "Ледяное касание",
+        "weight": 60,
+        "min": 1,
+        "max": 3,
+        "stat": "int",
+        "school": "magic",
+        "text": "касается ледяной рукой"
+      },
+      {
+        "name": "Стон проклятого",
+        "weight": 40,
+        "min": 1,
+        "max": 2,
+        "stat": "int",
+        "school": "magic",
+        "text": "издаёт стон",
+        "apply": {
+          "effect": "curse",
+          "chance": 60,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 10,
+    "gold": [
+      4,
+      10
+    ],
+    "loot": [
+      {
+        "item": "ectoplasm",
+        "chance": 45
+      },
+      {
+        "item": "grave_dust",
+        "chance": 25
+      },
+      {
+        "item": "wraith_cloak",
+        "chance": 3
+      },
+      {
+        "item": "mana_shard",
+        "chance": 20
+      }
+    ],
+    "mods": {
+      "evasion": 20,
+      "resist": 10
+    }
+  },
+  "bone_archer": {
+    "name": "Костяной лучник",
+    "icon": "🏹",
+    "level": 5,
+    "hpBase": 10,
+    "stats": {
+      "str": 9,
+      "dex": 14,
+      "con": 8,
+      "int": 7,
+      "wis": 10,
+      "cha": 8
+    },
+    "armor": 0,
+    "desc": "Стреляет без промаха?",
+    "attacks": [
+      {
+        "name": "Костяная стрела",
+        "weight": 70,
+        "min": 1,
+        "max": 2,
+        "stat": "dex",
+        "school": "physical",
+        "text": "пускает стрелу"
+      },
+      {
+        "name": "Обломок кости",
+        "weight": 30,
+        "min": 1,
+        "max": 1,
+        "stat": "dex",
+        "school": "physical",
+        "text": "швыряет осколок",
+        "apply": {
+          "effect": "bleed",
+          "chance": 35,
+          "turns": 2
+        }
+      }
+    ],
+    "xp": 9,
+    "gold": [
+      3,
+      9
+    ],
+    "loot": [
+      {
+        "item": "bone",
+        "chance": 60,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "hunting_bow",
+        "chance": 4
+      },
+      {
+        "item": "skeleton_key",
+        "chance": 6
+      }
+    ]
+  },
+  "dark_acolyte": {
+    "name": "Тёмный послушник",
+    "icon": "🕯️",
+    "level": 6,
+    "hpBase": 10,
+    "stats": {
+      "str": 7,
+      "dex": 10,
+      "con": 8,
+      "int": 15,
+      "wis": 13,
+      "cha": 11
+    },
+    "armor": 0,
+    "desc": "Приносит мертвецам жертвы.",
+    "attacks": [
+      {
+        "name": "Тёмная вспышка",
+        "weight": 55,
+        "min": 1,
+        "max": 3,
+        "stat": "int",
+        "school": "magic",
+        "text": "выпускает тёмную энергию"
+      },
+      {
+        "name": "Печать слабости",
+        "weight": 45,
+        "min": 1,
+        "max": 2,
+        "stat": "int",
+        "school": "magic",
+        "text": "чертит печать",
+        "apply": {
+          "effect": "weaken",
+          "chance": 65,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 11,
+    "gold": [
+      4,
+      10
+    ],
+    "loot": [
+      {
+        "item": "grave_dust",
+        "chance": 40
+      },
+      {
+        "item": "mana_shard",
+        "chance": 35
+      },
+      {
+        "item": "holy_water",
+        "chance": 8
+      },
+      {
+        "item": "mana_potion",
+        "chance": 10
+      }
+    ],
+    "boss": true
+  },
+  "mordrik": {
+    "name": "Рыцарь-скелет Мордрик",
+    "icon": "⚔️",
+    "level": 7,
+    "hpBase": 43,
+    "stats": {
+      "str": 14,
+      "dex": 11,
+      "con": 13,
+      "int": 11,
+      "wis": 12,
+      "cha": 13
+    },
+    "armor": 0,
+    "desc": "Проклятый страж склепа.",
+    "attacks": [
+      {
+        "name": "Рубящий удар",
+        "weight": 45,
+        "min": 2,
+        "max": 5,
+        "stat": "str",
+        "school": "physical",
+        "text": "рубит чёрным мечом"
+      },
+      {
+        "name": "Удар щитом",
+        "weight": 25,
+        "min": 1,
+        "max": 3,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт щитом",
+        "apply": {
+          "effect": "stun",
+          "chance": 30,
+          "turns": 1
+        }
+      },
+      {
+        "name": "Проклятие павших",
+        "weight": 30,
+        "min": 3,
+        "max": 5,
+        "stat": "int",
+        "school": "magic",
+        "text": "шепчет заклятие",
+        "apply": {
+          "effect": "curse",
+          "chance": 70,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 58,
+    "gold": [
+      14,
+      45
+    ],
+    "loot": [
+      {
+        "item": "knight_blade",
+        "chance": 18
+      },
+      {
+        "item": "bone_armor",
+        "chance": 22
+      },
+      {
+        "item": "skeleton_key",
+        "chance": 60
+      },
+      {
+        "item": "grave_dust",
+        "chance": 90,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "health_potion",
+        "chance": 60
+      },
+      {
+        "item": "mana_potion",
+        "chance": 30
+      },
+      {
+        "item": "wraith_cloak",
+        "chance": 10
+      },
+      {
+        "item": "acid_flask",
+        "chance": 10
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "armor": 2
+    }
+  },
+  "spiderling": {
+    "name": "Паучонок",
+    "icon": "🕷️",
+    "level": 5,
+    "hpBase": 11,
+    "stats": {
+      "str": 8,
+      "dex": 12,
+      "con": 7,
+      "int": 4,
+      "wis": 6,
+      "cha": 5
+    },
+    "armor": 0,
+    "desc": "Мелкие, но их много.",
+    "attacks": [
+      {
+        "name": "Укус",
+        "weight": 70,
+        "min": 1,
+        "max": 2,
+        "stat": "dex",
+        "school": "physical",
+        "text": "кусает",
+        "apply": {
+          "effect": "poison",
+          "chance": 25,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Паутина",
+        "weight": 30,
+        "min": 1,
+        "max": 1,
+        "stat": "dex",
+        "school": "physical",
+        "text": "плюёт паутиной",
+        "apply": {
+          "effect": "slow",
+          "chance": 50,
+          "turns": 2
+        }
+      }
+    ],
+    "xp": 5,
+    "gold": [
+      3,
+      9
+    ],
+    "loot": [
+      {
+        "item": "spider_eye",
+        "chance": 40
+      },
+      {
+        "item": "spider_silk_roll",
+        "chance": 30
+      },
+      {
+        "item": "spider_venom",
+        "chance": 10
+      }
+    ]
+  },
+  "cave_spider": {
+    "name": "Пещерный паук",
+    "icon": "🕷️",
+    "level": 6,
+    "hpBase": 15,
+    "stats": {
+      "str": 10,
+      "dex": 15,
+      "con": 9,
+      "int": 8,
+      "wis": 11,
+      "cha": 9
+    },
+    "armor": 0,
+    "desc": "Охотится из засады.",
+    "attacks": [
+      {
+        "name": "Ядовитый укус",
+        "weight": 65,
+        "min": 1,
+        "max": 3,
+        "stat": "dex",
+        "school": "physical",
+        "text": "вонзает жвалы",
+        "apply": {
+          "effect": "poison",
+          "chance": 55,
+          "turns": 4
+        }
+      },
+      {
+        "name": "Бросок",
+        "weight": 35,
+        "min": 1,
+        "max": 3,
+        "stat": "dex",
+        "school": "physical",
+        "text": "прыгает на добычу"
+      }
+    ],
+    "xp": 10,
+    "gold": [
+      4,
+      10
+    ],
+    "loot": [
+      {
+        "item": "spider_venom",
+        "chance": 35
+      },
+      {
+        "item": "spider_eye",
+        "chance": 45
+      },
+      {
+        "item": "spider_silk_roll",
+        "chance": 40
+      },
+      {
+        "item": "spider_fang",
+        "chance": 3
+      },
+      {
+        "item": "smoke_bomb",
+        "chance": 6
+      }
+    ]
+  },
+  "web_weaver": {
+    "name": "Ткач паутины",
+    "icon": "🕸️",
+    "level": 7,
+    "hpBase": 15,
+    "stats": {
+      "str": 7,
+      "dex": 10,
+      "con": 8,
+      "int": 15,
+      "wis": 13,
+      "cha": 11
+    },
+    "armor": 0,
+    "desc": "Плетёт ловушки.",
+    "attacks": [
+      {
+        "name": "Липкий сгусток",
+        "weight": 55,
+        "min": 1,
+        "max": 3,
+        "stat": "int",
+        "school": "magic",
+        "text": "бросает липкий сгусток",
+        "apply": {
+          "effect": "slow",
+          "chance": 75,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Шёлковая петля",
+        "weight": 45,
+        "min": 3,
+        "max": 5,
+        "stat": "dex",
+        "school": "physical",
+        "text": "душит нитью",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 50,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 13,
+    "gold": [
+      5,
+      12
+    ],
+    "loot": [
+      {
+        "item": "spider_silk_roll",
+        "chance": 60,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "spider_silk",
+        "chance": 6
+      },
+      {
+        "item": "mana_shard",
+        "chance": 20
+      }
+    ]
+  },
+  "giant_spider": {
+    "name": "Гигантский паук",
+    "icon": "🕷️",
+    "level": 7,
+    "hpBase": 23,
+    "stats": {
+      "str": 15,
+      "dex": 8,
+      "con": 12,
+      "int": 6,
+      "wis": 8,
+      "cha": 8
+    },
+    "armor": 1,
+    "desc": "Размером с телегу.",
+    "attacks": [
+      {
+        "name": "Мощный укус",
+        "weight": 55,
+        "min": 2,
+        "max": 5,
+        "stat": "str",
+        "school": "physical",
+        "text": "вгрызается",
+        "apply": {
+          "effect": "poison",
+          "chance": 60,
+          "turns": 4
+        }
+      },
+      {
+        "name": "Удар лапой",
+        "weight": 45,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт лапой",
+        "apply": {
+          "effect": "bleed",
+          "chance": 30,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 12,
+    "gold": [
+      5,
+      12
+    ],
+    "loot": [
+      {
+        "item": "spider_venom",
+        "chance": 50
+      },
+      {
+        "item": "spider_eye",
+        "chance": 60,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "spider_fang",
+        "chance": 8
+      },
+      {
+        "item": "health_potion",
+        "chance": 15
+      },
+      {
+        "item": "trip_wire",
+        "chance": 10
+      }
+    ],
+    "boss": true
+  },
+  "spider_queen": {
+    "name": "Королева пауков Арахна",
+    "icon": "👸",
+    "level": 8,
+    "hpBase": 64,
+    "stats": {
+      "str": 14,
+      "dex": 11,
+      "con": 13,
+      "int": 11,
+      "wis": 12,
+      "cha": 13
+    },
+    "armor": 0,
+    "desc": "Мать гнезда. Яд её смертелен.",
+    "attacks": [
+      {
+        "name": "Королевский укус",
+        "weight": 40,
+        "min": 5,
+        "max": 8,
+        "stat": "dex",
+        "school": "physical",
+        "text": "вонзает жвалы",
+        "apply": {
+          "effect": "poison",
+          "chance": 75,
+          "turns": 5
+        }
+      },
+      {
+        "name": "Шёлковый кокон",
+        "weight": 30,
+        "min": 4,
+        "max": 6,
+        "stat": "dex",
+        "school": "physical",
+        "text": "оплетает",
+        "apply": {
+          "effect": "slow",
+          "chance": 80,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Удар лапами",
+        "weight": 30,
+        "min": 3,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт передними лапами",
+        "apply": {
+          "effect": "bleed",
+          "chance": 40,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 65,
+    "gold": [
+      16,
+      51
+    ],
+    "loot": [
+      {
+        "item": "spider_fang",
+        "chance": 30
+      },
+      {
+        "item": "spider_silk",
+        "chance": 28
+      },
+      {
+        "item": "spider_venom",
+        "chance": 90,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "spider_silk_roll",
+        "chance": 80,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "superior_potion",
+        "chance": 20
+      },
+      {
+        "item": "health_potion",
+        "chance": 60
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 20,
+      "evasion": 3
+    }
+  },
+  "bog_frog": {
+    "name": "Болотная жаба",
+    "icon": "🐸",
+    "level": 6,
+    "hpBase": 17,
+    "stats": {
+      "str": 12,
+      "dex": 13,
+      "con": 11,
+      "int": 5,
+      "wis": 10,
+      "cha": 8
+    },
+    "armor": 0,
+    "desc": "Скачет и плюётся.",
+    "attacks": [
+      {
+        "name": "Липкий язык",
+        "weight": 60,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "хлещет языком"
+      },
+      {
+        "name": "Ядовитая слизь",
+        "weight": 40,
+        "min": 5,
+        "max": 7,
+        "stat": "int",
+        "school": "magic",
+        "text": "плюёт ядом",
+        "apply": {
+          "effect": "poison",
+          "chance": 50,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 10,
+    "gold": [
+      4,
+      10
+    ],
+    "loot": [
+      {
+        "item": "frog_leg",
+        "chance": 60,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "swamp_herb",
+        "chance": 30
+      },
+      {
+        "item": "minnow",
+        "chance": 20
+      },
+      {
+        "item": "cave_eel",
+        "chance": 6
+      },
+      {
+        "item": "red_mushroom",
+        "chance": 20
+      },
+      {
+        "item": "wooden_rod",
+        "chance": 3
+      }
+    ]
+  },
+  "leech": {
+    "name": "Гигантская пиявка",
+    "icon": "🪱",
+    "level": 7,
+    "hpBase": 10,
+    "stats": {
+      "str": 9,
+      "dex": 13,
+      "con": 8,
+      "int": 5,
+      "wis": 7,
+      "cha": 6
+    },
+    "armor": 0,
+    "desc": "Присасывается и пьёт.",
+    "attacks": [
+      {
+        "name": "Присоска",
+        "weight": 100,
+        "min": 3,
+        "max": 5,
+        "stat": "con",
+        "school": "physical",
+        "text": "присасывается",
+        "apply": {
+          "effect": "bleed",
+          "chance": 40,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 7,
+    "gold": [
+      5,
+      12
+    ],
+    "loot": [
+      {
+        "item": "leech_gland",
+        "chance": 50
+      },
+      {
+        "item": "swamp_herb",
+        "chance": 20
+      }
+    ],
+    "mods": {
+      "lifesteal": 25
+    }
+  },
+  "swamp_witch": {
+    "name": "Болотная ведьма",
+    "icon": "🧙",
+    "level": 8,
+    "hpBase": 15,
+    "stats": {
+      "str": 7,
+      "dex": 10,
+      "con": 8,
+      "int": 15,
+      "wis": 13,
+      "cha": 11
+    },
+    "armor": 0,
+    "desc": "Варит зелья из гнили.",
+    "attacks": [
+      {
+        "name": "Гнилая вспышка",
+        "weight": 50,
+        "min": 2,
+        "max": 5,
+        "stat": "int",
+        "school": "magic",
+        "text": "швыряет гнилой сгусток",
+        "apply": {
+          "effect": "disease",
+          "chance": 40,
+          "turns": 5
+        }
+      },
+      {
+        "name": "Сглаз",
+        "weight": 30,
+        "min": 1,
+        "max": 3,
+        "stat": "int",
+        "school": "magic",
+        "text": "сглазивает",
+        "apply": {
+          "effect": "curse",
+          "chance": 65,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Ядовитое зелье",
+        "weight": 20,
+        "min": 2,
+        "max": 4,
+        "stat": "int",
+        "school": "magic",
+        "text": "бросает зелье",
+        "apply": {
+          "effect": "poison",
+          "chance": 70,
+          "turns": 4
+        }
+      }
+    ],
+    "xp": 14,
+    "gold": [
+      5,
+      14
+    ],
+    "loot": [
+      {
+        "item": "witch_eye",
+        "chance": 25
+      },
+      {
+        "item": "swamp_herb",
+        "chance": 50,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "moonflower",
+        "chance": 8
+      },
+      {
+        "item": "mana_potion",
+        "chance": 15
+      },
+      {
+        "item": "antidote",
+        "chance": 20
+      },
+      {
+        "item": "alchemy_kit",
+        "chance": 6
+      }
+    ],
+    "boss": true
+  },
+  "mud_brute": {
+    "name": "Грязевой великан",
+    "icon": "🪨",
+    "level": 8,
+    "hpBase": 38,
+    "stats": {
+      "str": 13,
+      "dex": 7,
+      "con": 15,
+      "int": 6,
+      "wis": 10,
+      "cha": 9
+    },
+    "armor": 2,
+    "desc": "Слеплен из ила и злобы.",
+    "attacks": [
+      {
+        "name": "Грязевой кулак",
+        "weight": 65,
+        "min": 2,
+        "max": 5,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт грязным кулаком"
+      },
+      {
+        "name": "Засасывающий удар",
+        "weight": 35,
+        "min": 1,
+        "max": 3,
+        "stat": "str",
+        "school": "physical",
+        "text": "топит в грязи",
+        "apply": {
+          "effect": "slow",
+          "chance": 55,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 16,
+    "gold": [
+      5,
+      14
+    ],
+    "loot": [
+      {
+        "item": "swamp_herb",
+        "chance": 40
+      },
+      {
+        "item": "iron_ore",
+        "chance": 20
+      },
+      {
+        "item": "swamp_leather",
+        "chance": 4
+      },
+      {
+        "item": "health_potion",
+        "chance": 12
+      }
+    ]
+  },
+  "bog_hydra": {
+    "name": "Болотная гидра",
+    "icon": "🐍",
+    "level": 9,
+    "hpBase": 70,
+    "stats": {
+      "str": 14,
+      "dex": 11,
+      "con": 13,
+      "int": 11,
+      "wis": 12,
+      "cha": 13
+    },
+    "armor": 1,
+    "desc": "Три головы и безумный аппетит.",
+    "attacks": [
+      {
+        "name": "Укус средней головы",
+        "weight": 40,
+        "min": 3,
+        "max": 7,
+        "stat": "str",
+        "school": "physical",
+        "text": "вгрызается",
+        "apply": {
+          "effect": "poison",
+          "chance": 55,
+          "turns": 4
+        }
+      },
+      {
+        "name": "Плевок кислотой",
+        "weight": 30,
+        "min": 4,
+        "max": 7,
+        "stat": "int",
+        "school": "magic",
+        "text": "плюёт кислотой",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 60,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Хлёст хвоста",
+        "weight": 30,
+        "min": 2,
+        "max": 5,
+        "stat": "str",
+        "school": "physical",
+        "text": "хлещет хвостом",
+        "apply": {
+          "effect": "bleed",
+          "chance": 30,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 72,
+    "gold": [
+      18,
+      58
+    ],
+    "loot": [
+      {
+        "item": "hydra_scale",
+        "chance": 100,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "swamp_trident",
+        "chance": 22
+      },
+      {
+        "item": "swamp_leather",
+        "chance": 22
+      },
+      {
+        "item": "swamp_herb",
+        "chance": 90,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "antidote",
+        "chance": 50
+      },
+      {
+        "item": "glow_fish",
+        "chance": 10
+      },
+      {
+        "item": "great_potion",
+        "chance": 25
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 25
+    }
+  },
+  "frost_wolf": {
+    "name": "Ледяной волк",
+    "icon": "🐺",
+    "level": 9,
+    "hpBase": 12,
+    "stats": {
+      "str": 12,
+      "dex": 13,
+      "con": 11,
+      "int": 5,
+      "wis": 10,
+      "cha": 8
+    },
+    "armor": 0,
+    "desc": "Охотится стаей.",
+    "attacks": [
+      {
+        "name": "Укус",
+        "weight": 60,
+        "min": 3,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "кусает",
+        "apply": {
+          "effect": "bleed",
+          "chance": 30,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Ледяное дыхание",
+        "weight": 40,
+        "min": 7,
+        "max": 9,
+        "stat": "int",
+        "school": "magic",
+        "text": "выдыхает холод",
+        "apply": {
+          "effect": "frost",
+          "chance": 45,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 14,
+    "gold": [
+      6,
+      16
+    ],
+    "loot": [
+      {
+        "item": "wolf_pelt",
+        "chance": 60
+      },
+      {
+        "item": "bone",
+        "chance": 30
+      },
+      {
+        "item": "frost_crystal",
+        "chance": 8
+      },
+      {
+        "item": "fish_stew",
+        "chance": 3
+      }
+    ],
+    "mods": {
+      "extraTurn": 15
+    }
+  },
+  "ice_wraith": {
+    "name": "Ледяной призрак",
+    "icon": "👻",
+    "level": 10,
+    "hpBase": 10,
+    "stats": {
+      "str": 10,
+      "dex": 15,
+      "con": 9,
+      "int": 15,
+      "wis": 11,
+      "cha": 14
+    },
+    "armor": 0,
+    "desc": "Дрожь пробирает до костей.",
+    "attacks": [
+      {
+        "name": "Морозный удар",
+        "weight": 60,
+        "min": 3,
+        "max": 6,
+        "stat": "int",
+        "school": "magic",
+        "text": "касается морозом",
+        "apply": {
+          "effect": "frost",
+          "chance": 50,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Стон вьюги",
+        "weight": 40,
+        "min": 1,
+        "max": 3,
+        "stat": "int",
+        "school": "magic",
+        "text": "стонет",
+        "apply": {
+          "effect": "curse",
+          "chance": 50,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 16,
+    "gold": [
+      6,
+      18
+    ],
+    "loot": [
+      {
+        "item": "frost_crystal",
+        "chance": 30
+      },
+      {
+        "item": "ectoplasm",
+        "chance": 40
+      },
+      {
+        "item": "mana_shard",
+        "chance": 30
+      },
+      {
+        "item": "ward_elixir",
+        "chance": 4
+      }
+    ],
+    "mods": {
+      "evasion": 15,
+      "resist": 10
+    }
+  },
+  "snow_troll": {
+    "name": "Снежный тролль",
+    "icon": "🧌",
+    "level": 10,
+    "hpBase": 27,
+    "stats": {
+      "str": 13,
+      "dex": 7,
+      "con": 15,
+      "int": 6,
+      "wis": 10,
+      "cha": 9
+    },
+    "armor": 2,
+    "desc": "Раны затягиваются на глазах.",
+    "attacks": [
+      {
+        "name": "Каменный кулак",
+        "weight": 65,
+        "min": 3,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт кулаком"
+      },
+      {
+        "name": "Бросок валуна",
+        "weight": 35,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "швыряет валун",
+        "apply": {
+          "effect": "stun",
+          "chance": 20,
+          "turns": 1
+        }
+      }
+    ],
+    "xp": 19,
+    "gold": [
+      6,
+      18
+    ],
+    "loot": [
+      {
+        "item": "troll_hide",
+        "chance": 50
+      },
+      {
+        "item": "troll_sweat",
+        "chance": 30
+      },
+      {
+        "item": "frost_axe",
+        "chance": 5
+      },
+      {
+        "item": "frost_fur",
+        "chance": 5
+      },
+      {
+        "item": "health_potion",
+        "chance": 20
+      }
+    ]
+  },
+  "frost_mage": {
+    "name": "Ледяной маг",
+    "icon": "❄️",
+    "level": 10,
+    "hpBase": 8,
+    "stats": {
+      "str": 7,
+      "dex": 10,
+      "con": 8,
+      "int": 15,
+      "wis": 13,
+      "cha": 11
+    },
+    "armor": 0,
+    "desc": "Холодный взгляд, холодные руки.",
+    "attacks": [
+      {
+        "name": "Ледяная стрела",
+        "weight": 55,
+        "min": 3,
+        "max": 6,
+        "stat": "int",
+        "school": "magic",
+        "text": "пускает ледяную стрелу",
+        "apply": {
+          "effect": "frost",
+          "chance": 50,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Метель",
+        "weight": 45,
+        "min": 2,
+        "max": 4,
+        "stat": "int",
+        "school": "magic",
+        "text": "вызывает метель",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 40,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 17,
+    "gold": [
+      6,
+      18
+    ],
+    "loot": [
+      {
+        "item": "frost_crystal",
+        "chance": 45
+      },
+      {
+        "item": "mana_crystal",
+        "chance": 10
+      },
+      {
+        "item": "great_mana",
+        "chance": 6
+      },
+      {
+        "item": "frost_flask",
+        "chance": 12
+      }
+    ],
+    "boss": true
+  },
+  "ymir": {
+    "name": "Ледяной великан Ётун",
+    "icon": "🧊",
+    "level": 11,
+    "hpBase": 52,
+    "stats": {
+      "str": 15,
+      "dex": 12,
+      "con": 14,
+      "int": 12,
+      "wis": 13,
+      "cha": 14
+    },
+    "armor": 3,
+    "desc": "Горный великан, давно замёрзший во льдах.",
+    "attacks": [
+      {
+        "name": "Удар ледяной дубиной",
+        "weight": 45,
+        "min": 5,
+        "max": 10,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт дубиной",
+        "apply": {
+          "effect": "frost",
+          "chance": 45,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Топот",
+        "weight": 25,
+        "min": 3,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "топает так, что дрожит пещера",
+        "apply": {
+          "effect": "stun",
+          "chance": 30,
+          "turns": 1
+        }
+      },
+      {
+        "name": "Дыхание зимы",
+        "weight": 30,
+        "min": 4,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "дышит стужей",
+        "apply": {
+          "effect": "frost",
+          "chance": 80,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 86,
+    "gold": [
+      22,
+      70
+    ],
+    "loot": [
+      {
+        "item": "giant_heart",
+        "chance": 70
+      },
+      {
+        "item": "frost_axe",
+        "chance": 25
+      },
+      {
+        "item": "frost_fur",
+        "chance": 25
+      },
+      {
+        "item": "frost_crystal",
+        "chance": 95,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "troll_hide",
+        "chance": 60,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "great_potion",
+        "chance": 40
+      },
+      {
+        "item": "superior_potion",
+        "chance": 15
+      },
+      {
+        "item": "weakness_dust",
+        "chance": 10
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "resist": 10
+    }
+  },
+  "fire_imp": {
+    "name": "Огненный бес",
+    "icon": "😈",
+    "level": 10,
+    "hpBase": 3,
+    "stats": {
+      "str": 9,
+      "dex": 13,
+      "con": 8,
+      "int": 5,
+      "wis": 7,
+      "cha": 6
+    },
+    "armor": 0,
+    "desc": "Мелкий, горячий, вредный.",
+    "attacks": [
+      {
+        "name": "Огненный плевок",
+        "weight": 70,
+        "min": 6,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "плюёт огнём",
+        "apply": {
+          "effect": "burn",
+          "chance": 45,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Укус",
+        "weight": 30,
+        "min": 1,
+        "max": 2,
+        "stat": "dex",
+        "school": "physical",
+        "text": "кусает"
+      }
+    ],
+    "xp": 9,
+    "gold": [
+      6,
+      18
+    ],
+    "loot": [
+      {
+        "item": "imp_horn",
+        "chance": 45
+      },
+      {
+        "item": "coal",
+        "chance": 40
+      },
+      {
+        "item": "fire_essence",
+        "chance": 6
+      },
+      {
+        "item": "rage_tonic",
+        "chance": 3
+      }
+    ],
+    "mods": {
+      "extraTurn": 15
+    }
+  },
+  "hellhound": {
+    "name": "Адская гончая",
+    "icon": "🐕",
+    "level": 11,
+    "hpBase": 9,
+    "stats": {
+      "str": 13,
+      "dex": 14,
+      "con": 12,
+      "int": 6,
+      "wis": 11,
+      "cha": 9
+    },
+    "armor": 0,
+    "desc": "Дышит жаром.",
+    "attacks": [
+      {
+        "name": "Огненный укус",
+        "weight": 60,
+        "min": 4,
+        "max": 8,
+        "stat": "str",
+        "school": "physical",
+        "text": "вгрызается",
+        "apply": {
+          "effect": "burn",
+          "chance": 40,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Рывок",
+        "weight": 40,
+        "min": 4,
+        "max": 7,
+        "stat": "str",
+        "school": "physical",
+        "text": "бросается на врага"
+      }
+    ],
+    "xp": 17,
+    "gold": [
+      7,
+      19
+    ],
+    "loot": [
+      {
+        "item": "hellhound_fang",
+        "chance": 50
+      },
+      {
+        "item": "coal",
+        "chance": 30
+      },
+      {
+        "item": "fire_essence",
+        "chance": 8
+      },
+      {
+        "item": "fire_flask",
+        "chance": 8
+      }
+    ],
+    "mods": {
+      "extraTurn": 20
+    }
+  },
+  "magma_golem": {
+    "name": "Магматический голем",
+    "icon": "🗿",
+    "level": 12,
+    "hpBase": 24,
+    "stats": {
+      "str": 14,
+      "dex": 8,
+      "con": 15,
+      "int": 7,
+      "wis": 9,
+      "cha": 15
+    },
+    "armor": 3,
+    "desc": "Медленный и непробиваемый.",
+    "attacks": [
+      {
+        "name": "Раскалённый кулак",
+        "weight": 65,
+        "min": 3,
+        "max": 7,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт раскалённым кулаком",
+        "apply": {
+          "effect": "burn",
+          "chance": 40,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Удар землёй",
+        "weight": 35,
+        "min": 3,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт по земле",
+        "apply": {
+          "effect": "stun",
+          "chance": 20,
+          "turns": 1
+        }
+      }
+    ],
+    "xp": 20,
+    "gold": [
+      8,
+      21
+    ],
+    "loot": [
+      {
+        "item": "magma_ore",
+        "chance": 35
+      },
+      {
+        "item": "coal",
+        "chance": 60,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "fire_essence",
+        "chance": 15
+      },
+      {
+        "item": "iron_ore",
+        "chance": 40
+      }
+    ],
+    "mods": {
+      "resist": 15,
+      "evasion": -4
+    }
+  },
+  "salamander": {
+    "name": "Саламандра",
+    "icon": "🦎",
+    "level": 12,
+    "hpBase": 7,
+    "stats": {
+      "str": 11,
+      "dex": 16,
+      "con": 10,
+      "int": 9,
+      "wis": 12,
+      "cha": 10
+    },
+    "armor": 0,
+    "desc": "Скользит по раскалённым камням.",
+    "attacks": [
+      {
+        "name": "Огненный хвост",
+        "weight": 55,
+        "min": 2,
+        "max": 6,
+        "stat": "dex",
+        "school": "physical",
+        "text": "хлещет хвостом",
+        "apply": {
+          "effect": "burn",
+          "chance": 50,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Пламя",
+        "weight": 45,
+        "min": 6,
+        "max": 9,
+        "stat": "int",
+        "school": "magic",
+        "text": "выдыхает пламя",
+        "apply": {
+          "effect": "burn",
+          "chance": 60,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 18,
+    "gold": [
+      8,
+      21
+    ],
+    "loot": [
+      {
+        "item": "fire_essence",
+        "chance": 25
+      },
+      {
+        "item": "imp_horn",
+        "chance": 30
+      },
+      {
+        "item": "ember_blade",
+        "chance": 3
+      },
+      {
+        "item": "antidote",
+        "chance": 20
+      }
+    ],
+    "boss": true
+  },
+  "ignar": {
+    "name": "Демон-кузнец Игнар",
+    "icon": "🔥",
+    "level": 13,
+    "hpBase": 56,
+    "stats": {
+      "str": 15,
+      "dex": 12,
+      "con": 14,
+      "int": 12,
+      "wis": 13,
+      "cha": 14
+    },
+    "armor": 3,
+    "desc": "Выковал половину всех проклятых мечей.",
+    "attacks": [
+      {
+        "name": "Удар молотом",
+        "weight": 40,
+        "min": 6,
+        "max": 12,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт раскалённым молотом",
+        "apply": {
+          "effect": "stun",
+          "chance": 25,
+          "turns": 1
+        }
+      },
+      {
+        "name": "Огненная волна",
+        "weight": 35,
+        "min": 6,
+        "max": 10,
+        "stat": "int",
+        "school": "magic",
+        "text": "извергает пламя",
+        "apply": {
+          "effect": "burn",
+          "chance": 75,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Раскалённая цепь",
+        "weight": 25,
+        "min": 5,
+        "max": 9,
+        "stat": "dex",
+        "school": "physical",
+        "text": "хлещет цепью",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 55,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 99,
+    "gold": [
+      26,
+      83
+    ],
+    "loot": [
+      {
+        "item": "infernal_core",
+        "chance": 80
+      },
+      {
+        "item": "titan_hammer",
+        "chance": 12
+      },
+      {
+        "item": "ember_blade",
+        "chance": 22
+      },
+      {
+        "item": "magma_plate",
+        "chance": 22
+      },
+      {
+        "item": "magma_ore",
+        "chance": 90,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "fire_essence",
+        "chance": 80,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "superior_potion",
+        "chance": 35
+      },
+      {
+        "item": "greater_fire_flask",
+        "chance": 35
+      },
+      {
+        "item": "roast_meat",
+        "chance": 15
+      },
+      {
+        "item": "mushroom_soup",
+        "chance": 10
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 20
+    }
+  },
+  "drowned": {
+    "name": "Утопленник",
+    "icon": "🧟",
+    "level": 13,
+    "hpBase": 12,
+    "stats": {
+      "str": 13,
+      "dex": 10,
+      "con": 13,
+      "int": 8,
+      "wis": 9,
+      "cha": 15
+    },
+    "armor": 0,
+    "desc": "Пришёл забрать вас с собой.",
+    "attacks": [
+      {
+        "name": "Холодная хватка",
+        "weight": 60,
+        "min": 5,
+        "max": 8,
+        "stat": "str",
+        "school": "physical",
+        "text": "хватает"
+      },
+      {
+        "name": "Утопление",
+        "weight": 40,
+        "min": 4,
+        "max": 7,
+        "stat": "str",
+        "school": "physical",
+        "text": "тянет в воду",
+        "apply": {
+          "effect": "slow",
+          "chance": 45,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 20,
+    "gold": [
+      8,
+      23
+    ],
+    "loot": [
+      {
+        "item": "rotten_flesh",
+        "chance": 60
+      },
+      {
+        "item": "sea_pearl",
+        "chance": 10
+      },
+      {
+        "item": "kelp",
+        "chance": 30
+      },
+      {
+        "item": "bone",
+        "chance": 30
+      }
+    ]
+  },
+  "crab_guard": {
+    "name": "Краб-страж",
+    "icon": "🦀",
+    "level": 13,
+    "hpBase": 24,
+    "stats": {
+      "str": 14,
+      "dex": 8,
+      "con": 16,
+      "int": 7,
+      "wis": 11,
+      "cha": 10
+    },
+    "armor": 4,
+    "desc": "Клешни как щипцы.",
+    "attacks": [
+      {
+        "name": "Клешня",
+        "weight": 65,
+        "min": 3,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "щёлкает клешнёй",
+        "apply": {
+          "effect": "bleed",
+          "chance": 35,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Раздавить",
+        "weight": 35,
+        "min": 2,
+        "max": 5,
+        "stat": "str",
+        "school": "physical",
+        "text": "зажимает",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 50,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 24,
+    "gold": [
+      8,
+      23
+    ],
+    "loot": [
+      {
+        "item": "sea_pearl",
+        "chance": 15
+      },
+      {
+        "item": "iron_scrap",
+        "chance": 50
+      },
+      {
+        "item": "tide_scale",
+        "chance": 3
+      },
+      {
+        "item": "carp",
+        "chance": 30
+      },
+      {
+        "item": "ruby",
+        "chance": 2
+      },
+      {
+        "item": "sapphire",
+        "chance": 3
+      },
+      {
+        "item": "reinforced_rod",
+        "chance": 3
+      }
+    ]
+  },
+  "siren": {
+    "name": "Сирена",
+    "icon": "🧜",
+    "level": 14,
+    "hpBase": 3,
+    "stats": {
+      "str": 9,
+      "dex": 12,
+      "con": 10,
+      "int": 17,
+      "wis": 15,
+      "cha": 13
+    },
+    "armor": 0,
+    "desc": "Песня манит к гибели.",
+    "attacks": [
+      {
+        "name": "Песня волн",
+        "weight": 55,
+        "min": 4,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "поёт"
+      },
+      {
+        "name": "Зов бездны",
+        "weight": 45,
+        "min": 2,
+        "max": 6,
+        "stat": "int",
+        "school": "magic",
+        "text": "зовёт во тьму",
+        "apply": {
+          "effect": "curse",
+          "chance": 70,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 23,
+    "gold": [
+      9,
+      25
+    ],
+    "loot": [
+      {
+        "item": "siren_scale",
+        "chance": 45
+      },
+      {
+        "item": "water_essence",
+        "chance": 20
+      },
+      {
+        "item": "sea_pearl",
+        "chance": 15
+      },
+      {
+        "item": "mana_potion",
+        "chance": 15
+      }
+    ],
+    "boss": true
+  },
+  "sea_serpent": {
+    "name": "Морской змей",
+    "icon": "🐍",
+    "level": 14,
+    "hpBase": 13,
+    "stats": {
+      "str": 17,
+      "dex": 10,
+      "con": 14,
+      "int": 8,
+      "wis": 10,
+      "cha": 10
+    },
+    "armor": 1,
+    "desc": "Выныривает из тёмной воды.",
+    "attacks": [
+      {
+        "name": "Укус",
+        "weight": 60,
+        "min": 5,
+        "max": 10,
+        "stat": "str",
+        "school": "physical",
+        "text": "кусает"
+      },
+      {
+        "name": "Удушающая хватка",
+        "weight": 40,
+        "min": 4,
+        "max": 8,
+        "stat": "str",
+        "school": "physical",
+        "text": "обвивает",
+        "apply": {
+          "effect": "slow",
+          "chance": 50,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 21,
+    "gold": [
+      9,
+      25
+    ],
+    "loot": [
+      {
+        "item": "siren_scale",
+        "chance": 20
+      },
+      {
+        "item": "kelp",
+        "chance": 40
+      },
+      {
+        "item": "pike",
+        "chance": 30
+      },
+      {
+        "item": "glow_fish",
+        "chance": 8
+      },
+      {
+        "item": "great_potion",
+        "chance": 15
+      }
+    ]
+  },
+  "kraken_priest": {
+    "name": "Жрец Кракена",
+    "icon": "🐙",
+    "level": 15,
+    "hpBase": 55,
+    "stats": {
+      "str": 16,
+      "dex": 13,
+      "con": 15,
+      "int": 13,
+      "wis": 14,
+      "cha": 15
+    },
+    "armor": 2,
+    "desc": "Служит тому, кто спит в глубине.",
+    "attacks": [
+      {
+        "name": "Щупальца",
+        "weight": 40,
+        "min": 6,
+        "max": 11,
+        "stat": "str",
+        "school": "physical",
+        "text": "хлещет щупальцами",
+        "apply": {
+          "effect": "slow",
+          "chance": 55,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Волна бездны",
+        "weight": 35,
+        "min": 7,
+        "max": 12,
+        "stat": "int",
+        "school": "magic",
+        "text": "обрушивает воду",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 55,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Чернильное облако",
+        "weight": 25,
+        "min": 4,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "выпускает чернила",
+        "apply": {
+          "effect": "blind",
+          "chance": 80,
+          "turns": 2
+        }
+      }
+    ],
+    "xp": 112,
+    "gold": [
+      30,
+      96
+    ],
+    "loot": [
+      {
+        "item": "kraken_ink",
+        "chance": 90,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "pearl_trident",
+        "chance": 24
+      },
+      {
+        "item": "tide_scale",
+        "chance": 24
+      },
+      {
+        "item": "sea_pearl",
+        "chance": 90,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "water_essence",
+        "chance": 70
+      },
+      {
+        "item": "ancient_fish",
+        "chance": 6
+      },
+      {
+        "item": "superior_potion",
+        "chance": 35
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 15
+    }
+  },
+  "mana_wisp": {
+    "name": "Огонёк маны",
+    "icon": "✨",
+    "level": 14,
+    "hpBase": 3,
+    "stats": {
+      "str": 11,
+      "dex": 15,
+      "con": 10,
+      "int": 7,
+      "wis": 9,
+      "cha": 8
+    },
+    "armor": 0,
+    "desc": "Парит и искрит.",
+    "attacks": [
+      {
+        "name": "Искра",
+        "weight": 100,
+        "min": 5,
+        "max": 7,
+        "stat": "int",
+        "school": "magic",
+        "text": "бьёт искрой",
+        "apply": {
+          "effect": "shock",
+          "chance": 35,
+          "turns": 2
+        }
+      }
+    ],
+    "xp": 13,
+    "gold": [
+      9,
+      25
+    ],
+    "loot": [
+      {
+        "item": "mana_shard",
+        "chance": 60
+      },
+      {
+        "item": "arcane_dust",
+        "chance": 25
+      }
+    ],
+    "mods": {
+      "evasion": 10
+    }
+  },
+  "arcane_construct": {
+    "name": "Арканный конструкт",
+    "icon": "🤖",
+    "level": 15,
+    "hpBase": 11,
+    "stats": {
+      "str": 15,
+      "dex": 9,
+      "con": 16,
+      "int": 8,
+      "wis": 10,
+      "cha": 16
+    },
+    "armor": 3,
+    "desc": "Его создали охранять.",
+    "attacks": [
+      {
+        "name": "Удар кулаком",
+        "weight": 60,
+        "min": 3,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт стальным кулаком"
+      },
+      {
+        "name": "Разряд",
+        "weight": 40,
+        "min": 5,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "бьёт разрядом",
+        "apply": {
+          "effect": "shock",
+          "chance": 55,
+          "turns": 2
+        }
+      }
+    ],
+    "xp": 25,
+    "gold": [
+      10,
+      26
+    ],
+    "loot": [
+      {
+        "item": "construct_gear",
+        "chance": 60
+      },
+      {
+        "item": "iron_ingot",
+        "chance": 8
+      },
+      {
+        "item": "mana_crystal",
+        "chance": 10
+      },
+      {
+        "item": "rune_stone",
+        "chance": 8
+      }
+    ],
+    "mods": {
+      "resist": 10
+    }
+  },
+  "spellblade": {
+    "name": "Мечник-чародей",
+    "icon": "🗡️",
+    "level": 16,
+    "hpBase": 3,
+    "stats": {
+      "str": 12,
+      "dex": 17,
+      "con": 11,
+      "int": 10,
+      "wis": 13,
+      "cha": 11
+    },
+    "armor": 0,
+    "desc": "Клинок и заклинание в одном.",
+    "attacks": [
+      {
+        "name": "Рассекающий удар",
+        "weight": 55,
+        "min": 2,
+        "max": 5,
+        "stat": "dex",
+        "school": "physical",
+        "text": "рубит"
+      },
+      {
+        "name": "Магический выпад",
+        "weight": 45,
+        "min": 5,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "колет магией",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 45,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 24,
+    "gold": [
+      10,
+      28
+    ],
+    "loot": [
+      {
+        "item": "arcane_dust",
+        "chance": 40
+      },
+      {
+        "item": "arcane_blade",
+        "chance": 5
+      },
+      {
+        "item": "mana_potion",
+        "chance": 25
+      },
+      {
+        "item": "rune_stone",
+        "chance": 12
+      }
+    ]
+  },
+  "gargoyle": {
+    "name": "Горгулья",
+    "icon": "🦇",
+    "level": 16,
+    "hpBase": 17,
+    "stats": {
+      "str": 15,
+      "dex": 9,
+      "con": 17,
+      "int": 8,
+      "wis": 12,
+      "cha": 11
+    },
+    "armor": 4,
+    "desc": "Оживает, когда вы отворачиваетесь.",
+    "attacks": [
+      {
+        "name": "Каменные когти",
+        "weight": 60,
+        "min": 3,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "рвёт когтями",
+        "apply": {
+          "effect": "bleed",
+          "chance": 35,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Каменный удар",
+        "weight": 40,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт крылом",
+        "apply": {
+          "effect": "stun",
+          "chance": 20,
+          "turns": 1
+        }
+      }
+    ],
+    "xp": 29,
+    "gold": [
+      10,
+      28
+    ],
+    "loot": [
+      {
+        "item": "iron_ore",
+        "chance": 40
+      },
+      {
+        "item": "rune_stone",
+        "chance": 15
+      },
+      {
+        "item": "silver_ore",
+        "chance": 15
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "resist": 10
+    }
+  },
+  "eldric": {
+    "name": "Архимаг-фантом Эльдрик",
+    "icon": "🧙‍♂️",
+    "level": 17,
+    "hpBase": 44,
+    "stats": {
+      "str": 16,
+      "dex": 13,
+      "con": 15,
+      "int": 26,
+      "wis": 14,
+      "cha": 15
+    },
+    "armor": 0,
+    "desc": "Мёртв, но не прекратил исследования.",
+    "attacks": [
+      {
+        "name": "Огненный шар",
+        "weight": 30,
+        "min": 1,
+        "max": 4,
+        "stat": "int",
+        "school": "magic",
+        "text": "швыряет огненный шар",
+        "apply": {
+          "effect": "burn",
+          "chance": 60,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Ледяной шторм",
+        "weight": 25,
+        "min": 1,
+        "max": 3,
+        "stat": "int",
+        "school": "magic",
+        "text": "обрушивает холод",
+        "apply": {
+          "effect": "frost",
+          "chance": 60,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Молния",
+        "weight": 25,
+        "min": 1,
+        "max": 3,
+        "stat": "int",
+        "school": "magic",
+        "text": "бьёт молнией",
+        "apply": {
+          "effect": "shock",
+          "chance": 60,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Печать слабости",
+        "weight": 20,
+        "min": 1,
+        "max": 1,
+        "stat": "int",
+        "school": "magic",
+        "text": "накладывает печать",
+        "apply": {
+          "effect": "curse",
+          "chance": 75,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 126,
+    "gold": [
+      34,
+      109
+    ],
+    "loot": [
+      {
+        "item": "archmage_tome",
+        "chance": 70
+      },
+      {
+        "item": "archmage_robe",
+        "chance": 18
+      },
+      {
+        "item": "arcane_blade",
+        "chance": 20
+      },
+      {
+        "item": "mage_staff",
+        "chance": 25
+      },
+      {
+        "item": "mana_crystal",
+        "chance": 90,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "rune_stone",
+        "chance": 70,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "arcane_dust",
+        "chance": 90,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "enchant_scroll",
+        "chance": 35
+      },
+      {
+        "item": "great_mana",
+        "chance": 60
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "evasion": 8,
+      "resist": 10
+    }
+  },
+  "thug": {
+    "name": "Головорез",
+    "icon": "🪓",
+    "level": 17,
+    "hpBase": 24,
+    "stats": {
+      "str": 17,
+      "dex": 10,
+      "con": 14,
+      "int": 8,
+      "wis": 10,
+      "cha": 10
+    },
+    "armor": 0,
+    "desc": "Работает за еду и золото.",
+    "attacks": [
+      {
+        "name": "Дубина",
+        "weight": 65,
+        "min": 6,
+        "max": 11,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт дубиной"
+      },
+      {
+        "name": "Удар в живот",
+        "weight": 35,
+        "min": 5,
+        "max": 10,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт в живот",
+        "apply": {
+          "effect": "weaken",
+          "chance": 45,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 25,
+    "gold": [
+      11,
+      30
+    ],
+    "loot": [
+      {
+        "item": "bandit_purse",
+        "chance": 35
+      },
+      {
+        "item": "iron_ore",
+        "chance": 20
+      },
+      {
+        "item": "bandage",
+        "chance": 20
+      },
+      {
+        "item": "great_potion",
+        "chance": 8
+      },
+      {
+        "item": "stamina_tonic",
+        "chance": 10
+      },
+      {
+        "item": "hearty_stew",
+        "chance": 10
+      }
+    ]
+  },
+  "cutthroat": {
+    "name": "Резчик",
+    "icon": "🔪",
+    "level": 17,
+    "hpBase": 10,
+    "stats": {
+      "str": 12,
+      "dex": 17,
+      "con": 11,
+      "int": 10,
+      "wis": 13,
+      "cha": 11
+    },
+    "armor": 0,
+    "desc": "Приходит со спины.",
+    "attacks": [
+      {
+        "name": "Удар ножом",
+        "weight": 60,
+        "min": 4,
+        "max": 9,
+        "stat": "dex",
+        "school": "physical",
+        "text": "вонзает нож",
+        "apply": {
+          "effect": "bleed",
+          "chance": 55,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Подрезать",
+        "weight": 40,
+        "min": 3,
+        "max": 7,
+        "stat": "dex",
+        "school": "physical",
+        "text": "режет сухожилия",
+        "apply": {
+          "effect": "slow",
+          "chance": 50,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 25,
+    "gold": [
+      11,
+      30
+    ],
+    "loot": [
+      {
+        "item": "shadow_dagger",
+        "chance": 4
+      },
+      {
+        "item": "lockpicks",
+        "chance": 10
+      },
+      {
+        "item": "stolen_ring",
+        "chance": 25
+      },
+      {
+        "item": "bandit_purse",
+        "chance": 25
+      },
+      {
+        "item": "smoke_bomb",
+        "chance": 10
+      }
+    ],
+    "mods": {
+      "crit": 12
+    }
+  },
+  "crossbowman": {
+    "name": "Арбалетчик",
+    "icon": "🏹",
+    "level": 18,
+    "hpBase": 10,
+    "stats": {
+      "str": 12,
+      "dex": 17,
+      "con": 11,
+      "int": 10,
+      "wis": 13,
+      "cha": 11
+    },
+    "armor": 0,
+    "desc": "Целится в слабое место.",
+    "attacks": [
+      {
+        "name": "Выстрел",
+        "weight": 65,
+        "min": 6,
+        "max": 12,
+        "stat": "dex",
+        "school": "physical",
+        "text": "стреляет из арбалета"
+      },
+      {
+        "name": "Болт с зазубринами",
+        "weight": 35,
+        "min": 4,
+        "max": 8,
+        "stat": "dex",
+        "school": "physical",
+        "text": "стреляет зазубренным болтом",
+        "apply": {
+          "effect": "bleed",
+          "chance": 55,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 27,
+    "gold": [
+      11,
+      32
+    ],
+    "loot": [
+      {
+        "item": "crossbow",
+        "chance": 5
+      },
+      {
+        "item": "bandit_purse",
+        "chance": 30
+      },
+      {
+        "item": "bandage",
+        "chance": 20
+      },
+      {
+        "item": "hunting_bow",
+        "chance": 5
+      }
+    ],
+    "mods": {
+      "accuracy": 6
+    }
+  },
+  "bandit_mage": {
+    "name": "Бандит-колдун",
+    "icon": "🧙",
+    "level": 18,
+    "hpBase": 7,
+    "stats": {
+      "str": 9,
+      "dex": 12,
+      "con": 10,
+      "int": 17,
+      "wis": 15,
+      "cha": 13
+    },
+    "armor": 0,
+    "desc": "Нанят за хорошие деньги.",
+    "attacks": [
+      {
+        "name": "Огненная стрела",
+        "weight": 55,
+        "min": 5,
+        "max": 10,
+        "stat": "int",
+        "school": "magic",
+        "text": "пускает огонь",
+        "apply": {
+          "effect": "burn",
+          "chance": 40,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Ослабление",
+        "weight": 45,
+        "min": 3,
+        "max": 6,
+        "stat": "int",
+        "school": "magic",
+        "text": "шепчет заклятие",
+        "apply": {
+          "effect": "weaken",
+          "chance": 65,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 29,
+    "gold": [
+      11,
+      32
+    ],
+    "loot": [
+      {
+        "item": "mana_potion",
+        "chance": 25
+      },
+      {
+        "item": "arcane_dust",
+        "chance": 30
+      },
+      {
+        "item": "enchant_scroll",
+        "chance": 8
+      },
+      {
+        "item": "stolen_ring",
+        "chance": 20
+      },
+      {
+        "item": "curse_scroll",
+        "chance": 8
+      },
+      {
+        "item": "focus_draught",
+        "chance": 6
+      }
+    ],
+    "boss": true
+  },
+  "black_fox": {
+    "name": "Атаман Чёрный Лис",
+    "icon": "🦊",
+    "level": 19,
+    "hpBase": 85,
+    "stats": {
+      "str": 17,
+      "dex": 14,
+      "con": 16,
+      "int": 14,
+      "wis": 15,
+      "cha": 16
+    },
+    "armor": 0,
+    "desc": "Хитрый, быстрый и жадный.",
+    "attacks": [
+      {
+        "name": "Двойной удар",
+        "weight": 40,
+        "min": 9,
+        "max": 16,
+        "stat": "dex",
+        "school": "physical",
+        "text": "бьёт дважды",
+        "apply": {
+          "effect": "bleed",
+          "chance": 45,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Подлая подножка",
+        "weight": 30,
+        "min": 6,
+        "max": 11,
+        "stat": "dex",
+        "school": "physical",
+        "text": "подсекает",
+        "apply": {
+          "effect": "slow",
+          "chance": 60,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Бросок ножей",
+        "weight": 30,
+        "min": 8,
+        "max": 14,
+        "stat": "dex",
+        "school": "physical",
+        "text": "метает ножи",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 55,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 140,
+    "gold": [
+      38,
+      122
+    ],
+    "loot": [
+      {
+        "item": "fox_mask",
+        "chance": 80
+      },
+      {
+        "item": "fox_rapier",
+        "chance": 14
+      },
+      {
+        "item": "fox_coat",
+        "chance": 18
+      },
+      {
+        "item": "shadow_dagger",
+        "chance": 20
+      },
+      {
+        "item": "bandit_leathers",
+        "chance": 20
+      },
+      {
+        "item": "bandit_purse",
+        "chance": 90,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "superior_potion",
+        "chance": 40
+      },
+      {
+        "item": "treasure_map",
+        "chance": 25
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 25,
+      "evasion": 6,
+      "crit": 10
+    }
+  },
+  "mummy": {
+    "name": "Мумия",
+    "icon": "🧟",
+    "level": 19,
+    "hpBase": 22,
+    "stats": {
+      "str": 16,
+      "dex": 10,
+      "con": 18,
+      "int": 9,
+      "wis": 13,
+      "cha": 12
+    },
+    "armor": 2,
+    "desc": "Бинты хранят древнее проклятие.",
+    "attacks": [
+      {
+        "name": "Удар кулаком",
+        "weight": 60,
+        "min": 4,
+        "max": 8,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт"
+      },
+      {
+        "name": "Погребальное проклятие",
+        "weight": 40,
+        "min": 6,
+        "max": 10,
+        "stat": "int",
+        "school": "magic",
+        "text": "шепчет проклятие",
+        "apply": {
+          "effect": "curse",
+          "chance": 60,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 33,
+    "gold": [
+      12,
+      34
+    ],
+    "loot": [
+      {
+        "item": "mummy_wrap",
+        "chance": 60,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "grave_dust",
+        "chance": 30
+      },
+      {
+        "item": "scarab",
+        "chance": 6
+      },
+      {
+        "item": "regen_potion",
+        "chance": 4
+      }
+    ]
+  },
+  "scarab_swarm": {
+    "name": "Рой скарабеев",
+    "icon": "🪲",
+    "level": 19,
+    "hpBase": 3,
+    "stats": {
+      "str": 12,
+      "dex": 16,
+      "con": 11,
+      "int": 8,
+      "wis": 10,
+      "cha": 9
+    },
+    "armor": 0,
+    "desc": "Тысячи хитиновых лапок.",
+    "attacks": [
+      {
+        "name": "Укусы роя",
+        "weight": 100,
+        "min": 2,
+        "max": 6,
+        "stat": "dex",
+        "school": "physical",
+        "text": "накрывает роем",
+        "apply": {
+          "effect": "bleed",
+          "chance": 45,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 17,
+    "gold": [
+      12,
+      34
+    ],
+    "loot": [
+      {
+        "item": "scarab",
+        "chance": 12
+      },
+      {
+        "item": "sand_glass",
+        "chance": 25
+      },
+      {
+        "item": "bone",
+        "chance": 30
+      },
+      {
+        "item": "emerald_gem",
+        "chance": 2
+      },
+      {
+        "item": "ruby",
+        "chance": 2
+      }
+    ],
+    "mods": {
+      "evasion": 6
+    }
+  },
+  "sand_wraith": {
+    "name": "Дух песков",
+    "icon": "🌪️",
+    "level": 20,
+    "hpBase": 3,
+    "stats": {
+      "str": 13,
+      "dex": 18,
+      "con": 12,
+      "int": 16,
+      "wis": 14,
+      "cha": 14
+    },
+    "armor": 0,
+    "desc": "Рождается из бури.",
+    "attacks": [
+      {
+        "name": "Песчаный вихрь",
+        "weight": 60,
+        "min": 5,
+        "max": 11,
+        "stat": "int",
+        "school": "magic",
+        "text": "швыряет песком",
+        "apply": {
+          "effect": "blind",
+          "chance": 50,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Иссушение",
+        "weight": 40,
+        "min": 4,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "иссушает",
+        "apply": {
+          "effect": "weaken",
+          "chance": 50,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 29,
+    "gold": [
+      13,
+      35
+    ],
+    "loot": [
+      {
+        "item": "sand_glass",
+        "chance": 40
+      },
+      {
+        "item": "ectoplasm",
+        "chance": 30
+      },
+      {
+        "item": "sandstorm_khopesh",
+        "chance": 4
+      },
+      {
+        "item": "sand_wrap",
+        "chance": 4
+      }
+    ],
+    "mods": {
+      "evasion": 18,
+      "resist": 10
+    }
+  },
+  "anubis_guard": {
+    "name": "Страж Анубиса",
+    "icon": "🐺",
+    "level": 21,
+    "hpBase": 9,
+    "stats": {
+      "str": 18,
+      "dex": 11,
+      "con": 15,
+      "int": 9,
+      "wis": 11,
+      "cha": 11
+    },
+    "armor": 3,
+    "desc": "Шакалоголовый воин.",
+    "attacks": [
+      {
+        "name": "Копьё",
+        "weight": 55,
+        "min": 7,
+        "max": 15,
+        "stat": "str",
+        "school": "physical",
+        "text": "колет копьём",
+        "apply": {
+          "effect": "bleed",
+          "chance": 40,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Сокрушающий щит",
+        "weight": 45,
+        "min": 5,
+        "max": 12,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт щитом",
+        "apply": {
+          "effect": "stun",
+          "chance": 25,
+          "turns": 1
+        }
+      }
+    ],
+    "xp": 31,
+    "gold": [
+      14,
+      37
+    ],
+    "loot": [
+      {
+        "item": "scarab",
+        "chance": 15
+      },
+      {
+        "item": "silver_ore",
+        "chance": 35
+      },
+      {
+        "item": "mummy_wrap",
+        "chance": 30
+      },
+      {
+        "item": "sandstorm_khopesh",
+        "chance": 6
+      }
+    ],
+    "boss": true
+  },
+  "sphinx": {
+    "name": "Сфинкс-страж",
+    "icon": "🦁",
+    "level": 22,
+    "hpBase": 58,
+    "stats": {
+      "str": 18,
+      "dex": 15,
+      "con": 17,
+      "int": 15,
+      "wis": 16,
+      "cha": 17
+    },
+    "armor": 2,
+    "desc": "Загадывает загадки и бьёт за неверный ответ.",
+    "attacks": [
+      {
+        "name": "Львиный удар",
+        "weight": 40,
+        "min": 9,
+        "max": 18,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт лапой",
+        "apply": {
+          "effect": "bleed",
+          "chance": 40,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Загадка",
+        "weight": 30,
+        "min": 9,
+        "max": 16,
+        "stat": "int",
+        "school": "magic",
+        "text": "смотрит в душу",
+        "apply": {
+          "effect": "curse",
+          "chance": 70,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Хвост скорпиона",
+        "weight": 30,
+        "min": 8,
+        "max": 14,
+        "stat": "dex",
+        "school": "physical",
+        "text": "жалит",
+        "apply": {
+          "effect": "poison",
+          "chance": 70,
+          "turns": 4
+        }
+      }
+    ],
+    "xp": 160,
+    "gold": [
+      44,
+      141
+    ],
+    "loot": [
+      {
+        "item": "sphinx_riddle",
+        "chance": 70
+      },
+      {
+        "item": "sandstorm_khopesh",
+        "chance": 24
+      },
+      {
+        "item": "sand_wrap",
+        "chance": 24
+      },
+      {
+        "item": "scarab",
+        "chance": 90,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "diamond",
+        "chance": 8
+      },
+      {
+        "item": "sapphire",
+        "chance": 20
+      },
+      {
+        "item": "superior_potion",
+        "chance": 45
+      },
+      {
+        "item": "panacea",
+        "chance": 30
+      },
+      {
+        "item": "emerald_gem",
+        "chance": 10
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 20
+    }
+  },
+  "drakeling": {
+    "name": "Дракончик",
+    "icon": "🐲",
+    "level": 21,
+    "hpBase": 3,
+    "stats": {
+      "str": 12,
+      "dex": 16,
+      "con": 11,
+      "int": 8,
+      "wis": 10,
+      "cha": 9
+    },
+    "armor": 0,
+    "desc": "Малыш, но уже кусается.",
+    "attacks": [
+      {
+        "name": "Укус",
+        "weight": 60,
+        "min": 1,
+        "max": 4,
+        "stat": "dex",
+        "school": "physical",
+        "text": "кусает"
+      },
+      {
+        "name": "Огненная искра",
+        "weight": 40,
+        "min": 5,
+        "max": 7,
+        "stat": "int",
+        "school": "magic",
+        "text": "плюёт искрой",
+        "apply": {
+          "effect": "burn",
+          "chance": 40,
+          "turns": 2
+        }
+      }
+    ],
+    "xp": 18,
+    "gold": [
+      14,
+      37
+    ],
+    "loot": [
+      {
+        "item": "drake_scale",
+        "chance": 40
+      },
+      {
+        "item": "fire_essence",
+        "chance": 10
+      },
+      {
+        "item": "bone",
+        "chance": 20
+      }
+    ],
+    "mods": {
+      "extraTurn": 10
+    }
+  },
+  "dragonkin_guard": {
+    "name": "Драконид-страж",
+    "icon": "🛡️",
+    "level": 22,
+    "hpBase": 5,
+    "stats": {
+      "str": 17,
+      "dex": 11,
+      "con": 19,
+      "int": 10,
+      "wis": 14,
+      "cha": 13
+    },
+    "armor": 4,
+    "desc": "Охраняет сокровищницу.",
+    "attacks": [
+      {
+        "name": "Удар копьём",
+        "weight": 60,
+        "min": 3,
+        "max": 7,
+        "stat": "str",
+        "school": "physical",
+        "text": "колет копьём"
+      },
+      {
+        "name": "Щитовой толчок",
+        "weight": 40,
+        "min": 2,
+        "max": 5,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт щитом",
+        "apply": {
+          "effect": "stun",
+          "chance": 20,
+          "turns": 1
+        }
+      }
+    ],
+    "xp": 38,
+    "gold": [
+      14,
+      38
+    ],
+    "loot": [
+      {
+        "item": "drake_scale",
+        "chance": 50,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "mithril_ore",
+        "chance": 12
+      },
+      {
+        "item": "dragon_scale_mail",
+        "chance": 2
+      },
+      {
+        "item": "great_potion",
+        "chance": 15
+      },
+      {
+        "item": "fortify_elixir",
+        "chance": 6
+      }
+    ]
+  },
+  "drake": {
+    "name": "Дрейк",
+    "icon": "🐉",
+    "level": 23,
+    "hpBase": 3,
+    "stats": {
+      "str": 19,
+      "dex": 12,
+      "con": 16,
+      "int": 10,
+      "wis": 12,
+      "cha": 12
+    },
+    "armor": 2,
+    "desc": "Крылатый хищник.",
+    "attacks": [
+      {
+        "name": "Укус",
+        "weight": 50,
+        "min": 5,
+        "max": 12,
+        "stat": "str",
+        "school": "physical",
+        "text": "рвёт зубами",
+        "apply": {
+          "effect": "bleed",
+          "chance": 40,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Огненное дыхание",
+        "weight": 50,
+        "min": 9,
+        "max": 14,
+        "stat": "int",
+        "school": "magic",
+        "text": "выдыхает огонь",
+        "apply": {
+          "effect": "burn",
+          "chance": 70,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 33,
+    "gold": [
+      14,
+      41
+    ],
+    "loot": [
+      {
+        "item": "drake_scale",
+        "chance": 70,
+        "min": 1,
+        "max": 2
+      },
+      {
+        "item": "dragon_blood",
+        "chance": 10
+      },
+      {
+        "item": "dragon_fang",
+        "chance": 5
+      },
+      {
+        "item": "superior_potion",
+        "chance": 10
+      },
+      {
+        "item": "haste_elixir",
+        "chance": 6
+      }
+    ],
+    "mods": {
+      "extraTurn": 10
+    }
+  },
+  "dragon_cultist": {
+    "name": "Драконий культист",
+    "icon": "🔮",
+    "level": 23,
+    "hpBase": 3,
+    "stats": {
+      "str": 11,
+      "dex": 14,
+      "con": 12,
+      "int": 19,
+      "wis": 17,
+      "cha": 15
+    },
+    "armor": 0,
+    "desc": "Верит, что дракон дарует бессмертие.",
+    "attacks": [
+      {
+        "name": "Пламя культа",
+        "weight": 55,
+        "min": 4,
+        "max": 9,
+        "stat": "int",
+        "school": "magic",
+        "text": "призывает пламя",
+        "apply": {
+          "effect": "burn",
+          "chance": 55,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Дар слабости",
+        "weight": 45,
+        "min": 2,
+        "max": 6,
+        "stat": "int",
+        "school": "magic",
+        "text": "проклинает",
+        "apply": {
+          "effect": "weaken",
+          "chance": 60,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 36,
+    "gold": [
+      14,
+      41
+    ],
+    "loot": [
+      {
+        "item": "dragon_blood",
+        "chance": 15
+      },
+      {
+        "item": "mana_crystal",
+        "chance": 15
+      },
+      {
+        "item": "holy_water",
+        "chance": 10
+      },
+      {
+        "item": "great_mana",
+        "chance": 20
+      }
+    ],
+    "boss": true
+  },
+  "valdragor": {
+    "name": "Древний дракон Вальдрагор",
+    "icon": "🐲",
+    "level": 25,
+    "hpBase": 74,
+    "stats": {
+      "str": 18,
+      "dex": 15,
+      "con": 17,
+      "int": 15,
+      "wis": 16,
+      "cha": 17
+    },
+    "armor": 4,
+    "desc": "Спит тысячу лет. Сегодня проснулся.",
+    "attacks": [
+      {
+        "name": "Удар хвостом",
+        "weight": 30,
+        "min": 6,
+        "max": 13,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт хвостом",
+        "apply": {
+          "effect": "stun",
+          "chance": 25,
+          "turns": 1
+        }
+      },
+      {
+        "name": "Пламя бездны",
+        "weight": 35,
+        "min": 8,
+        "max": 15,
+        "stat": "int",
+        "school": "magic",
+        "text": "извергает пламя",
+        "apply": {
+          "effect": "burn",
+          "chance": 80,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Когти и клыки",
+        "weight": 35,
+        "min": 6,
+        "max": 13,
+        "stat": "str",
+        "school": "physical",
+        "text": "рвёт когтями",
+        "apply": {
+          "effect": "bleed",
+          "chance": 55,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 180,
+    "gold": [
+      50,
+      160
+    ],
+    "loot": [
+      {
+        "item": "dragon_heart",
+        "chance": 70
+      },
+      {
+        "item": "dragonbone_blade",
+        "chance": 3
+      },
+      {
+        "item": "wyrm_slayer",
+        "chance": 12
+      },
+      {
+        "item": "dragon_scale_mail",
+        "chance": 16
+      },
+      {
+        "item": "dragon_fang",
+        "chance": 22
+      },
+      {
+        "item": "dragon_blood",
+        "chance": 90,
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "drake_scale",
+        "chance": 90,
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "supreme_potion",
+        "chance": 25
+      },
+      {
+        "item": "diamond",
+        "chance": 12
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 25,
+      "resist": 10
+    }
+  },
+  "chaos_spawn": {
+    "name": "Порождение Хаоса",
+    "icon": "🌀",
+    "level": 24,
+    "hpBase": 3,
+    "stats": {
+      "str": 13,
+      "dex": 17,
+      "con": 12,
+      "int": 9,
+      "wis": 11,
+      "cha": 10
+    },
+    "armor": 0,
+    "desc": "Бесформенный сгусток.",
+    "attacks": [
+      {
+        "name": "Искажение",
+        "weight": 60,
+        "min": 5,
+        "max": 7,
+        "stat": "int",
+        "school": "magic",
+        "text": "искажает пространство",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 40,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Касание",
+        "weight": 40,
+        "min": 2,
+        "max": 4,
+        "stat": "str",
+        "school": "physical",
+        "text": "касается"
+      }
+    ],
+    "xp": 21,
+    "gold": [
+      15,
+      42
+    ],
+    "loot": [
+      {
+        "item": "chaos_shard",
+        "chance": 20
+      },
+      {
+        "item": "void_essence",
+        "chance": 5
+      },
+      {
+        "item": "mana_crystal",
+        "chance": 10
+      }
+    ],
+    "mods": {
+      "extraTurn": 15
+    }
+  },
+  "void_stalker": {
+    "name": "Охотник Пустоты",
+    "icon": "👁️",
+    "level": 25,
+    "hpBase": 3,
+    "stats": {
+      "str": 14,
+      "dex": 19,
+      "con": 13,
+      "int": 12,
+      "wis": 15,
+      "cha": 13
+    },
+    "armor": 0,
+    "desc": "Выходит из теней.",
+    "attacks": [
+      {
+        "name": "Удар из пустоты",
+        "weight": 60,
+        "min": 2,
+        "max": 7,
+        "stat": "dex",
+        "school": "physical",
+        "text": "бьёт из тени",
+        "apply": {
+          "effect": "bleed",
+          "chance": 50,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Пожирание",
+        "weight": 40,
+        "min": 4,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "пожирает силы",
+        "apply": {
+          "effect": "weaken",
+          "chance": 60,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 36,
+    "gold": [
+      16,
+      44
+    ],
+    "loot": [
+      {
+        "item": "void_essence",
+        "chance": 22
+      },
+      {
+        "item": "chaos_shard",
+        "chance": 30
+      },
+      {
+        "item": "void_scythe",
+        "chance": 2
+      },
+      {
+        "item": "feather_potion",
+        "chance": 6
+      }
+    ],
+    "mods": {
+      "evasion": 10,
+      "crit": 10,
+      "lifesteal": 10
+    }
+  },
+  "twisted_knight": {
+    "name": "Искажённый рыцарь",
+    "icon": "🗡️",
+    "level": 26,
+    "hpBase": 15,
+    "stats": {
+      "str": 17,
+      "dex": 11,
+      "con": 19,
+      "int": 10,
+      "wis": 14,
+      "cha": 13
+    },
+    "armor": 4,
+    "desc": "Был героем. Теперь — оружие Хаоса.",
+    "attacks": [
+      {
+        "name": "Сокрушающий удар",
+        "weight": 60,
+        "min": 2,
+        "max": 6,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт мечом",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 35,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Клинок разлома",
+        "weight": 40,
+        "min": 2,
+        "max": 5,
+        "stat": "str",
+        "school": "physical",
+        "text": "рубит ещё и изнутри",
+        "apply": {
+          "effect": "bleed",
+          "chance": 45,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 45,
+    "gold": [
+      17,
+      46
+    ],
+    "loot": [
+      {
+        "item": "chaos_shard",
+        "chance": 35
+      },
+      {
+        "item": "mithril_ore",
+        "chance": 25
+      },
+      {
+        "item": "chaos_edge",
+        "chance": 2
+      },
+      {
+        "item": "supreme_potion",
+        "chance": 10
+      }
+    ]
+  },
+  "chaos_priest": {
+    "name": "Жрец Хаоса",
+    "icon": "🪬",
+    "level": 26,
+    "hpBase": 3,
+    "stats": {
+      "str": 11,
+      "dex": 14,
+      "con": 12,
+      "int": 19,
+      "wis": 17,
+      "cha": 15
+    },
+    "armor": 0,
+    "desc": "Слышит голоса изумрудов.",
+    "attacks": [
+      {
+        "name": "Разлом",
+        "weight": 50,
+        "min": 3,
+        "max": 8,
+        "stat": "int",
+        "school": "magic",
+        "text": "открывает разлом",
+        "apply": {
+          "effect": "shock",
+          "chance": 50,
+          "turns": 2
+        }
+      },
+      {
+        "name": "Печать безумия",
+        "weight": 50,
+        "min": 1,
+        "max": 4,
+        "stat": "int",
+        "school": "magic",
+        "text": "накладывает печать",
+        "apply": {
+          "effect": "curse",
+          "chance": 70,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 41,
+    "gold": [
+      17,
+      46
+    ],
+    "loot": [
+      {
+        "item": "chaos_shard",
+        "chance": 40
+      },
+      {
+        "item": "void_essence",
+        "chance": 20
+      },
+      {
+        "item": "enchant_scroll",
+        "chance": 15
+      },
+      {
+        "item": "great_mana",
+        "chance": 25
+      },
+      {
+        "item": "thunder_flask",
+        "chance": 8
+      }
+    ],
+    "boss": true
+  },
+  "emerald_guardian": {
+    "name": "Страж Изумрудов",
+    "icon": "💎",
+    "level": 28,
+    "hpBase": 100,
+    "stats": {
+      "str": 19,
+      "dex": 16,
+      "con": 18,
+      "int": 16,
+      "wis": 17,
+      "cha": 18
+    },
+    "armor": 4,
+    "desc": "Хранит семь изумрудов Хаоса.",
+    "attacks": [
+      {
+        "name": "Удар кристалла",
+        "weight": 35,
+        "min": 5,
+        "max": 11,
+        "stat": "str",
+        "school": "physical",
+        "text": "бьёт кристаллами",
+        "apply": {
+          "effect": "stun",
+          "chance": 25,
+          "turns": 1
+        }
+      },
+      {
+        "name": "Хаос-контроль",
+        "weight": 35,
+        "min": 5,
+        "max": 11,
+        "stat": "int",
+        "school": "magic",
+        "text": "искажает реальность",
+        "apply": {
+          "effect": "curse",
+          "chance": 70,
+          "turns": 3
+        }
+      },
+      {
+        "name": "Раскол",
+        "weight": 30,
+        "min": 5,
+        "max": 10,
+        "stat": "int",
+        "school": "magic",
+        "text": "раскалывает землю",
+        "apply": {
+          "effect": "vulnerable",
+          "chance": 65,
+          "turns": 3
+        }
+      }
+    ],
+    "xp": 200,
+    "gold": [
+      56,
+      179
+    ],
+    "loot": [
+      {
+        "item": "chaos_core",
+        "chance": 70
+      },
+      {
+        "item": "chaos_armor",
+        "chance": 10
+      },
+      {
+        "item": "chaos_edge",
+        "chance": 8
+      },
+      {
+        "item": "void_scythe",
+        "chance": 8
+      },
+      {
+        "item": "emerald_red",
+        "chance": 4
+      },
+      {
+        "item": "emerald_blue",
+        "chance": 4
+      },
+      {
+        "item": "emerald_green",
+        "chance": 4
+      },
+      {
+        "item": "emerald_yellow",
+        "chance": 4
+      },
+      {
+        "item": "emerald_white",
+        "chance": 4
+      },
+      {
+        "item": "emerald_cyan",
+        "chance": 4
+      },
+      {
+        "item": "emerald_purple",
+        "chance": 4
+      },
+      {
+        "item": "supreme_potion",
+        "chance": 30
+      },
+      {
+        "item": "diamond",
+        "chance": 20
+      }
+    ],
+    "boss": true,
+    "mods": {
+      "extraTurn": 25,
+      "resist": 12
+    }
+  }
+}

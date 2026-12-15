@@ -1,0 +1,228 @@
+{
+  "bleed": {
+    "name": "Кровотечение",
+    "icon": "🩸",
+    "kind": "debuff",
+    "turns": 3,
+    "tick": {
+      "hp": -2
+    },
+    "desc": "Теряет 2 здоровья в начале своего хода."
+  },
+  "poison": {
+    "name": "Яд",
+    "icon": "☠️",
+    "kind": "debuff",
+    "turns": 4,
+    "tick": {
+      "hp": -2
+    },
+    "desc": "Теряет 2 здоровья в начале своего хода."
+  },
+  "burn": {
+    "name": "Горение",
+    "icon": "🔥",
+    "kind": "debuff",
+    "turns": 2,
+    "tick": {
+      "hp": -3
+    },
+    "desc": "Теряет 3 здоровья в начале своего хода."
+  },
+  "stun": {
+    "name": "Оглушение",
+    "icon": "💫",
+    "kind": "debuff",
+    "turns": 1,
+    "skipTurn": true,
+    "desc": "Пропускает ход."
+  },
+  "slow": {
+    "name": "Замедление",
+    "icon": "🐌",
+    "kind": "debuff",
+    "turns": 3,
+    "mods": {
+      "extraTurn": -30,
+      "evasion": -3,
+      "initiative": -3
+    },
+    "desc": "Меньше уклонения и шанса второго хода."
+  },
+  "weaken": {
+    "name": "Слабость",
+    "icon": "📉",
+    "kind": "debuff",
+    "turns": 3,
+    "mods": {
+      "dmgMul": -0.25
+    },
+    "desc": "Урон снижен на 25%."
+  },
+  "blind": {
+    "name": "Ослепление",
+    "icon": "🌫️",
+    "kind": "debuff",
+    "turns": 2,
+    "mods": {
+      "accuracy": -25
+    },
+    "desc": "Меткость снижена на 25."
+  },
+  "regen": {
+    "name": "Регенерация",
+    "icon": "💚",
+    "kind": "buff",
+    "turns": 4,
+    "tick": {
+      "hp": 2
+    },
+    "desc": "Восстанавливает 2 здоровья в начале хода."
+  },
+  "haste": {
+    "name": "Ускорение",
+    "icon": "⚡",
+    "kind": "buff",
+    "turns": 3,
+    "mods": {
+      "extraTurn": 25,
+      "evasion": 3,
+      "initiative": 3
+    },
+    "desc": "Больше шанс второго хода и уклонения."
+  },
+  "guard": {
+    "name": "Стойка",
+    "icon": "🛡️",
+    "kind": "buff",
+    "turns": 3,
+    "mods": {
+      "armor": 3
+    },
+    "desc": "Броня +3."
+  },
+  "ward": {
+    "name": "Оберег",
+    "icon": "🔰",
+    "kind": "buff",
+    "turns": 3,
+    "mods": {
+      "resist": 25
+    },
+    "desc": "Входящий урон снижен на 25%."
+  },
+  "focus": {
+    "name": "Сосредоточение",
+    "icon": "🎯",
+    "kind": "buff",
+    "turns": 3,
+    "mods": {
+      "accuracy": 10,
+      "crit": 10
+    },
+    "desc": "Меткость +10, крит +10%."
+  },
+  "airborne": {
+    "name": "Полёт",
+    "icon": "🪽",
+    "kind": "buff",
+    "turns": 2,
+    "mods": {
+      "evasion": 25
+    },
+    "desc": "Уклонение +25."
+  },
+  "rage": {
+    "name": "Ярость",
+    "icon": "😡",
+    "kind": "buff",
+    "turns": 3,
+    "mods": {
+      "dmgMul": 0.3,
+      "armor": -1
+    },
+    "desc": "Урон +30%, броня -1."
+  },
+  "frost": {
+    "name": "Обморожение",
+    "icon": "🧊",
+    "kind": "debuff",
+    "turns": 3,
+    "mods": {
+      "extraTurn": -25,
+      "evasion": -2,
+      "accuracy": -5
+    },
+    "desc": "Медленнее, хуже уклоняется и целится."
+  },
+  "curse": {
+    "name": "Проклятие",
+    "icon": "💀",
+    "kind": "debuff",
+    "turns": 3,
+    "mods": {
+      "accuracy": -10,
+      "crit": -10
+    },
+    "desc": "Меткость -10, шанс крита -10%."
+  },
+  "vulnerable": {
+    "name": "Уязвимость",
+    "icon": "🎯",
+    "kind": "debuff",
+    "turns": 3,
+    "mods": {
+      "armor": -2,
+      "evasion": -3
+    },
+    "desc": "Броня -2, уклонение -3."
+  },
+  "disease": {
+    "name": "Болезнь",
+    "icon": "🤢",
+    "kind": "debuff",
+    "turns": 5,
+    "tick": {
+      "hp": -1
+    },
+    "mods": {
+      "dmgMul": -0.15
+    },
+    "desc": "Теряет 1 здоровье за ход, урон -15%."
+  },
+  "shock": {
+    "name": "Шок",
+    "icon": "⚡",
+    "kind": "debuff",
+    "turns": 2,
+    "tick": {
+      "hp": -2
+    },
+    "mods": {
+      "initiative": -3,
+      "extraTurn": -15
+    },
+    "desc": "Теряет 2 здоровья за ход, реже переход хода."
+  },
+  "bless": {
+    "name": "Благословение",
+    "icon": "✨",
+    "kind": "buff",
+    "turns": 4,
+    "mods": {
+      "accuracy": 8,
+      "resist": 10
+    },
+    "desc": "Меткость +8, урон -10%."
+  },
+  "fortify": {
+    "name": "Твёрдость",
+    "icon": "🪨",
+    "kind": "buff",
+    "turns": 4,
+    "mods": {
+      "armor": 5
+    },
+    "desc": "Броня +5."
+  }
+}

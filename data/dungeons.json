@@ -1,0 +1,1301 @@
+{
+  "tutorial": {
+    "name": "Пробуждение",
+    "tutorial": true,
+    "softDefeat": true,
+    "minLevel": 1,
+    "desc": "Вы приходите в себя в тёмном подземелье. Обучение: бой, навыки, предметы, побег.",
+    "intro": "Холодный камень под щекой. Капает вода. Вы не помните, как здесь оказались, но выход придётся искать самому.",
+    "rooms": [
+      {
+        "title": "Холодный камень",
+        "text": "Рядом на полу лежит ржавый кинжал. Лучше, чем ничего.",
+        "give": [
+          {
+            "item": "rusty_dagger",
+            "equip": true,
+            "ifNoWeapon": true
+          }
+        ],
+        "hint": "💡 **Обучение:** кнопка **⚔ Бить** атакует оружием. Урон зависит от Силы или Ловкости (по типу оружия), шанс попасть и шанс крита — от Ловкости и Мудрости.",
+        "enemies": [
+          "slime"
+        ]
+      },
+      {
+        "title": "Сырой коридор",
+        "text": "Впереди шлёпающие звуки. Здесь почти нет света.",
+        "dark": true,
+        "hint": "💡 **Обучение:** в тёмных комнатах меткость падает, если нет тёмного зрения. **✨ Навыки** — активные навыки тратят ману, выносливость или здоровье. Пассивные работают сами.",
+        "enemies": [
+          "slime",
+          "slime"
+        ]
+      },
+      {
+        "title": "Старый костёр",
+        "text": "Тут кто-то отдыхал: тлеющие угли, брошенные припасы. Вы переводите дух.",
+        "heal": 0.5,
+        "give": [
+          {
+            "item": "small_potion",
+            "qty": 2
+          }
+        ],
+        "hint": "💡 **Обучение:** **🎒 Инвентарь** — расходники лечат и дают эффекты. Использование предмета занимает ход.",
+        "enemies": [
+          "goblin"
+        ]
+      },
+      {
+        "title": "Караулка",
+        "text": "Гоблины любят устраивать засады.",
+        "heal": 0.5,
+        "hint": "💡 **Обучение:** **🏃 Побег** — шанс 20%, с каждой неудачей растёт. Неудачная попытка отнимает ход. После боя шанс сбрасывается.",
+        "enemies": [
+          "goblin",
+          "big_slime"
+        ]
+      },
+      {
+        "title": "Выход",
+        "text": "У последней двери стоит стражник. Деваться некуда.",
+        "heal": 0.5,
+        "boss": true,
+        "hint": "💡 **Обучение:** смотрите на статусы: 🩸 кровотечение и ☠️ яд бьют каждый ход. Бинт и противоядие их снимают.",
+        "enemies": [
+          "goblin_guard"
+        ]
+      }
+    ],
+    "rewards": {
+      "xp": 30,
+      "gold": 30,
+      "items": [
+        {
+          "item": "small_potion",
+          "qty": 2
+        },
+        {
+          "item": "bandage",
+          "qty": 2
+        }
+      ],
+      "equipIfEmpty": [
+        "rusty_dagger",
+        "leather_armor"
+      ],
+      "achievement": "awakened",
+      "once": true
+    },
+    "city": "hearthvale"
+  },
+  "rat_cellar": {
+    "name": "Крысиный подвал",
+    "minLevel": 2,
+    "desc": "Под таверной завелось нечто. Первое настоящее подземелье после обучения.",
+    "intro": "Хозяин таверны просит избавить погреб от крыс. Платит скромно, но честно.",
+    "rooms": [
+      {
+        "title": "Лестница вниз",
+        "text": "Тёмная лестница пахнет сыростью и мышиным гнездом.",
+        "enemies": [
+          "rat",
+          "rat"
+        ]
+      },
+      {
+        "title": "Бочки",
+        "text": "За бочками что-то шевелится.",
+        "enemies": [
+          "giant_rat"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Крысиная нора",
+        "text": "Свет сюда почти не доходит.",
+        "enemies": [
+          "rat",
+          "rat",
+          "rat"
+        ],
+        "dark": true
+      },
+      {
+        "title": "Склад",
+        "text": "На полках — остатки припасов и следы когтей.",
+        "enemies": [
+          "giant_rat",
+          "plague_rat"
+        ],
+        "heal": 0.4,
+        "give": [
+          {
+            "item": "bandage",
+            "qty": 2
+          }
+        ]
+      },
+      {
+        "title": "Королевское гнездо",
+        "text": "Из гнезда на вас смотрит корона.",
+        "enemies": [
+          "rat_king",
+          "rat"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 18,
+      "gold": 20,
+      "items": [
+        {
+          "item": "bread",
+          "qty": 2
+        },
+        {
+          "item": "bandage",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_rat_cellar",
+      "once": false
+    },
+    "city": "hearthvale"
+  },
+  "goblin_mines": {
+    "name": "Гоблинские шахты",
+    "minLevel": 3,
+    "desc": "Брошенные шахты захватили гоблины. Здесь добывают медь и железо.",
+    "intro": "Эхо ударов кирок разносится по штольням. Где-то здесь добывают руду — и охраняют её.",
+    "rooms": [
+      {
+        "title": "Вход в штольню",
+        "text": "Рельсы, старые вагонетки, запах угля.",
+        "enemies": [
+          "goblin_miner",
+          "goblin_miner"
+        ],
+        "tags": [
+          "ore"
+        ]
+      },
+      {
+        "title": "Завал",
+        "text": "Узкий проход между обвалами.",
+        "enemies": [
+          "goblin_archer",
+          "goblin_miner"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Тёмная выработка",
+        "text": "Лампы давно погасли.",
+        "enemies": [
+          "goblin_miner",
+          "goblin_shaman"
+        ],
+        "dark": true,
+        "tags": [
+          "ore"
+        ]
+      },
+      {
+        "title": "Кузница гоблинов",
+        "text": "Печь ещё тёплая.",
+        "enemies": [
+          "goblin_brute",
+          "goblin_archer"
+        ],
+        "heal": 0.4,
+        "give": [
+          {
+            "item": "coal",
+            "qty": 2
+          }
+        ]
+      },
+      {
+        "title": "Склад руды",
+        "text": "Горы руды и вооружённая стража.",
+        "enemies": [
+          "goblin_archer",
+          "goblin_shaman",
+          "goblin_miner"
+        ],
+        "heal": 0.3,
+        "tags": [
+          "ore"
+        ]
+      },
+      {
+        "title": "Пещера вожака",
+        "text": "Гроук сидит на троне из вагонеток.",
+        "enemies": [
+          "goblin_chief",
+          "goblin_miner"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 38,
+      "gold": 40,
+      "items": [
+        {
+          "item": "copper_ore",
+          "qty": 3
+        },
+        {
+          "item": "coal",
+          "qty": 2
+        },
+        {
+          "item": "small_potion",
+          "qty": 2
+        }
+      ],
+      "achievement": "clear_goblin_mines",
+      "once": false
+    },
+    "city": "ironhold"
+  },
+  "forgotten_crypt": {
+    "name": "Склеп забытых",
+    "minLevel": 5,
+    "desc": "Старый склеп, где мёртвые не желают покоя.",
+    "intro": "Каменные плиты в пыли. Кто-то недавно здесь проходил — или что-то.",
+    "rooms": [
+      {
+        "title": "Врата склепа",
+        "text": "Ржавая решётка поднята.",
+        "enemies": [
+          "skeleton",
+          "skeleton"
+        ]
+      },
+      {
+        "title": "Зал саркофагов",
+        "text": "Крышки сдвинуты изнутри.",
+        "enemies": [
+          "zombie",
+          "skeleton"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Галерея призраков",
+        "text": "Холод и шёпот.",
+        "enemies": [
+          "ghost",
+          "bone_archer"
+        ],
+        "dark": true
+      },
+      {
+        "title": "Часовня",
+        "text": "Жертвенник залит чёрным воском.",
+        "enemies": [
+          "dark_acolyte",
+          "zombie"
+        ],
+        "heal": 0.4,
+        "give": [
+          {
+            "item": "holy_water",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "title": "Оссуарий",
+        "text": "Стены сложены из костей.",
+        "enemies": [
+          "skeleton",
+          "bone_archer",
+          "ghost"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Зал Мордрика",
+        "text": "Чёрный рыцарь поднимает меч.",
+        "enemies": [
+          "mordrik",
+          "skeleton"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 72,
+      "gold": 72,
+      "items": [
+        {
+          "item": "bone",
+          "qty": 3
+        },
+        {
+          "item": "grave_dust",
+          "qty": 1
+        },
+        {
+          "item": "health_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_crypt",
+      "once": false
+    },
+    "city": "ironhold"
+  },
+  "spider_nest": {
+    "name": "Паучье гнездо",
+    "minLevel": 6,
+    "desc": "Пещера, затянутая паутиной. Яд здесь повсюду.",
+    "intro": "Нити паутины блестят в темноте. Что-то огромное шевелится дальше.",
+    "rooms": [
+      {
+        "title": "Паутинные ворота",
+        "text": "Липкие нити рвутся под рукой.",
+        "enemies": [
+          "spiderling",
+          "spiderling",
+          "spiderling"
+        ]
+      },
+      {
+        "title": "Кокон-галерея",
+        "text": "Из коконов торчат чьи-то сапоги.",
+        "enemies": [
+          "cave_spider",
+          "spiderling"
+        ],
+        "heal": 0.3,
+        "tags": [
+          "herbs"
+        ]
+      },
+      {
+        "title": "Тёмный туннель",
+        "text": "Здесь нет света.",
+        "enemies": [
+          "cave_spider",
+          "cave_spider"
+        ],
+        "dark": true
+      },
+      {
+        "title": "Тенёта",
+        "text": "Ткач плетёт новую сеть.",
+        "enemies": [
+          "web_weaver",
+          "cave_spider"
+        ],
+        "heal": 0.35,
+        "give": [
+          {
+            "item": "antidote",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "title": "Логово паука",
+        "text": "Огромные лапы стучат по камню.",
+        "enemies": [
+          "giant_spider",
+          "spiderling"
+        ],
+        "heal": 0.4
+      },
+      {
+        "title": "Гнездо Королевы",
+        "text": "Над вами нависает Арахна.",
+        "enemies": [
+          "spider_queen",
+          "spiderling"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 94,
+      "gold": 88,
+      "items": [
+        {
+          "item": "spider_silk_roll",
+          "qty": 3
+        },
+        {
+          "item": "antidote",
+          "qty": 2
+        },
+        {
+          "item": "health_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_spider_nest",
+      "once": false
+    },
+    "city": "mistford"
+  },
+  "poison_bog": {
+    "name": "Ядовитое болото",
+    "minLevel": 7,
+    "desc": "Туманное болото. Здесь растут редкие травы и водится странная рыба.",
+    "intro": "Туман стелется над водой. Кваканье стихает, стоит вам приблизиться.",
+    "rooms": [
+      {
+        "title": "Топкий берег",
+        "text": "Под ногами хлюпает.",
+        "enemies": [
+          "bog_frog",
+          "bog_frog"
+        ],
+        "tags": [
+          "herbs"
+        ]
+      },
+      {
+        "title": "Омут пиявок",
+        "text": "Вода кишит тёмными телами.",
+        "enemies": [
+          "leech",
+          "leech",
+          "bog_frog"
+        ],
+        "heal": 0.3,
+        "tags": [
+          "fishing"
+        ]
+      },
+      {
+        "title": "Туманная тропа",
+        "text": "Видимость нулевая.",
+        "enemies": [
+          "bog_frog",
+          "mud_brute"
+        ],
+        "heal": 0.2,
+        "dark": true
+      },
+      {
+        "title": "Заросли",
+        "text": "Целебные травы растут тут густо.",
+        "enemies": [
+          "swamp_witch",
+          "leech"
+        ],
+        "heal": 0.4,
+        "give": [
+          {
+            "item": "swamp_herb",
+            "qty": 3
+          }
+        ],
+        "tags": [
+          "herbs"
+        ]
+      },
+      {
+        "title": "Затонувший остов",
+        "text": "Корабль врос в тину.",
+        "enemies": [
+          "mud_brute",
+          "bog_frog",
+          "leech"
+        ],
+        "heal": 0.35,
+        "tags": [
+          "fishing"
+        ]
+      },
+      {
+        "title": "Логово гидры",
+        "text": "Три головы поднимаются над водой.",
+        "enemies": [
+          "bog_hydra"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 117,
+      "gold": 104,
+      "items": [
+        {
+          "item": "swamp_herb",
+          "qty": 3
+        },
+        {
+          "item": "antidote",
+          "qty": 2
+        },
+        {
+          "item": "great_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_bog",
+      "once": false
+    },
+    "city": "mistford"
+  },
+  "ice_caves": {
+    "name": "Ледяные пещеры",
+    "minLevel": 9,
+    "desc": "Заснеженные туннели в горах. Тролли, волки и призраки метели.",
+    "intro": "Вход заметён снегом. Ветер воет в глубине.",
+    "rooms": [
+      {
+        "title": "Заснеженный проход",
+        "text": "Лёд хрустит под ногами.",
+        "enemies": [
+          "frost_wolf",
+          "frost_wolf"
+        ]
+      },
+      {
+        "title": "Сталактитовый зал",
+        "text": "Ледяные иглы нависают над головой.",
+        "enemies": [
+          "ice_wraith",
+          "frost_wolf"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Тёмная расщелина",
+        "text": "Лёд поглощает свет.",
+        "enemies": [
+          "snow_troll",
+          "frost_wolf"
+        ],
+        "heal": 0.3,
+        "dark": true
+      },
+      {
+        "title": "Замёрзшее озеро",
+        "text": "Под толстым льдом что-то плавает.",
+        "enemies": [
+          "frost_mage",
+          "ice_wraith"
+        ],
+        "heal": 0.4,
+        "tags": [
+          "fishing"
+        ]
+      },
+      {
+        "title": "Берлога тролля",
+        "text": "Кости и шкуры вокруг.",
+        "enemies": [
+          "snow_troll",
+          "frost_mage"
+        ],
+        "heal": 0.35
+      },
+      {
+        "title": "Трон Ётуна",
+        "text": "Великан смотрит на вас из-под полуприкрытых век.",
+        "enemies": [
+          "ymir"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 148,
+      "gold": 136,
+      "items": [
+        {
+          "item": "wolf_pelt",
+          "qty": 2
+        },
+        {
+          "item": "frost_crystal",
+          "qty": 1
+        },
+        {
+          "item": "great_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_ice_caves",
+      "once": false
+    },
+    "city": "frosthold"
+  },
+  "fire_gorge": {
+    "name": "Огненное ущелье",
+    "minLevel": 11,
+    "desc": "Вулканическое ущелье с лавовыми реками и кузнецами-демонами.",
+    "intro": "Воздух дрожит от жара. Где-то внизу гудит гигантская кузница.",
+    "rooms": [
+      {
+        "title": "Каменная тропа",
+        "text": "Лава течёт по обе стороны.",
+        "enemies": [
+          "fire_imp",
+          "fire_imp",
+          "hellhound"
+        ]
+      },
+      {
+        "title": "Шахта угля",
+        "text": "Здесь добывают уголь и кое-что поинтереснее.",
+        "enemies": [
+          "hellhound",
+          "fire_imp"
+        ],
+        "heal": 0.3,
+        "give": [
+          {
+            "item": "coal",
+            "qty": 3
+          }
+        ],
+        "tags": [
+          "ore"
+        ]
+      },
+      {
+        "title": "Лавовый зал",
+        "text": "Жар слепит глаза.",
+        "enemies": [
+          "magma_golem",
+          "fire_imp"
+        ],
+        "heal": 0.3,
+        "dark": true
+      },
+      {
+        "title": "Кузня демонов",
+        "text": "Молоты бьют по наковальням сами собой.",
+        "enemies": [
+          "salamander",
+          "magma_golem"
+        ],
+        "heal": 0.4,
+        "tags": [
+          "ore"
+        ]
+      },
+      {
+        "title": "Ущелье пепла",
+        "text": "Пепел сыплется как снег.",
+        "enemies": [
+          "salamander",
+          "hellhound",
+          "fire_imp"
+        ],
+        "heal": 0.35
+      },
+      {
+        "title": "Горн Игнара",
+        "text": "Демон поднимает молот.",
+        "enemies": [
+          "ignar"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 189,
+      "gold": 176,
+      "items": [
+        {
+          "item": "magma_ore",
+          "qty": 1
+        },
+        {
+          "item": "coal",
+          "qty": 3
+        },
+        {
+          "item": "fire_essence",
+          "qty": 1
+        },
+        {
+          "item": "great_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_fire_gorge",
+      "once": false
+    },
+    "city": "emberfall"
+  },
+  "sunken_temple": {
+    "name": "Затонувший храм",
+    "minLevel": 13,
+    "desc": "Древний храм, поглощённый морем. Тёмная вода хранит редкую рыбу и жемчуг.",
+    "intro": "Лестница уходит под воду, но воздуха здесь хватает. Почему-то.",
+    "rooms": [
+      {
+        "title": "Затопленный вход",
+        "text": "Вода по колено.",
+        "enemies": [
+          "drowned",
+          "drowned",
+          "crab_guard"
+        ]
+      },
+      {
+        "title": "Зал колонн",
+        "text": "Колонны покрыты ракушками.",
+        "enemies": [
+          "crab_guard",
+          "drowned"
+        ],
+        "heal": 0.3,
+        "tags": [
+          "fishing"
+        ]
+      },
+      {
+        "title": "Тёмный коридор",
+        "text": "Водоросли светятся едва заметно.",
+        "enemies": [
+          "sea_serpent",
+          "drowned"
+        ],
+        "heal": 0.3,
+        "dark": true
+      },
+      {
+        "title": "Алтарь морских дев",
+        "text": "Здесь поют.",
+        "enemies": [
+          "siren",
+          "drowned"
+        ],
+        "heal": 0.4,
+        "give": [
+          {
+            "item": "sea_pearl",
+            "qty": 1
+          }
+        ],
+        "tags": [
+          "fishing"
+        ]
+      },
+      {
+        "title": "Подземное озеро",
+        "text": "Вода чёрная, как чернила.",
+        "enemies": [
+          "sea_serpent",
+          "crab_guard",
+          "siren"
+        ],
+        "heal": 0.35,
+        "tags": [
+          "fishing"
+        ]
+      },
+      {
+        "title": "Святилище Кракена",
+        "text": "Жрец воздевает руки.",
+        "enemies": [
+          "kraken_priest",
+          "drowned"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 234,
+      "gold": 216,
+      "items": [
+        {
+          "item": "sea_pearl",
+          "qty": 1
+        },
+        {
+          "item": "kelp",
+          "qty": 3
+        },
+        {
+          "item": "superior_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_sunken_temple",
+      "once": false
+    },
+    "city": "tidehaven"
+  },
+  "arcane_tower": {
+    "name": "Башня безумного мага",
+    "minLevel": 15,
+    "desc": "Многоэтажная башня, где магия вышла из-под контроля.",
+    "intro": "Двери открыты, на лестнице никого. Лампы горят сами по себе.",
+    "rooms": [
+      {
+        "title": "Холл",
+        "text": "Мраморный пол и тихие шаги.",
+        "enemies": [
+          "mana_wisp",
+          "mana_wisp",
+          "arcane_construct"
+        ]
+      },
+      {
+        "title": "Лаборатория",
+        "text": "Колбы и странные запахи.",
+        "enemies": [
+          "arcane_construct",
+          "spellblade"
+        ],
+        "heal": 0.3,
+        "give": [
+          {
+            "item": "mana_potion",
+            "qty": 2
+          }
+        ]
+      },
+      {
+        "title": "Библиотека",
+        "text": "Книги летают сами.",
+        "enemies": [
+          "spellblade",
+          "mana_wisp",
+          "mana_wisp"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Тёмный этаж",
+        "text": "Освещение погасло.",
+        "enemies": [
+          "gargoyle",
+          "arcane_construct"
+        ],
+        "heal": 0.35,
+        "dark": true
+      },
+      {
+        "title": "Обсерватория",
+        "text": "Звёзды видны сквозь потолок.",
+        "enemies": [
+          "spellblade",
+          "gargoyle",
+          "mana_wisp"
+        ],
+        "heal": 0.4
+      },
+      {
+        "title": "Кабинет Эльдрика",
+        "text": "Призрачный маг поднимает посох.",
+        "enemies": [
+          "eldric"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 288,
+      "gold": 264,
+      "items": [
+        {
+          "item": "mana_crystal",
+          "qty": 1
+        },
+        {
+          "item": "arcane_dust",
+          "qty": 2
+        },
+        {
+          "item": "great_mana",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_arcane_tower",
+      "once": false
+    },
+    "city": "arcanum"
+  },
+  "bandit_hideout": {
+    "name": "Логово бандитов",
+    "minLevel": 17,
+    "desc": "Лагерь разбойников в старом форте. Здесь прячут краденое.",
+    "intro": "Над воротами висит чёрный лис на флаге. Охрана небрежна — или это ловушка.",
+    "rooms": [
+      {
+        "title": "Внешний двор",
+        "text": "Костры, бочки, ящики.",
+        "enemies": [
+          "thug",
+          "thug",
+          "crossbowman"
+        ]
+      },
+      {
+        "title": "Казармы",
+        "text": "Разбойники играют в кости.",
+        "enemies": [
+          "cutthroat",
+          "thug"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Тёмный подвал",
+        "text": "Склад краденого.",
+        "enemies": [
+          "cutthroat",
+          "crossbowman",
+          "cutthroat"
+        ],
+        "heal": 0.3,
+        "dark": true,
+        "give": [
+          {
+            "item": "lockpicks",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "title": "Оружейная",
+        "text": "Полки с оружием.",
+        "enemies": [
+          "bandit_mage",
+          "crossbowman"
+        ],
+        "heal": 0.4
+      },
+      {
+        "title": "Зал совета",
+        "text": "Атаман ждёт.",
+        "enemies": [
+          "thug",
+          "bandit_mage",
+          "cutthroat"
+        ],
+        "heal": 0.35
+      },
+      {
+        "title": "Покои атамана",
+        "text": "Чёрный Лис смеётся.",
+        "enemies": [
+          "black_fox",
+          "cutthroat"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 351,
+      "gold": 336,
+      "items": [
+        {
+          "item": "bandit_purse",
+          "qty": 2
+        },
+        {
+          "item": "stolen_ring",
+          "qty": 1
+        },
+        {
+          "item": "superior_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_bandits",
+      "once": false
+    },
+    "city": "blackfort"
+  },
+  "sand_tomb": {
+    "name": "Гробница песков",
+    "minLevel": 19,
+    "desc": "Древняя гробница в пустыне. Проклятия, скарабеи и сфинкс.",
+    "intro": "Песок засыпает вход. Вы слышите шорох под ногами.",
+    "rooms": [
+      {
+        "title": "Врата гробницы",
+        "text": "Иероглифы светятся.",
+        "enemies": [
+          "mummy",
+          "scarab_swarm"
+        ]
+      },
+      {
+        "title": "Зал скарабеев",
+        "text": "Всё шевелится.",
+        "enemies": [
+          "scarab_swarm",
+          "scarab_swarm",
+          "mummy"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Тёмный проход",
+        "text": "Свет не горит.",
+        "enemies": [
+          "sand_wraith",
+          "mummy"
+        ],
+        "heal": 0.3,
+        "dark": true
+      },
+      {
+        "title": "Сокровищница",
+        "text": "Золото блестит. Слишком хорошо.",
+        "enemies": [
+          "anubis_guard",
+          "sand_wraith"
+        ],
+        "heal": 0.4,
+        "give": [
+          {
+            "item": "scarab",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "title": "Зал загадок",
+        "text": "Каменные таблички с вопросами.",
+        "enemies": [
+          "anubis_guard",
+          "mummy",
+          "scarab_swarm"
+        ],
+        "heal": 0.35
+      },
+      {
+        "title": "Святилище Сфинкса",
+        "text": "Сфинкс открывает глаза.",
+        "enemies": [
+          "sphinx"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 414,
+      "gold": 416,
+      "items": [
+        {
+          "item": "scarab",
+          "qty": 1
+        },
+        {
+          "item": "sand_glass",
+          "qty": 2
+        },
+        {
+          "item": "superior_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_sand_tomb",
+      "once": false
+    },
+    "city": "sandreach"
+  },
+  "dragon_lair": {
+    "name": "Драконье логово",
+    "minLevel": 21,
+    "desc": "Гора, где спит дракон. Лучшие сокровища и самые опасные враги.",
+    "intro": "Тепло тянется из пещеры. Под ногами — обгоревшие кости.",
+    "rooms": [
+      {
+        "title": "Склон горы",
+        "text": "Тропа усыпана чешуёй.",
+        "enemies": [
+          "drakeling",
+          "drakeling",
+          "drakeling"
+        ]
+      },
+      {
+        "title": "Казарма драконидов",
+        "text": "Тут живут верные слуги дракона.",
+        "enemies": [
+          "dragonkin_guard",
+          "drakeling"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Пещера пепла",
+        "text": "Темно и жарко.",
+        "enemies": [
+          "drake",
+          "drakeling"
+        ],
+        "heal": 0.3,
+        "dark": true
+      },
+      {
+        "title": "Храм культа",
+        "text": "Алтарь залит золотом.",
+        "enemies": [
+          "dragon_cultist",
+          "dragonkin_guard"
+        ],
+        "heal": 0.4,
+        "give": [
+          {
+            "item": "holy_water",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "title": "Выводок",
+        "text": "Яйца и клыки.",
+        "enemies": [
+          "drake",
+          "dragon_cultist",
+          "drakeling"
+        ],
+        "heal": 0.35
+      },
+      {
+        "title": "Сокровищница Вальдрагора",
+        "text": "Дракон поднимает голову.",
+        "enemies": [
+          "valdragor"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 540,
+      "gold": 560,
+      "items": [
+        {
+          "item": "drake_scale",
+          "qty": 2
+        },
+        {
+          "item": "dragon_blood",
+          "qty": 1
+        },
+        {
+          "item": "supreme_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_dragon_lair",
+      "once": false
+    },
+    "city": "dragonrest"
+  },
+  "chaos_rift": {
+    "name": "Разлом Хаоса",
+    "minLevel": 25,
+    "desc": "Конец известных земель. Здесь реальность трещит. Хранитель изумрудов ждёт.",
+    "intro": "Небо раскололось. В трещине вы видите семь вспышек.",
+    "rooms": [
+      {
+        "title": "Край разлома",
+        "text": "Реальность искажается.",
+        "enemies": [
+          "chaos_spawn",
+          "chaos_spawn",
+          "void_stalker"
+        ]
+      },
+      {
+        "title": "Парящие острова",
+        "text": "Камни плывут в пустоте.",
+        "enemies": [
+          "void_stalker",
+          "twisted_knight"
+        ],
+        "heal": 0.3
+      },
+      {
+        "title": "Зал теней",
+        "text": "Тьма поглощает свет.",
+        "enemies": [
+          "chaos_priest",
+          "void_stalker"
+        ],
+        "heal": 0.3,
+        "dark": true
+      },
+      {
+        "title": "Сад искажений",
+        "text": "Растения тянутся к вам.",
+        "enemies": [
+          "twisted_knight",
+          "chaos_spawn",
+          "chaos_spawn"
+        ],
+        "heal": 0.35,
+        "give": [
+          {
+            "item": "panacea",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "title": "Храм Хаоса",
+        "text": "Жрецы шепчут имена изумрудов.",
+        "enemies": [
+          "chaos_priest",
+          "twisted_knight",
+          "void_stalker"
+        ],
+        "heal": 0.4
+      },
+      {
+        "title": "Сердце разлома",
+        "text": "Страж Изумрудов поднимает руки.",
+        "enemies": [
+          "emerald_guardian"
+        ],
+        "heal": 0.5,
+        "boss": true
+      }
+    ],
+    "rewards": {
+      "xp": 810,
+      "gold": 800,
+      "items": [
+        {
+          "item": "chaos_shard",
+          "qty": 2
+        },
+        {
+          "item": "void_essence",
+          "qty": 1
+        },
+        {
+          "item": "supreme_potion",
+          "qty": 1
+        }
+      ],
+      "achievement": "clear_chaos_rift",
+      "once": false
+    },
+    "city": "worldsend"
+  }
+}

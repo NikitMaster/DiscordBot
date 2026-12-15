@@ -1,0 +1,663 @@
+{
+  "night_eyes": {
+    "kind": "passive",
+    "power": 1,
+    "description": "Видит в темноте: игнорирует штраф тёмных комнат, меткость +5.",
+    "id": "night_eyes",
+    "name": "Ночное зрение",
+    "mechanic": "darkvision",
+    "cost": 2,
+    "builtin": true
+  },
+  "sprint": {
+    "kind": "active",
+    "power": 1,
+    "description": "Стремительный бросок вперёд.",
+    "id": "sprint",
+    "name": "Рывок",
+    "mechanic": "speed",
+    "cost": 2,
+    "builtin": true,
+    "exec": "(api) => ({ text: api.character.name + ' рвётся вперёд! Бросок d20: ' + api.roll(20) })"
+  },
+  "s_21d5c1d9": {
+    "kind": "passive",
+    "power": 2,
+    "description": "Значительное увеличение базовой скорости перемещения в бою.",
+    "name": "Сверхзвуковой бег",
+    "mechanic": "speed",
+    "cost": 2,
+    "authorId": "758633748807155722",
+    "authorName": "sonic_x1",
+    "id": "s_21d5c1d9",
+    "createdAt": 1797058862247
+  },
+  "s_7f634325": {
+    "kind": "passive",
+    "power": 1,
+    "description": "Естественные иглы защищают тело от физических атак.",
+    "name": "Игольчатая броня",
+    "mechanic": "natural_armor",
+    "cost": 2,
+    "authorId": "758633748807155722",
+    "authorName": "sonic_x1",
+    "id": "s_7f634325",
+    "createdAt": 1797058862251
+  },
+  "s_afe98dbf": {
+    "kind": "passive",
+    "power": 1,
+    "description": "Специализируется исключительно на контактном оружии ближней дистанции: урон оружием +1, меткость +1.",
+    "name": "Мастер ближнего боя",
+    "mechanic": "melee_mastery",
+    "cost": 1,
+    "authorId": "758633748807155722",
+    "authorName": "sonic_x1",
+    "id": "s_afe98dbf",
+    "createdAt": 1797058862254
+  },
+  "s_00139407": {
+    "name": "Хаос Контроль",
+    "description": "Тратит 5 здоровья, 10 выносливости и 3 маны. Нужен изумруд Хаоса в инвентаре: выберите один из семи, и сработает его особая сила.",
+    "kind": "active",
+    "mechanic": "minor_magic",
+    "power": 2,
+    "cost": 5,
+    "generated": true,
+    "authorName": "sonic_x1",
+    "createdBy": "758633748807155722",
+    "id": "s_00139407",
+    "createdAt": 1797059799499,
+    "costs": {
+      "hp": 5,
+      "stamina": 10,
+      "mana": 3
+    },
+    "choose": {
+      "tag": "chaos_emerald",
+      "label": "Изумруд Хаоса"
+    }
+  },
+  "keen_eye": {
+    "id": "keen_eye",
+    "name": "Меткий глаз",
+    "description": "Привычка целиться: меткость +5.",
+    "kind": "passive",
+    "mechanic": "skill_bonus",
+    "power": 1,
+    "cost": 2,
+    "builtin": true
+  },
+  "sniper_eye": {
+    "id": "sniper_eye",
+    "name": "Снайперский взгляд",
+    "description": "Зоркость хищника: меткость +10.",
+    "kind": "passive",
+    "mechanic": "skill_bonus",
+    "power": 2,
+    "cost": 4,
+    "builtin": true
+  },
+  "light_step": {
+    "id": "light_step",
+    "name": "Лёгкая поступь",
+    "description": "Быстрые ноги: шанс второго хода +8%, уклонение +2.",
+    "kind": "passive",
+    "mechanic": "speed",
+    "power": 1,
+    "cost": 1,
+    "builtin": true
+  },
+  "thick_hide": {
+    "id": "thick_hide",
+    "name": "Толстая шкура",
+    "description": "Грубая кожа: броня +1.",
+    "kind": "passive",
+    "mechanic": "natural_armor",
+    "power": 1,
+    "cost": 2,
+    "builtin": true
+  },
+  "stone_skin_p": {
+    "id": "stone_skin_p",
+    "name": "Каменная кожа",
+    "description": "Кожа тверда как камень: броня +2.",
+    "kind": "passive",
+    "mechanic": "natural_armor",
+    "power": 2,
+    "cost": 4,
+    "builtin": true
+  },
+  "scales": {
+    "id": "scales",
+    "name": "Чешуя",
+    "description": "Плотная чешуя: броня +2.",
+    "kind": "passive",
+    "mechanic": "natural_armor",
+    "power": 2,
+    "cost": 4,
+    "builtin": true
+  },
+  "pain_tolerance": {
+    "id": "pain_tolerance",
+    "name": "Стойкость к боли",
+    "description": "Входящий урон снижен на 15%.",
+    "kind": "passive",
+    "mechanic": "resist",
+    "power": 1,
+    "cost": 2,
+    "builtin": true
+  },
+  "hunter_eye": {
+    "id": "hunter_eye",
+    "name": "Глаз охотника",
+    "description": "Шанс критического удара +5%.",
+    "kind": "passive",
+    "mechanic": "crit_up",
+    "power": 1,
+    "cost": 2,
+    "builtin": true
+  },
+  "deadly_aim": {
+    "id": "deadly_aim",
+    "name": "Смертельная точность",
+    "description": "Шанс критического удара +10%.",
+    "kind": "passive",
+    "mechanic": "crit_up",
+    "power": 2,
+    "cost": 4,
+    "builtin": true
+  },
+  "vitality": {
+    "id": "vitality",
+    "name": "Живучесть",
+    "description": "Лечит 2 здоровья в начале каждого вашего хода в бою (вне боя не работает).",
+    "kind": "passive",
+    "mechanic": "regen",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "blessing": {
+    "id": "blessing",
+    "name": "Благословение",
+    "description": "Мягкое лечение в бою: +2 здоровья каждый ваш ход (только в бою).",
+    "kind": "passive",
+    "mechanic": "healing",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "healing_aura": {
+    "id": "healing_aura",
+    "name": "Целительная аура",
+    "description": "Сильное лечение в бою: +4 здоровья каждый ваш ход (только в бою).",
+    "kind": "passive",
+    "mechanic": "healing",
+    "power": 2,
+    "cost": 6,
+    "builtin": true
+  },
+  "bloodthirst": {
+    "id": "bloodthirst",
+    "name": "Жажда крови",
+    "description": "Часть нанесённого урона (25%) возвращается здоровьем.",
+    "kind": "passive",
+    "mechanic": "lifesteal",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "treasure_sense": {
+    "id": "treasure_sense",
+    "name": "Чутьё на добычу",
+    "description": "Шанс выпадения добычи +6%.",
+    "kind": "passive",
+    "mechanic": "loot_luck",
+    "power": 1,
+    "cost": 1,
+    "builtin": true
+  },
+  "treasure_hunter": {
+    "id": "treasure_hunter",
+    "name": "Кладоискатель",
+    "description": "Шанс выпадения добычи +12%.",
+    "kind": "passive",
+    "mechanic": "loot_luck",
+    "power": 2,
+    "cost": 2,
+    "builtin": true
+  },
+  "bull_strength": {
+    "id": "bull_strength",
+    "name": "Сила быка",
+    "description": "Сила +1.",
+    "kind": "passive",
+    "mechanic": "stat_boost",
+    "power": 1,
+    "cost": 2,
+    "builtin": true,
+    "stat": "str"
+  },
+  "titan_strength": {
+    "id": "titan_strength",
+    "name": "Сила титана",
+    "description": "Сила +2.",
+    "kind": "passive",
+    "mechanic": "stat_boost",
+    "power": 2,
+    "cost": 4,
+    "builtin": true,
+    "stat": "str"
+  },
+  "cat_grace": {
+    "id": "cat_grace",
+    "name": "Кошачья грация",
+    "description": "Ловкость +1.",
+    "kind": "passive",
+    "mechanic": "stat_boost",
+    "power": 1,
+    "cost": 2,
+    "builtin": true,
+    "stat": "dex"
+  },
+  "wind_dancer": {
+    "id": "wind_dancer",
+    "name": "Танцор ветра",
+    "description": "Ловкость +2.",
+    "kind": "passive",
+    "mechanic": "stat_boost",
+    "power": 2,
+    "cost": 4,
+    "builtin": true,
+    "stat": "dex"
+  },
+  "iron_health": {
+    "id": "iron_health",
+    "name": "Железное здоровье",
+    "description": "Телосложение +1.",
+    "kind": "passive",
+    "mechanic": "stat_boost",
+    "power": 1,
+    "cost": 2,
+    "builtin": true,
+    "stat": "con"
+  },
+  "sharp_mind": {
+    "id": "sharp_mind",
+    "name": "Острый разум",
+    "description": "Интеллект +1.",
+    "kind": "passive",
+    "mechanic": "stat_boost",
+    "power": 1,
+    "cost": 2,
+    "builtin": true,
+    "stat": "int"
+  },
+  "ancient_wisdom": {
+    "id": "ancient_wisdom",
+    "name": "Мудрость веков",
+    "description": "Мудрость +1.",
+    "kind": "passive",
+    "mechanic": "stat_boost",
+    "power": 1,
+    "cost": 2,
+    "builtin": true,
+    "stat": "wis"
+  },
+  "charm": {
+    "id": "charm",
+    "name": "Обаяние",
+    "description": "Харизма +1.",
+    "kind": "passive",
+    "mechanic": "stat_boost",
+    "power": 1,
+    "cost": 2,
+    "builtin": true,
+    "stat": "cha"
+  },
+  "heavy_hand": {
+    "id": "heavy_hand",
+    "name": "Тяжёлая рука",
+    "description": "Урон оружием +1.",
+    "kind": "passive",
+    "mechanic": "strike",
+    "power": 1,
+    "cost": 2,
+    "builtin": true
+  },
+  "weapon_master": {
+    "id": "weapon_master",
+    "name": "Мастер оружия",
+    "description": "Урон оружием +2.",
+    "kind": "passive",
+    "mechanic": "strike",
+    "power": 2,
+    "cost": 4,
+    "builtin": true
+  },
+  "feather_light": {
+    "id": "feather_light",
+    "name": "Лёгкость пёрышка",
+    "description": "Уклонение +5.",
+    "kind": "passive",
+    "mechanic": "flight",
+    "power": 1,
+    "cost": 4,
+    "builtin": true
+  },
+  "lore_keeper": {
+    "id": "lore_keeper",
+    "name": "Знаток легенд",
+    "description": "Знает старые предания: опыт за победы +6%.",
+    "kind": "passive",
+    "mechanic": "lore",
+    "power": 1,
+    "cost": 1,
+    "builtin": true
+  },
+  "tracker": {
+    "id": "tracker",
+    "name": "Следопыт",
+    "description": "Читает следы: инициатива +2, шанс добычи +4%.",
+    "kind": "passive",
+    "mechanic": "tracking",
+    "power": 1,
+    "cost": 1,
+    "builtin": true
+  },
+  "gust": {
+    "id": "gust",
+    "name": "Порыв ветра",
+    "description": "Мгновенное ускорение на 3 хода.",
+    "kind": "active",
+    "mechanic": "speed",
+    "power": 2,
+    "cost": 3,
+    "builtin": true
+  },
+  "power_strike": {
+    "id": "power_strike",
+    "name": "Мощный удар",
+    "description": "Удар оружием с бонусом +2 к урону.",
+    "kind": "active",
+    "mechanic": "strike",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "crushing_blow": {
+    "id": "crushing_blow",
+    "name": "Сокрушающий удар",
+    "description": "Тяжёлый удар оружием с бонусом +4 к урону.",
+    "kind": "active",
+    "mechanic": "strike",
+    "power": 2,
+    "cost": 5,
+    "builtin": true,
+    "costs": {
+      "stamina": 6
+    }
+  },
+  "skull_bash": {
+    "id": "skull_bash",
+    "name": "Удар в голову",
+    "description": "Удар оружием, шанс оглушить цель.",
+    "kind": "active",
+    "mechanic": "stun",
+    "power": 1,
+    "cost": 4,
+    "builtin": true
+  },
+  "poison_blade": {
+    "id": "poison_blade",
+    "name": "Ядовитый клинок",
+    "description": "Удар оружием, цель отравляется.",
+    "kind": "active",
+    "mechanic": "venom",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "deadly_venom": {
+    "id": "deadly_venom",
+    "name": "Смертельный яд",
+    "description": "Укус с ядом: отравление почти наверняка.",
+    "kind": "active",
+    "mechanic": "venom",
+    "power": 2,
+    "cost": 5,
+    "builtin": true,
+    "combat": [
+      {
+        "type": "damage",
+        "school": "physical",
+        "weapon": true,
+        "perPower": 0,
+        "apply": {
+          "effect": "poison",
+          "chance": 95,
+          "turns": 5
+        }
+      }
+    ],
+    "costs": {
+      "stamina": 6
+    }
+  },
+  "blood_bite": {
+    "id": "blood_bite",
+    "name": "Кровавый укус",
+    "description": "Удар оружием, половина урона возвращается здоровьем.",
+    "kind": "active",
+    "mechanic": "lifesteal",
+    "power": 1,
+    "cost": 4,
+    "builtin": true
+  },
+  "magic_missile": {
+    "id": "magic_missile",
+    "name": "Магический снаряд",
+    "description": "Снаряд чистой магии: урон от Интеллекта, игнорирует броню.",
+    "kind": "active",
+    "mechanic": "minor_magic",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "fireball": {
+    "id": "fireball",
+    "name": "Огненный шар",
+    "description": "Магический огонь: урон и горение цели.",
+    "kind": "active",
+    "mechanic": "minor_magic",
+    "power": 2,
+    "cost": 5,
+    "builtin": true,
+    "combat": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "stat": "int",
+        "base": 3,
+        "perPower": 1,
+        "apply": {
+          "effect": "burn",
+          "chance": 80,
+          "turns": 2
+        }
+      }
+    ],
+    "costs": {
+      "mana": 6
+    }
+  },
+  "frost_arrow": {
+    "id": "frost_arrow",
+    "name": "Ледяная стрела",
+    "description": "Ледяной снаряд замедляет цель.",
+    "kind": "active",
+    "mechanic": "minor_magic",
+    "power": 1,
+    "cost": 3,
+    "builtin": true,
+    "combat": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "stat": "int",
+        "base": 2,
+        "apply": {
+          "effect": "slow",
+          "chance": 75,
+          "turns": 3
+        }
+      }
+    ]
+  },
+  "blinding_flash": {
+    "id": "blinding_flash",
+    "name": "Слепящая вспышка",
+    "description": "Ослепляет врага на 2 хода.",
+    "kind": "active",
+    "mechanic": "minor_magic",
+    "power": 1,
+    "cost": 3,
+    "builtin": true,
+    "combat": [
+      {
+        "type": "effect",
+        "target": "enemy",
+        "effect": "blind",
+        "turns": 2,
+        "chance": 90
+      }
+    ]
+  },
+  "intimidating_shout": {
+    "id": "intimidating_shout",
+    "name": "Устрашающий крик",
+    "description": "Враг слабеет и бьёт на 25% слабее 3 хода.",
+    "kind": "active",
+    "mechanic": "skill_bonus",
+    "power": 1,
+    "cost": 3,
+    "builtin": true,
+    "combat": [
+      {
+        "type": "effect",
+        "target": "enemy",
+        "effect": "weaken",
+        "turns": 3,
+        "chance": 85
+      }
+    ]
+  },
+  "healing_touch": {
+    "id": "healing_touch",
+    "name": "Лечение ран",
+    "description": "Мгновенно лечит (зависит от Мудрости).",
+    "kind": "active",
+    "mechanic": "healing",
+    "power": 1,
+    "cost": 4,
+    "builtin": true
+  },
+  "great_healing": {
+    "id": "great_healing",
+    "name": "Великое исцеление",
+    "description": "Мощное лечение (зависит от Мудрости).",
+    "kind": "active",
+    "mechanic": "healing",
+    "power": 2,
+    "cost": 7,
+    "builtin": true,
+    "costs": {
+      "mana": 9
+    }
+  },
+  "second_wind_a": {
+    "id": "second_wind_a",
+    "name": "Второе дыхание",
+    "description": "Лечит и запускает регенерацию на 3 хода.",
+    "kind": "active",
+    "mechanic": "regen",
+    "power": 1,
+    "cost": 4,
+    "builtin": true
+  },
+  "stone_stance": {
+    "id": "stone_stance",
+    "name": "Каменная стойка",
+    "description": "Броня +3 на 3 хода.",
+    "kind": "active",
+    "mechanic": "natural_armor",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "ward": {
+    "id": "ward",
+    "name": "Оберег",
+    "description": "Входящий урон -25% на 3 хода.",
+    "kind": "active",
+    "mechanic": "resist",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "concentration": {
+    "id": "concentration",
+    "name": "Сосредоточение",
+    "description": "Меткость +10 и крит +10% на 3 хода.",
+    "kind": "active",
+    "mechanic": "skill_bonus",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "battle_trance": {
+    "id": "battle_trance",
+    "name": "Боевой азарт",
+    "description": "Крит и меткость на 3 хода.",
+    "kind": "active",
+    "mechanic": "crit_up",
+    "power": 1,
+    "cost": 3,
+    "builtin": true
+  },
+  "take_wing": {
+    "id": "take_wing",
+    "name": "Взлёт",
+    "description": "Резкий рост уклонения на 2 хода.",
+    "kind": "active",
+    "mechanic": "flight",
+    "power": 1,
+    "cost": 5,
+    "builtin": true,
+    "costs": {
+      "mana": 6
+    }
+  },
+  "berserk": {
+    "id": "berserk",
+    "name": "Берсерк",
+    "description": "Ярость: урон +30%, броня -1 на 3 хода.",
+    "kind": "active",
+    "mechanic": "strike",
+    "power": 2,
+    "cost": 5,
+    "builtin": true,
+    "combat": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "rage",
+        "turns": 3
+      }
+    ],
+    "costs": {
+      "stamina": 6
+    }
+  }
+}

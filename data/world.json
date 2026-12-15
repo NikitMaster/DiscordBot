@@ -1,0 +1,550 @@
+{
+  "start": "hearthvale",
+  "cities": {
+    "hearthvale": {
+      "name": "Очаговая Долина",
+      "icon": "🏡",
+      "level": 1,
+      "desc": "Тихая деревня у подножия холмов. Отсюда начинают все.",
+      "priceMul": 1.0,
+      "sellMul": 1.0,
+      "sellBonus": {},
+      "shop": [
+        "rusty_dagger",
+        "wooden_club",
+        "cloth_tunic",
+        "small_potion",
+        "health_potion",
+        "bread",
+        "bandage",
+        "antidote",
+        "rusty_pickaxe",
+        "wooden_rod",
+        "healing_herb",
+        "hearty_stew"
+      ]
+    },
+    "ironhold": {
+      "name": "Железный Оплот",
+      "icon": "⛏️",
+      "level": 3,
+      "desc": "Шахтёрский город, пропахший углём и железом.",
+      "priceMul": 0.95,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "ore": 1.4,
+        "metal": 1.4,
+        "ingot": 1.4,
+        "goblin": 1.2
+      },
+      "shop": [
+        "wooden_club",
+        "hunting_knife",
+        "iron_dagger",
+        "hand_axe",
+        "goblin_cleaver",
+        "leather_armor",
+        "rat_hide",
+        "studded_leather",
+        "goblin_mail",
+        "small_potion",
+        "health_potion",
+        "iron_pickaxe",
+        "smith_hammer",
+        "coal",
+        "iron_scrap",
+        "bandage",
+        "stamina_tonic",
+        "copper_ore",
+        "tin_ore"
+      ]
+    },
+    "mistford": {
+      "name": "Туманный Брод",
+      "icon": "🌫️",
+      "level": 6,
+      "desc": "Деревня на сваях над болотом. Здесь ценят травы и яды.",
+      "priceMul": 1.0,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "herb": 1.3,
+        "reagent": 1.3,
+        "spider": 1.3,
+        "swamp": 1.3
+      },
+      "shop": [
+        "iron_dagger",
+        "apprentice_staff",
+        "hunting_bow",
+        "spider_fang",
+        "battle_axe",
+        "rat_hide",
+        "goblin_mail",
+        "spider_silk",
+        "iron_mail",
+        "small_potion",
+        "health_potion",
+        "great_potion",
+        "antidote",
+        "swamp_herb",
+        "frog_leg",
+        "healing_herb",
+        "panacea",
+        "alchemy_kit",
+        "mushroom_soup",
+        "wooden_rod"
+      ]
+    },
+    "frosthold": {
+      "name": "Морозная Застава",
+      "icon": "❄️",
+      "level": 9,
+      "desc": "Горная крепость у ледяных пещер. Охотники покупают шкуры.",
+      "priceMul": 1.05,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "hide": 1.3,
+        "ice": 1.3,
+        "fur": 1.3
+      },
+      "shop": [
+        "apprentice_staff",
+        "hunting_bow",
+        "spider_fang",
+        "steel_longsword",
+        "ember_blade",
+        "studded_leather",
+        "mage_robe",
+        "iron_mail",
+        "frost_fur",
+        "small_potion",
+        "health_potion",
+        "great_potion",
+        "roast_meat",
+        "fish_stew",
+        "ward_elixir",
+        "frost_flask",
+        "stone_skin",
+        "stamina_tonic"
+      ]
+    },
+    "emberfall": {
+      "name": "Пепельный Горн",
+      "icon": "🌋",
+      "level": 11,
+      "desc": "Город кузнецов у вулкана. Жар не стихает ни днём, ни ночью.",
+      "priceMul": 1.0,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "fire": 1.4,
+        "ore": 1.3,
+        "essence": 1.3
+      },
+      "shop": [
+        "bandit_sabre",
+        "spider_fang",
+        "steel_longsword",
+        "war_hammer",
+        "pearl_trident",
+        "ranger_vest",
+        "bone_armor",
+        "sand_wrap",
+        "tide_scale",
+        "small_potion",
+        "health_potion",
+        "great_potion",
+        "coal",
+        "iron_ingot",
+        "fortify_elixir",
+        "greater_fire_flask",
+        "steel_pickaxe",
+        "smith_hammer",
+        "rage_tonic"
+      ]
+    },
+    "tidehaven": {
+      "name": "Приливная Гавань",
+      "icon": "⚓",
+      "level": 13,
+      "desc": "Порт с шумным рынком и солёным ветром.",
+      "priceMul": 1.0,
+      "sellMul": 1.05,
+      "sellBonus": {
+        "fish": 1.5,
+        "water": 1.3,
+        "gem": 1.2
+      },
+      "shop": [
+        "iron_sword",
+        "rapier",
+        "steel_longsword",
+        "ember_blade",
+        "pearl_trident",
+        "bone_armor",
+        "swamp_leather",
+        "bandit_leathers",
+        "knight_plate",
+        "health_potion",
+        "great_potion",
+        "superior_potion",
+        "reinforced_rod",
+        "wooden_rod",
+        "fish_stew",
+        "kelp",
+        "minnow",
+        "carp",
+        "stamina_tonic",
+        "regen_potion"
+      ]
+    },
+    "arcanum": {
+      "name": "Арканум",
+      "icon": "🔮",
+      "level": 15,
+      "desc": "Город магов. Башни, библиотеки и очень дорогие свитки.",
+      "priceMul": 1.1,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "mana": 1.4,
+        "arcane": 1.4,
+        "enchant": 1.4,
+        "crystal": 1.4
+      },
+      "shop": [
+        "swamp_trident",
+        "steel_longsword",
+        "war_hammer",
+        "shadow_dagger",
+        "moonlight_blade",
+        "bone_armor",
+        "swamp_leather",
+        "bandit_leathers",
+        "knight_plate",
+        "health_potion",
+        "great_potion",
+        "superior_potion",
+        "mana_potion",
+        "great_mana",
+        "small_mana",
+        "alchemy_kit",
+        "enchant_scroll",
+        "curse_scroll",
+        "focus_draught",
+        "arcane_dust",
+        "rune_stone"
+      ]
+    },
+    "blackfort": {
+      "name": "Чёрный Форт",
+      "icon": "🏴",
+      "level": 17,
+      "desc": "Вольный город на границе закона. Здесь скупают всё без вопросов.",
+      "priceMul": 1.0,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "loot": 1.5,
+        "trophy": 1.3,
+        "bandit": 1.3
+      },
+      "shop": [
+        "steel_longsword",
+        "frost_axe",
+        "ember_blade",
+        "arcane_blade",
+        "moonlight_blade",
+        "iron_mail",
+        "sand_wrap",
+        "plate_armor",
+        "knight_plate",
+        "health_potion",
+        "great_potion",
+        "superior_potion",
+        "lockpicks",
+        "smoke_bomb",
+        "trip_wire",
+        "weakness_dust",
+        "dungeon_key",
+        "shadow_dagger"
+      ]
+    },
+    "sandreach": {
+      "name": "Песчаный Оазис",
+      "icon": "🏜️",
+      "level": 19,
+      "desc": "Караванный город в пустыне. Торговцы со всего света.",
+      "priceMul": 1.0,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "gem": 1.3,
+        "desert": 1.4,
+        "cloth": 1.2
+      },
+      "shop": [
+        "frost_axe",
+        "war_hammer",
+        "shadow_dagger",
+        "pearl_trident",
+        "sandstorm_khopesh",
+        "iron_mail",
+        "sand_wrap",
+        "plate_armor",
+        "knight_plate",
+        "health_potion",
+        "great_potion",
+        "superior_potion",
+        "sand_glass",
+        "feather_potion",
+        "great_stamina",
+        "roast_meat",
+        "haste_elixir",
+        "holy_water"
+      ]
+    },
+    "dragonrest": {
+      "name": "Драконий Приют",
+      "icon": "🐲",
+      "level": 21,
+      "desc": "Последняя крепость перед горой дракона.",
+      "priceMul": 1.1,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "dragon": 1.5,
+        "hide": 1.2
+      },
+      "shop": [
+        "war_hammer",
+        "ember_blade",
+        "arcane_blade",
+        "pearl_trident",
+        "sandstorm_khopesh",
+        "swamp_leather",
+        "frost_fur",
+        "plate_armor",
+        "knight_plate",
+        "great_potion",
+        "superior_potion",
+        "supreme_potion",
+        "holy_water",
+        "thunder_flask",
+        "fortify_elixir",
+        "panacea",
+        "great_stamina"
+      ]
+    },
+    "worldsend": {
+      "name": "Край Мира",
+      "icon": "🌀",
+      "level": 25,
+      "desc": "Последний лагерь у разлома. Цены кусаются, выбора мало.",
+      "priceMul": 1.25,
+      "sellMul": 1.0,
+      "sellBonus": {
+        "chaos": 1.5,
+        "essence": 1.3
+      },
+      "shop": [
+        "arcane_blade",
+        "pearl_trident",
+        "moonlight_blade",
+        "sandstorm_khopesh",
+        "dragon_fang",
+        "frost_fur",
+        "bandit_leathers",
+        "tide_scale",
+        "magma_plate",
+        "great_potion",
+        "superior_potion",
+        "supreme_potion",
+        "panacea",
+        "great_mana",
+        "thunder_flask",
+        "regen_potion"
+      ]
+    }
+  },
+  "routes": [
+    {
+      "from": "hearthvale",
+      "to": "ironhold",
+      "cost": 15,
+      "danger": 35,
+      "encounters": [
+        [
+          "rat",
+          "giant_rat"
+        ],
+        [
+          "goblin",
+          "goblin"
+        ]
+      ],
+      "text": "Дорога через холмы и старый тракт."
+    },
+    {
+      "from": "ironhold",
+      "to": "mistford",
+      "cost": 40,
+      "danger": 40,
+      "encounters": [
+        [
+          "skeleton",
+          "bone_archer"
+        ],
+        [
+          "goblin_archer",
+          "goblin_miner"
+        ]
+      ],
+      "text": "Тропа вдоль разрушенных шахт."
+    },
+    {
+      "from": "ironhold",
+      "to": "frosthold",
+      "cost": 70,
+      "danger": 40,
+      "encounters": [
+        [
+          "cave_spider",
+          "spiderling"
+        ],
+        [
+          "giant_rat",
+          "plague_rat"
+        ]
+      ],
+      "text": "Подъём в горы по каменистой тропе."
+    },
+    {
+      "from": "mistford",
+      "to": "tidehaven",
+      "cost": 90,
+      "danger": 45,
+      "encounters": [
+        [
+          "bog_frog",
+          "leech"
+        ],
+        [
+          "mud_brute"
+        ]
+      ],
+      "text": "Через топи к морскому берегу."
+    },
+    {
+      "from": "frosthold",
+      "to": "emberfall",
+      "cost": 110,
+      "danger": 45,
+      "encounters": [
+        [
+          "frost_wolf"
+        ],
+        [
+          "fire_imp",
+          "fire_imp"
+        ]
+      ],
+      "text": "Перевал, где лёд встречает пепел."
+    },
+    {
+      "from": "tidehaven",
+      "to": "arcanum",
+      "cost": 130,
+      "danger": 45,
+      "encounters": [
+        [
+          "drowned",
+          "crab_guard"
+        ],
+        [
+          "mana_wisp",
+          "mana_wisp"
+        ]
+      ],
+      "text": "Прибрежная дорога к городу магов."
+    },
+    {
+      "from": "emberfall",
+      "to": "blackfort",
+      "cost": 150,
+      "danger": 50,
+      "encounters": [
+        [
+          "hellhound",
+          "fire_imp"
+        ],
+        [
+          "thug",
+          "crossbowman"
+        ]
+      ],
+      "text": "Пыльная дорога через выжженную равнину."
+    },
+    {
+      "from": "arcanum",
+      "to": "blackfort",
+      "cost": 160,
+      "danger": 50,
+      "encounters": [
+        [
+          "spellblade"
+        ],
+        [
+          "thug",
+          "cutthroat"
+        ]
+      ],
+      "text": "Старый тракт, где часто пропадают караваны."
+    },
+    {
+      "from": "blackfort",
+      "to": "sandreach",
+      "cost": 190,
+      "danger": 50,
+      "encounters": [
+        [
+          "cutthroat",
+          "crossbowman"
+        ],
+        [
+          "scarab_swarm",
+          "mummy"
+        ]
+      ],
+      "text": "Через дюны к оазису."
+    },
+    {
+      "from": "sandreach",
+      "to": "dragonrest",
+      "cost": 230,
+      "danger": 55,
+      "encounters": [
+        [
+          "mummy",
+          "sand_wraith"
+        ],
+        [
+          "drakeling",
+          "drakeling"
+        ]
+      ],
+      "text": "Горная дорога в тени вулканов."
+    },
+    {
+      "from": "dragonrest",
+      "to": "worldsend",
+      "cost": 280,
+      "danger": 60,
+      "encounters": [
+        [
+          "drake"
+        ],
+        [
+          "chaos_spawn",
+          "chaos_spawn"
+        ]
+      ],
+      "text": "Последний путь, дальше нет дорог."
+    }
+  ]
+}

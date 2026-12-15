@@ -1,0 +1,3429 @@
+{
+  "rusty_dagger": {
+    "name": "Ржавый кинжал",
+    "type": "weapon",
+    "rarity": "common",
+    "buy": 10,
+    "sell": 4,
+    "desc": "Старый, но острый кинжал. Лёгкое оружие: урон от Ловкости.",
+    "weapon": {
+      "min": 2,
+      "max": 4,
+      "stat": "dex"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "wooden_club": {
+    "name": "Деревянная дубина",
+    "type": "weapon",
+    "rarity": "common",
+    "buy": 18,
+    "sell": 7,
+    "desc": "Тяжёлая палка. Урон от Силы.",
+    "weapon": {
+      "min": 2,
+      "max": 5,
+      "stat": "str"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "hunting_knife": {
+    "name": "Охотничий нож",
+    "type": "weapon",
+    "rarity": "common",
+    "buy": 24,
+    "sell": 10,
+    "desc": "Лёгкий и удобный нож.",
+    "weapon": {
+      "min": 2,
+      "max": 5,
+      "stat": "dex"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "short_sword": {
+    "name": "Короткий меч",
+    "type": "weapon",
+    "rarity": "common",
+    "buy": 45,
+    "sell": 18,
+    "desc": "Надёжный клинок новичка.",
+    "weapon": {
+      "min": 3,
+      "max": 6,
+      "stat": "str"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "iron_dagger": {
+    "name": "Железный кинжал",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": 80,
+    "sell": 32,
+    "desc": "Хорошо сбалансирован. Урон от Ловкости.",
+    "weapon": {
+      "min": 3,
+      "max": 6,
+      "stat": "dex"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "spear": {
+    "name": "Копьё",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": 90,
+    "sell": 36,
+    "desc": "Длинное древковое оружие.",
+    "weapon": {
+      "min": 4,
+      "max": 7,
+      "stat": "str"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "hand_axe": {
+    "name": "Ручной топор",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": 95,
+    "sell": 38,
+    "desc": "Рубит кости и доспехи.",
+    "weapon": {
+      "min": 4,
+      "max": 8,
+      "stat": "str"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "apprentice_staff": {
+    "name": "Посох ученика",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": 110,
+    "sell": 44,
+    "desc": "Усиливает магию: сила магии +1.",
+    "weapon": {
+      "min": 2,
+      "max": 4,
+      "stat": "str"
+    },
+    "mods": {
+      "magicPower": 1
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "rapier": {
+    "name": "Рапира",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 220,
+    "sell": 88,
+    "desc": "Быстрый колющий клинок. Шанс крита +3%.",
+    "weapon": {
+      "min": 5,
+      "max": 9,
+      "stat": "dex"
+    },
+    "mods": {
+      "crit": 3
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "battle_axe": {
+    "name": "Боевой топор",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 260,
+    "sell": 104,
+    "desc": "Тяжёлый удар.",
+    "weapon": {
+      "min": 6,
+      "max": 11,
+      "stat": "str"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "steel_longsword": {
+    "name": "Стальной меч",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 280,
+    "sell": 112,
+    "desc": "Длинный стальной меч.",
+    "weapon": {
+      "min": 6,
+      "max": 10,
+      "stat": "str"
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "moonlight_blade": {
+    "name": "Лунный клинок",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": 900,
+    "sell": 360,
+    "desc": "Светится в темноте. Крит +5%, меткость +3.",
+    "weapon": {
+      "min": 8,
+      "max": 13,
+      "stat": "dex"
+    },
+    "mods": {
+      "crit": 5,
+      "accuracy": 3
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "dragonbone_blade": {
+    "name": "Клинок из драконьей кости",
+    "type": "weapon",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 2500,
+    "desc": "Легендарное оружие. Продать можно, купить нельзя.",
+    "weapon": {
+      "min": 14,
+      "max": 20,
+      "stat": "str"
+    },
+    "mods": {
+      "dmgFlat": 2,
+      "crit": 4
+    },
+    "tags": [
+      "weapon",
+      "melee"
+    ]
+  },
+  "cloth_tunic": {
+    "name": "Тканевая туника",
+    "type": "armor",
+    "rarity": "common",
+    "buy": 12,
+    "sell": 5,
+    "desc": "Почти не защищает, но лучше, чем ничего.",
+    "armor": {
+      "def": 1
+    },
+    "tags": [
+      "armor"
+    ]
+  },
+  "leather_armor": {
+    "name": "Кожаный доспех",
+    "type": "armor",
+    "rarity": "common",
+    "buy": 40,
+    "sell": 16,
+    "desc": "Прочная выделанная кожа.",
+    "armor": {
+      "def": 2
+    },
+    "tags": [
+      "armor"
+    ]
+  },
+  "studded_leather": {
+    "name": "Проклёпанная кожа",
+    "type": "armor",
+    "rarity": "uncommon",
+    "buy": 110,
+    "sell": 44,
+    "desc": "Кожа с металлическими заклёпками.",
+    "armor": {
+      "def": 3
+    },
+    "tags": [
+      "armor"
+    ]
+  },
+  "mage_robe": {
+    "name": "Мантия мага",
+    "type": "armor",
+    "rarity": "uncommon",
+    "buy": 120,
+    "sell": 48,
+    "desc": "Лёгкая, мана +5.",
+    "armor": {
+      "def": 1
+    },
+    "mods": {
+      "maxMana": 5
+    },
+    "tags": [
+      "armor"
+    ]
+  },
+  "chainmail": {
+    "name": "Кольчуга",
+    "type": "armor",
+    "rarity": "uncommon",
+    "buy": 200,
+    "sell": 80,
+    "desc": "Звенья стального кольца.",
+    "armor": {
+      "def": 4
+    },
+    "tags": [
+      "armor"
+    ]
+  },
+  "plate_armor": {
+    "name": "Латный доспех",
+    "type": "armor",
+    "rarity": "rare",
+    "buy": 520,
+    "sell": 208,
+    "desc": "Тяжёлый: броня высокая, уклонение -2.",
+    "armor": {
+      "def": 6
+    },
+    "mods": {
+      "evasion": -2
+    },
+    "tags": [
+      "armor"
+    ]
+  },
+  "shadow_cloak": {
+    "name": "Плащ теней",
+    "type": "armor",
+    "rarity": "epic",
+    "buy": 850,
+    "sell": 340,
+    "desc": "Уклонение +5, броня 3.",
+    "armor": {
+      "def": 3
+    },
+    "mods": {
+      "evasion": 5
+    },
+    "tags": [
+      "armor"
+    ]
+  },
+  "small_potion": {
+    "name": "Малое зелье лечения",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 12,
+    "sell": 5,
+    "desc": "Восстанавливает 10 здоровья.",
+    "use": [
+      {
+        "type": "restore",
+        "hp": 10
+      }
+    ],
+    "tags": [
+      "consumable",
+      "potion"
+    ]
+  },
+  "health_potion": {
+    "name": "Зелье лечения",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 30,
+    "sell": 12,
+    "desc": "Восстанавливает 25 здоровья.",
+    "use": [
+      {
+        "type": "restore",
+        "hp": 25
+      }
+    ],
+    "tags": [
+      "consumable",
+      "potion"
+    ]
+  },
+  "great_potion": {
+    "name": "Большое зелье лечения",
+    "type": "consumable",
+    "rarity": "rare",
+    "buy": 85,
+    "sell": 34,
+    "desc": "Восстанавливает 55 здоровья.",
+    "use": [
+      {
+        "type": "restore",
+        "hp": 55
+      }
+    ],
+    "tags": [
+      "consumable",
+      "potion"
+    ]
+  },
+  "mana_potion": {
+    "name": "Зелье маны",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 28,
+    "sell": 11,
+    "desc": "Восстанавливает 10 маны.",
+    "use": [
+      {
+        "type": "restore",
+        "mana": 10
+      }
+    ],
+    "tags": [
+      "consumable",
+      "potion"
+    ]
+  },
+  "stamina_tonic": {
+    "name": "Тоник бодрости",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 22,
+    "sell": 9,
+    "desc": "Восстанавливает 10 выносливости.",
+    "use": [
+      {
+        "type": "restore",
+        "stamina": 10
+      }
+    ],
+    "tags": [
+      "consumable",
+      "potion"
+    ]
+  },
+  "bandage": {
+    "name": "Бинт",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 8,
+    "sell": 3,
+    "desc": "Останавливает кровотечение, лечит 3.",
+    "use": [
+      {
+        "type": "cleanse",
+        "effects": [
+          "bleed"
+        ]
+      },
+      {
+        "type": "restore",
+        "hp": 3
+      }
+    ],
+    "tags": [
+      "consumable",
+      "medicine"
+    ]
+  },
+  "antidote": {
+    "name": "Противоядие",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 15,
+    "sell": 6,
+    "desc": "Снимает яд и горение.",
+    "use": [
+      {
+        "type": "cleanse",
+        "effects": [
+          "poison",
+          "burn"
+        ]
+      }
+    ],
+    "tags": [
+      "consumable",
+      "medicine"
+    ]
+  },
+  "healing_herb": {
+    "name": "Целебная трава",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 6,
+    "sell": 2,
+    "desc": "Восстанавливает 5 здоровья.",
+    "use": [
+      {
+        "type": "restore",
+        "hp": 5
+      }
+    ],
+    "tags": [
+      "consumable",
+      "herb",
+      "reagent"
+    ]
+  },
+  "haste_elixir": {
+    "name": "Эликсир скорости",
+    "type": "consumable",
+    "rarity": "rare",
+    "buy": 60,
+    "sell": 24,
+    "desc": "Ускорение на 4 хода.",
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "haste",
+        "turns": 4
+      }
+    ],
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ]
+  },
+  "stone_skin": {
+    "name": "Каменная кожа",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 35,
+    "sell": 14,
+    "desc": "Стойка на 4 хода.",
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "guard",
+        "turns": 4
+      }
+    ],
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ]
+  },
+  "fire_flask": {
+    "name": "Огненная склянка",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 25,
+    "sell": 10,
+    "desc": "Урон огнём 6 и горение.",
+    "use": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "base": 6,
+        "stat": null,
+        "apply": {
+          "effect": "burn",
+          "chance": 80,
+          "turns": 2
+        }
+      }
+    ],
+    "tags": [
+      "consumable",
+      "throwable"
+    ]
+  },
+  "smoke_bomb": {
+    "name": "Дымовая шашка",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 30,
+    "sell": 12,
+    "desc": "Ослепляет врага на 2 хода.",
+    "use": [
+      {
+        "type": "effect",
+        "target": "enemy",
+        "effect": "blind",
+        "turns": 2,
+        "chance": 95
+      }
+    ],
+    "tags": [
+      "consumable",
+      "throwable"
+    ]
+  },
+  "hearty_stew": {
+    "name": "Сытное рагу",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 14,
+    "sell": 6,
+    "desc": "Здоровье +6, выносливость +6.",
+    "use": [
+      {
+        "type": "restore",
+        "hp": 6,
+        "stamina": 6
+      }
+    ],
+    "tags": [
+      "consumable",
+      "food"
+    ]
+  },
+  "slime_gel": {
+    "name": "Слизь",
+    "type": "material",
+    "rarity": "common",
+    "buy": 8,
+    "sell": 3,
+    "desc": "Липкая субстанция. Ценится алхимиками.",
+    "tags": [
+      "material",
+      "reagent",
+      "monster_part",
+      "slime"
+    ]
+  },
+  "goblin_ear": {
+    "name": "Ухо гоблина",
+    "type": "material",
+    "rarity": "common",
+    "buy": 9,
+    "sell": 4,
+    "desc": "Доказательство победы над гоблином.",
+    "tags": [
+      "material",
+      "monster_part",
+      "trophy",
+      "goblin"
+    ]
+  },
+  "goblin_tooth": {
+    "name": "Зуб гоблина",
+    "type": "material",
+    "rarity": "common",
+    "buy": 7,
+    "sell": 3,
+    "desc": "Грязный жёлтый клык.",
+    "tags": [
+      "material",
+      "monster_part",
+      "goblin"
+    ]
+  },
+  "cloth_scrap": {
+    "name": "Лоскут ткани",
+    "type": "material",
+    "rarity": "common",
+    "buy": 3,
+    "sell": 1,
+    "desc": "Пригодится для перевязки.",
+    "tags": [
+      "material",
+      "cloth",
+      "craft"
+    ]
+  },
+  "iron_scrap": {
+    "name": "Железный лом",
+    "type": "material",
+    "rarity": "common",
+    "buy": 10,
+    "sell": 4,
+    "desc": "Ржавый металл.",
+    "tags": [
+      "material",
+      "metal",
+      "craft"
+    ]
+  },
+  "raw_gem": {
+    "name": "Необработанный самоцвет",
+    "type": "gem",
+    "rarity": "uncommon",
+    "buy": 60,
+    "sell": 24,
+    "desc": "Мутный камень, но стоит денег.",
+    "tags": [
+      "material",
+      "gem",
+      "craft"
+    ]
+  },
+  "old_medallion": {
+    "name": "Старый медальон",
+    "type": "gem",
+    "rarity": "rare",
+    "buy": 150,
+    "sell": 60,
+    "desc": "Медальон с стёртым гербом.",
+    "tags": [
+      "material",
+      "gem",
+      "trophy"
+    ]
+  },
+  "guard_badge": {
+    "name": "Знак стражника",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 40,
+    "sell": 16,
+    "desc": "Значок гоблинской стражи.",
+    "tags": [
+      "material",
+      "trophy",
+      "goblin"
+    ]
+  },
+  "emerald_red": {
+    "name": "Красный изумруд Хаоса",
+    "type": "gem",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 500,
+    "desc": "Мощь: сокрушительный удар.",
+    "tags": [
+      "gem",
+      "chaos_emerald",
+      "legendary"
+    ],
+    "chaos": [
+      {
+        "type": "damage",
+        "school": "physical",
+        "base": 8,
+        "stat": "str"
+      }
+    ]
+  },
+  "emerald_blue": {
+    "name": "Синий изумруд Хаоса",
+    "type": "gem",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 500,
+    "desc": "Скорость: ускорение на 4 хода.",
+    "tags": [
+      "gem",
+      "chaos_emerald",
+      "legendary"
+    ],
+    "chaos": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "haste",
+        "turns": 4
+      }
+    ]
+  },
+  "emerald_green": {
+    "name": "Зелёный изумруд Хаоса",
+    "type": "gem",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 500,
+    "desc": "Исцеление: восстанавливает 15 здоровья.",
+    "tags": [
+      "gem",
+      "chaos_emerald",
+      "legendary"
+    ],
+    "chaos": [
+      {
+        "type": "restore",
+        "hp": 15
+      }
+    ]
+  },
+  "emerald_yellow": {
+    "name": "Жёлтый изумруд Хаоса",
+    "type": "gem",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 500,
+    "desc": "Барьер: стойка и оберег на 3 хода.",
+    "tags": [
+      "gem",
+      "chaos_emerald",
+      "legendary"
+    ],
+    "chaos": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "guard",
+        "turns": 3
+      },
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "ward",
+        "turns": 3
+      }
+    ]
+  },
+  "emerald_white": {
+    "name": "Белый изумруд Хаоса",
+    "type": "gem",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 500,
+    "desc": "Очищение: снимает все негативные эффекты и лечит 5.",
+    "tags": [
+      "gem",
+      "chaos_emerald",
+      "legendary"
+    ],
+    "chaos": [
+      {
+        "type": "cleanse",
+        "effects": "all"
+      },
+      {
+        "type": "restore",
+        "hp": 5
+      }
+    ]
+  },
+  "emerald_cyan": {
+    "name": "Голубой изумруд Хаоса",
+    "type": "gem",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 500,
+    "desc": "Прыжок: уклонение +25 на 3 хода.",
+    "tags": [
+      "gem",
+      "chaos_emerald",
+      "legendary"
+    ],
+    "chaos": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "airborne",
+        "turns": 3
+      }
+    ]
+  },
+  "emerald_purple": {
+    "name": "Фиолетовый изумруд Хаоса",
+    "type": "gem",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 500,
+    "desc": "Вспышка: магический урон и оглушение.",
+    "tags": [
+      "gem",
+      "chaos_emerald",
+      "legendary"
+    ],
+    "chaos": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "base": 5,
+        "stat": "int",
+        "apply": {
+          "effect": "stun",
+          "chance": 70,
+          "turns": 1
+        }
+      }
+    ]
+  },
+  "rat_fang_dagger": {
+    "name": "Клык крысиного короля",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": null,
+    "sell": 30,
+    "desc": "Острый зуб в рукояти. Шанс крита +2%.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "rat"
+    ],
+    "weapon": {
+      "min": 3,
+      "max": 5,
+      "stat": "dex"
+    },
+    "mods": {
+      "crit": 2
+    }
+  },
+  "goblin_cleaver": {
+    "name": "Гоблинский тесак",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": 115,
+    "sell": 46,
+    "desc": "Грубый, но тяжёлый.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "goblin"
+    ],
+    "weapon": {
+      "min": 4,
+      "max": 7,
+      "stat": "str"
+    }
+  },
+  "bone_club": {
+    "name": "Костяная дубина",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": 115,
+    "sell": 46,
+    "desc": "Бедренная кость на удивление крепка.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "undead"
+    ],
+    "weapon": {
+      "min": 4,
+      "max": 7,
+      "stat": "str"
+    }
+  },
+  "hunting_bow": {
+    "name": "Охотничий лук",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": 135,
+    "sell": 54,
+    "desc": "Стреляет и бьёт древком. Урон от Ловкости.",
+    "tags": [
+      "weapon",
+      "melee",
+      "ranged"
+    ],
+    "weapon": {
+      "min": 4,
+      "max": 8,
+      "stat": "dex"
+    }
+  },
+  "bandit_sabre": {
+    "name": "Сабля разбойника",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "buy": 175,
+    "sell": 70,
+    "desc": "Лёгкая кривая сабля.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "bandit"
+    ],
+    "weapon": {
+      "min": 5,
+      "max": 8,
+      "stat": "dex"
+    },
+    "mods": {
+      "accuracy": 2
+    }
+  },
+  "iron_sword": {
+    "name": "Железный меч",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 185,
+    "sell": 74,
+    "desc": "Хороший рядовой клинок.",
+    "tags": [
+      "weapon",
+      "melee"
+    ],
+    "weapon": {
+      "min": 5,
+      "max": 9,
+      "stat": "str"
+    }
+  },
+  "spider_fang": {
+    "name": "Паучий клык",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 210,
+    "sell": 84,
+    "desc": "Яд на лезвии вызывает слабость.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "spider"
+    ],
+    "weapon": {
+      "min": 5,
+      "max": 9,
+      "stat": "dex"
+    },
+    "mods": {
+      "accuracy": 3
+    }
+  },
+  "knight_blade": {
+    "name": "Клинок рыцаря-скелета",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": null,
+    "sell": 114,
+    "desc": "Старая сталь не знает ржавчины.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "undead"
+    ],
+    "weapon": {
+      "min": 6,
+      "max": 11,
+      "stat": "str"
+    },
+    "mods": {
+      "dmgFlat": 1
+    }
+  },
+  "swamp_trident": {
+    "name": "Болотный трезубец",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 245,
+    "sell": 98,
+    "desc": "Ловит и рыбу, и врагов.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "swamp"
+    ],
+    "weapon": {
+      "min": 6,
+      "max": 10,
+      "stat": "str"
+    }
+  },
+  "frost_axe": {
+    "name": "Ледяной топор",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 360,
+    "sell": 144,
+    "desc": "Холодит руки. Меткость +2.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "ice"
+    ],
+    "weapon": {
+      "min": 7,
+      "max": 12,
+      "stat": "str"
+    },
+    "mods": {
+      "accuracy": 2
+    }
+  },
+  "crossbow": {
+    "name": "Арбалет",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 330,
+    "sell": 132,
+    "desc": "Тяжёлый, но точный. Шанс крита +3%.",
+    "tags": [
+      "weapon",
+      "melee",
+      "ranged"
+    ],
+    "weapon": {
+      "min": 6,
+      "max": 12,
+      "stat": "dex"
+    },
+    "mods": {
+      "crit": 3
+    }
+  },
+  "war_hammer": {
+    "name": "Боевой молот",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 420,
+    "sell": 168,
+    "desc": "Крушит доспехи.",
+    "tags": [
+      "weapon",
+      "melee"
+    ],
+    "weapon": {
+      "min": 8,
+      "max": 13,
+      "stat": "str"
+    }
+  },
+  "ember_blade": {
+    "name": "Клинок углей",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 470,
+    "sell": 188,
+    "desc": "Тлеет в ножнах. Урон +1.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "fire"
+    ],
+    "weapon": {
+      "min": 8,
+      "max": 14,
+      "stat": "str"
+    },
+    "mods": {
+      "dmgFlat": 1
+    }
+  },
+  "titan_hammer": {
+    "name": "Молот Игнара",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": null,
+    "sell": 284,
+    "desc": "Молот демона-кузнеца. Урон +2.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "fire"
+    ],
+    "weapon": {
+      "min": 10,
+      "max": 17,
+      "stat": "str"
+    },
+    "mods": {
+      "dmgFlat": 2
+    }
+  },
+  "pearl_trident": {
+    "name": "Жемчужный трезубец",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": 580,
+    "sell": 232,
+    "desc": "Шанс крита +4%.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "water"
+    ],
+    "weapon": {
+      "min": 9,
+      "max": 15,
+      "stat": "str"
+    },
+    "mods": {
+      "crit": 4
+    }
+  },
+  "arcane_blade": {
+    "name": "Клинок арканы",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": 570,
+    "sell": 228,
+    "desc": "Магия усилена на 1.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "arcane"
+    ],
+    "weapon": {
+      "min": 9,
+      "max": 15,
+      "stat": "dex"
+    },
+    "mods": {
+      "magicPower": 1,
+      "accuracy": 2
+    }
+  },
+  "mage_staff": {
+    "name": "Посох чародея",
+    "type": "weapon",
+    "rarity": "rare",
+    "buy": 200,
+    "sell": 80,
+    "desc": "Сила магии +2.",
+    "tags": [
+      "weapon",
+      "melee",
+      "staff",
+      "arcane"
+    ],
+    "weapon": {
+      "min": 5,
+      "max": 9,
+      "stat": "str"
+    },
+    "mods": {
+      "magicPower": 2
+    }
+  },
+  "shadow_dagger": {
+    "name": "Теневой кинжал",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": 510,
+    "sell": 204,
+    "desc": "Крит +6%.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "bandit"
+    ],
+    "weapon": {
+      "min": 8,
+      "max": 14,
+      "stat": "dex"
+    },
+    "mods": {
+      "crit": 6
+    }
+  },
+  "fox_rapier": {
+    "name": "Рапира Чёрного Лиса",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": null,
+    "sell": 296,
+    "desc": "Крит +5%, уклонение +2.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "bandit"
+    ],
+    "weapon": {
+      "min": 10,
+      "max": 17,
+      "stat": "dex"
+    },
+    "mods": {
+      "crit": 5,
+      "evasion": 2
+    }
+  },
+  "dragon_fang": {
+    "name": "Драконий клык",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": 990,
+    "sell": 396,
+    "desc": "Урон +2.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "dragon"
+    ],
+    "weapon": {
+      "min": 12,
+      "max": 20,
+      "stat": "str"
+    },
+    "mods": {
+      "dmgFlat": 2
+    }
+  },
+  "wyrm_slayer": {
+    "name": "Убийца змеев",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": null,
+    "sell": 456,
+    "desc": "Урон +2, меткость +3.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "dragon"
+    ],
+    "weapon": {
+      "min": 13,
+      "max": 21,
+      "stat": "str"
+    },
+    "mods": {
+      "dmgFlat": 2,
+      "accuracy": 3
+    }
+  },
+  "sandstorm_khopesh": {
+    "name": "Хопеш бури",
+    "type": "weapon",
+    "rarity": "epic",
+    "buy": 955,
+    "sell": 382,
+    "desc": "Крит +5%.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "desert"
+    ],
+    "weapon": {
+      "min": 12,
+      "max": 19,
+      "stat": "dex"
+    },
+    "mods": {
+      "crit": 5
+    }
+  },
+  "chaos_edge": {
+    "name": "Остриё Хаоса",
+    "type": "weapon",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 610,
+    "desc": "Крит +6%, шанс второго хода +4%.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "chaos"
+    ],
+    "weapon": {
+      "min": 15,
+      "max": 24,
+      "stat": "str"
+    },
+    "mods": {
+      "crit": 6,
+      "extraTurn": 4
+    }
+  },
+  "void_scythe": {
+    "name": "Коса Пустоты",
+    "type": "weapon",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 678,
+    "desc": "Вампиризм 10%, урон +2.",
+    "tags": [
+      "weapon",
+      "melee",
+      "dungeon",
+      "chaos"
+    ],
+    "weapon": {
+      "min": 16,
+      "max": 25,
+      "stat": "dex"
+    },
+    "mods": {
+      "lifesteal": 10,
+      "dmgFlat": 2
+    }
+  },
+  "rat_hide": {
+    "name": "Крысиная шкура",
+    "type": "armor",
+    "rarity": "common",
+    "buy": 50,
+    "sell": 20,
+    "desc": "Вонючая, но тёплая. Уклонение +1.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "rat"
+    ],
+    "armor": {
+      "def": 2
+    },
+    "mods": {
+      "evasion": 1
+    }
+  },
+  "goblin_mail": {
+    "name": "Гоблинская кольчуга",
+    "type": "armor",
+    "rarity": "uncommon",
+    "buy": 110,
+    "sell": 44,
+    "desc": "Сшита из чужих колец.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "goblin"
+    ],
+    "armor": {
+      "def": 3
+    }
+  },
+  "bone_armor": {
+    "name": "Костяной панцирь",
+    "type": "armor",
+    "rarity": "rare",
+    "buy": 190,
+    "sell": 76,
+    "desc": "Рёбра как броня.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "undead"
+    ],
+    "armor": {
+      "def": 4
+    }
+  },
+  "ranger_vest": {
+    "name": "Жилет следопыта",
+    "type": "armor",
+    "rarity": "uncommon",
+    "buy": 115,
+    "sell": 46,
+    "desc": "Лёгкая. Уклонение +3.",
+    "tags": [
+      "armor",
+      "light"
+    ],
+    "armor": {
+      "def": 3
+    },
+    "mods": {
+      "evasion": 3
+    }
+  },
+  "iron_mail": {
+    "name": "Железная кольчуга",
+    "type": "armor",
+    "rarity": "rare",
+    "buy": 300,
+    "sell": 120,
+    "desc": "Крепкая и недорогая.",
+    "tags": [
+      "armor"
+    ],
+    "armor": {
+      "def": 5
+    }
+  },
+  "spider_silk": {
+    "name": "Паучий шёлк",
+    "type": "armor",
+    "rarity": "uncommon",
+    "buy": 130,
+    "sell": 52,
+    "desc": "Тонкий и прочный. Уклонение +4, мана +4.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "spider"
+    ],
+    "armor": {
+      "def": 3
+    },
+    "mods": {
+      "evasion": 4,
+      "maxMana": 4
+    }
+  },
+  "wraith_cloak": {
+    "name": "Плащ призрака",
+    "type": "armor",
+    "rarity": "rare",
+    "buy": null,
+    "sell": 82,
+    "desc": "Холодный на ощупь. Уклонение +5.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "undead"
+    ],
+    "armor": {
+      "def": 4
+    },
+    "mods": {
+      "evasion": 5
+    }
+  },
+  "swamp_leather": {
+    "name": "Болотная кожа",
+    "type": "armor",
+    "rarity": "rare",
+    "buy": 315,
+    "sell": 126,
+    "desc": "Не промокает. Сопротивление урону 5%.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "swamp"
+    ],
+    "armor": {
+      "def": 5
+    },
+    "mods": {
+      "resist": 5
+    }
+  },
+  "frost_fur": {
+    "name": "Ледяной мех",
+    "type": "armor",
+    "rarity": "rare",
+    "buy": 455,
+    "sell": 182,
+    "desc": "Тёплый мех: здоровье +8.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "ice"
+    ],
+    "armor": {
+      "def": 6
+    },
+    "mods": {
+      "maxHp": 8
+    }
+  },
+  "knight_plate": {
+    "name": "Латы рыцаря",
+    "type": "armor",
+    "rarity": "epic",
+    "buy": 775,
+    "sell": 310,
+    "desc": "Тяжёлые. Уклонение -3.",
+    "tags": [
+      "armor",
+      "heavy"
+    ],
+    "armor": {
+      "def": 8
+    },
+    "mods": {
+      "evasion": -3
+    }
+  },
+  "magma_plate": {
+    "name": "Магматический панцирь",
+    "type": "armor",
+    "rarity": "epic",
+    "buy": 800,
+    "sell": 320,
+    "desc": "Горячая броня. Здоровье +10.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "fire"
+    ],
+    "armor": {
+      "def": 8
+    },
+    "mods": {
+      "maxHp": 10
+    }
+  },
+  "tide_scale": {
+    "name": "Чешуя глубин",
+    "type": "armor",
+    "rarity": "epic",
+    "buy": 610,
+    "sell": 244,
+    "desc": "Сопротивление урону 8%.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "water"
+    ],
+    "armor": {
+      "def": 7
+    },
+    "mods": {
+      "resist": 8
+    }
+  },
+  "archmage_robe": {
+    "name": "Мантия архимага",
+    "type": "armor",
+    "rarity": "epic",
+    "buy": null,
+    "sell": 96,
+    "desc": "Мана +14, сила магии +2.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "arcane"
+    ],
+    "armor": {
+      "def": 4
+    },
+    "mods": {
+      "maxMana": 14,
+      "magicPower": 2
+    }
+  },
+  "bandit_leathers": {
+    "name": "Кожа налётчика",
+    "type": "armor",
+    "rarity": "rare",
+    "buy": 455,
+    "sell": 182,
+    "desc": "Уклонение +4, крит +3%.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "bandit"
+    ],
+    "armor": {
+      "def": 6
+    },
+    "mods": {
+      "evasion": 4,
+      "crit": 3
+    }
+  },
+  "fox_coat": {
+    "name": "Плащ Чёрного Лиса",
+    "type": "armor",
+    "rarity": "epic",
+    "buy": null,
+    "sell": 246,
+    "desc": "Уклонение +6, меткость +3.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "bandit"
+    ],
+    "armor": {
+      "def": 7
+    },
+    "mods": {
+      "evasion": 6,
+      "accuracy": 3
+    }
+  },
+  "dragon_scale_mail": {
+    "name": "Чешуйчатая броня",
+    "type": "armor",
+    "rarity": "epic",
+    "buy": null,
+    "sell": 510,
+    "desc": "Здоровье +15, сопротивление урону 10%.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "dragon"
+    ],
+    "armor": {
+      "def": 10
+    },
+    "mods": {
+      "maxHp": 15,
+      "resist": 10
+    }
+  },
+  "sand_wrap": {
+    "name": "Песчаный балахон",
+    "type": "armor",
+    "rarity": "rare",
+    "buy": 330,
+    "sell": 132,
+    "desc": "Уклонение +4, выносливость +6.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "desert"
+    ],
+    "armor": {
+      "def": 5
+    },
+    "mods": {
+      "evasion": 4,
+      "maxStamina": 6
+    }
+  },
+  "chaos_armor": {
+    "name": "Броня Хаоса",
+    "type": "armor",
+    "rarity": "legendary",
+    "buy": null,
+    "sell": 730,
+    "desc": "Сопротивление урону 12%, здоровье +20.",
+    "tags": [
+      "armor",
+      "dungeon",
+      "chaos"
+    ],
+    "armor": {
+      "def": 12
+    },
+    "mods": {
+      "resist": 12,
+      "maxHp": 20
+    }
+  },
+  "superior_potion": {
+    "name": "Великое зелье лечения",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 140,
+    "sell": 56,
+    "desc": "Восстанавливает 90 здоровья.",
+    "tags": [
+      "consumable",
+      "potion"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "hp": 90
+      }
+    ]
+  },
+  "supreme_potion": {
+    "name": "Эликсир жизни",
+    "type": "consumable",
+    "rarity": "rare",
+    "buy": 260,
+    "sell": 104,
+    "desc": "Восстанавливает 150 здоровья.",
+    "tags": [
+      "consumable",
+      "potion"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "hp": 150
+      }
+    ]
+  },
+  "small_mana": {
+    "name": "Малое зелье маны",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 14,
+    "sell": 6,
+    "desc": "Восстанавливает 6 маны.",
+    "tags": [
+      "consumable",
+      "potion"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "mana": 6
+      }
+    ]
+  },
+  "great_mana": {
+    "name": "Большое зелье маны",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 70,
+    "sell": 28,
+    "desc": "Восстанавливает 25 маны.",
+    "tags": [
+      "consumable",
+      "potion"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "mana": 25
+      }
+    ]
+  },
+  "great_stamina": {
+    "name": "Большой тоник бодрости",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 55,
+    "sell": 22,
+    "desc": "Восстанавливает 25 выносливости.",
+    "tags": [
+      "consumable",
+      "potion"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "stamina": 25
+      }
+    ]
+  },
+  "panacea": {
+    "name": "Панацея",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 60,
+    "sell": 24,
+    "desc": "Снимает все негативные эффекты.",
+    "tags": [
+      "consumable",
+      "potion",
+      "medicine"
+    ],
+    "use": [
+      {
+        "type": "cleanse",
+        "effects": "all"
+      }
+    ]
+  },
+  "focus_draught": {
+    "name": "Настой сосредоточенности",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 40,
+    "sell": 16,
+    "desc": "Меткость +10, крит +10% на 3 хода.",
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "focus",
+        "turns": 3
+      }
+    ]
+  },
+  "ward_elixir": {
+    "name": "Эликсир оберега",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 45,
+    "sell": 18,
+    "desc": "Входящий урон -25% на 4 хода.",
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "ward",
+        "turns": 4
+      }
+    ]
+  },
+  "rage_tonic": {
+    "name": "Тоник ярости",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 50,
+    "sell": 20,
+    "desc": "Урон +30% на 3 хода, броня -1.",
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "rage",
+        "turns": 3
+      }
+    ]
+  },
+  "feather_potion": {
+    "name": "Зелье лёгкости",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 55,
+    "sell": 22,
+    "desc": "Уклонение +25 на 3 хода.",
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "airborne",
+        "turns": 3
+      }
+    ]
+  },
+  "regen_potion": {
+    "name": "Зелье регенерации",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 65,
+    "sell": 26,
+    "desc": "Лечит каждый ход 4 хода.",
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "regen",
+        "turns": 4
+      }
+    ]
+  },
+  "holy_water": {
+    "name": "Святая вода",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 50,
+    "sell": 20,
+    "desc": "Благословение на 4 хода: меткость и защита.",
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "bless",
+        "turns": 4
+      }
+    ]
+  },
+  "fortify_elixir": {
+    "name": "Эликсир твёрдости",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 70,
+    "sell": 28,
+    "desc": "Закалённая кожа: броня +5 на 4 хода.",
+    "tags": [
+      "consumable",
+      "potion",
+      "buff"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "fortify",
+        "turns": 4
+      }
+    ]
+  },
+  "frost_flask": {
+    "name": "Ледяная склянка",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 28,
+    "sell": 11,
+    "desc": "Урон 6 и обморожение врага.",
+    "tags": [
+      "consumable",
+      "throwable"
+    ],
+    "use": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "base": 6,
+        "stat": null,
+        "apply": {
+          "effect": "frost",
+          "chance": 80,
+          "turns": 3
+        }
+      }
+    ]
+  },
+  "acid_flask": {
+    "name": "Кислотная склянка",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 26,
+    "sell": 10,
+    "desc": "Урон 5 и отравление врага.",
+    "tags": [
+      "consumable",
+      "throwable"
+    ],
+    "use": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "base": 5,
+        "stat": null,
+        "apply": {
+          "effect": "poison",
+          "chance": 90,
+          "turns": 4
+        }
+      }
+    ]
+  },
+  "greater_fire_flask": {
+    "name": "Большая огненная склянка",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 70,
+    "sell": 28,
+    "desc": "Урон 14 и горение.",
+    "tags": [
+      "consumable",
+      "throwable"
+    ],
+    "use": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "base": 14,
+        "stat": null,
+        "apply": {
+          "effect": "burn",
+          "chance": 85,
+          "turns": 3
+        }
+      }
+    ]
+  },
+  "thunder_flask": {
+    "name": "Громовая склянка",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 75,
+    "sell": 30,
+    "desc": "Урон 12 и оглушение врага.",
+    "tags": [
+      "consumable",
+      "throwable"
+    ],
+    "use": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "base": 12,
+        "stat": null,
+        "apply": {
+          "effect": "stun",
+          "chance": 60,
+          "turns": 1
+        }
+      }
+    ]
+  },
+  "curse_scroll": {
+    "name": "Свиток проклятия",
+    "type": "consumable",
+    "rarity": "uncommon",
+    "buy": 60,
+    "sell": 24,
+    "desc": "Враг проклят: меткость и крит ниже на 3 хода.",
+    "tags": [
+      "consumable",
+      "scroll"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "enemy",
+        "effect": "curse",
+        "turns": 3,
+        "chance": 90
+      }
+    ]
+  },
+  "weakness_dust": {
+    "name": "Пыль слабости",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 40,
+    "sell": 16,
+    "desc": "Враг слабеет на 3 хода.",
+    "tags": [
+      "consumable",
+      "throwable"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "enemy",
+        "effect": "weaken",
+        "turns": 3,
+        "chance": 90
+      }
+    ]
+  },
+  "trip_wire": {
+    "name": "Верёвка-ловушка",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 35,
+    "sell": 14,
+    "desc": "Замедляет врага на 3 хода.",
+    "tags": [
+      "consumable",
+      "throwable"
+    ],
+    "use": [
+      {
+        "type": "effect",
+        "target": "enemy",
+        "effect": "slow",
+        "turns": 3,
+        "chance": 90
+      }
+    ]
+  },
+  "bread": {
+    "name": "Хлеб",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 5,
+    "sell": 2,
+    "desc": "Здоровье +4.",
+    "tags": [
+      "consumable",
+      "food"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "hp": 4
+      }
+    ]
+  },
+  "fish_stew": {
+    "name": "Рыбная похлёбка",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 22,
+    "sell": 9,
+    "desc": "Здоровье +14, выносливость +8.",
+    "tags": [
+      "consumable",
+      "food",
+      "fish"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "hp": 14,
+        "stamina": 8
+      }
+    ]
+  },
+  "roast_meat": {
+    "name": "Жареное мясо",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 30,
+    "sell": 12,
+    "desc": "Здоровье +20, выносливость +10.",
+    "tags": [
+      "consumable",
+      "food"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "hp": 20,
+        "stamina": 10
+      }
+    ]
+  },
+  "mushroom_soup": {
+    "name": "Грибной суп",
+    "type": "consumable",
+    "rarity": "common",
+    "buy": 18,
+    "sell": 7,
+    "desc": "Здоровье +10, мана +4.",
+    "tags": [
+      "consumable",
+      "food"
+    ],
+    "use": [
+      {
+        "type": "restore",
+        "hp": 10,
+        "mana": 4
+      }
+    ]
+  },
+  "rusty_pickaxe": {
+    "name": "Ржавая кирка",
+    "type": "tool",
+    "rarity": "common",
+    "buy": 25,
+    "sell": 10,
+    "desc": "С ней можно добывать руду в подземельях. Пока лежит без дела.",
+    "tags": [
+      "material",
+      "tool",
+      "pickaxe"
+    ]
+  },
+  "iron_pickaxe": {
+    "name": "Железная кирка",
+    "type": "tool",
+    "rarity": "uncommon",
+    "buy": 90,
+    "sell": 36,
+    "desc": "Надёжная кирка шахтёра.",
+    "tags": [
+      "material",
+      "tool",
+      "pickaxe"
+    ]
+  },
+  "steel_pickaxe": {
+    "name": "Стальная кирка",
+    "type": "tool",
+    "rarity": "rare",
+    "buy": 260,
+    "sell": 104,
+    "desc": "Добывает больше руды.",
+    "tags": [
+      "material",
+      "tool",
+      "pickaxe"
+    ]
+  },
+  "wooden_rod": {
+    "name": "Деревянная удочка",
+    "type": "tool",
+    "rarity": "common",
+    "buy": 20,
+    "sell": 8,
+    "desc": "Простая удочка для рыбалки.",
+    "tags": [
+      "material",
+      "tool",
+      "fishing_rod"
+    ]
+  },
+  "reinforced_rod": {
+    "name": "Крепкая удочка",
+    "type": "tool",
+    "rarity": "uncommon",
+    "buy": 110,
+    "sell": 44,
+    "desc": "Не ломается от крупной рыбы.",
+    "tags": [
+      "material",
+      "tool",
+      "fishing_rod"
+    ]
+  },
+  "smith_hammer": {
+    "name": "Кузнечный молот",
+    "type": "tool",
+    "rarity": "uncommon",
+    "buy": 70,
+    "sell": 28,
+    "desc": "Нужен кузнецу.",
+    "tags": [
+      "material",
+      "tool",
+      "hammer"
+    ]
+  },
+  "alchemy_kit": {
+    "name": "Набор алхимика",
+    "type": "tool",
+    "rarity": "uncommon",
+    "buy": 80,
+    "sell": 32,
+    "desc": "Склянки, ступка и горелка.",
+    "tags": [
+      "material",
+      "tool",
+      "alchemy"
+    ]
+  },
+  "lockpicks": {
+    "name": "Отмычки",
+    "type": "tool",
+    "rarity": "uncommon",
+    "buy": 60,
+    "sell": 24,
+    "desc": "Пригодятся тем, кто не боится закона.",
+    "tags": [
+      "material",
+      "tool",
+      "thief"
+    ]
+  },
+  "copper_ore": {
+    "name": "Медная руда",
+    "type": "material",
+    "rarity": "common",
+    "buy": 6,
+    "sell": 2,
+    "desc": "Нужна для плавки.",
+    "tags": [
+      "material",
+      "ore",
+      "metal",
+      "craft"
+    ]
+  },
+  "tin_ore": {
+    "name": "Оловянная руда",
+    "type": "material",
+    "rarity": "common",
+    "buy": 7,
+    "sell": 3,
+    "desc": "Сплавляется с медью.",
+    "tags": [
+      "material",
+      "ore",
+      "metal",
+      "craft"
+    ]
+  },
+  "iron_ore": {
+    "name": "Железная руда",
+    "type": "material",
+    "rarity": "common",
+    "buy": 12,
+    "sell": 5,
+    "desc": "Основа любого оружия.",
+    "tags": [
+      "material",
+      "ore",
+      "metal",
+      "craft"
+    ]
+  },
+  "silver_ore": {
+    "name": "Серебряная руда",
+    "type": "material",
+    "rarity": "common",
+    "buy": 40,
+    "sell": 16,
+    "desc": "Редкий металл против нечисти.",
+    "tags": [
+      "material",
+      "ore",
+      "metal",
+      "craft"
+    ]
+  },
+  "mithril_ore": {
+    "name": "Мифриловая руда",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 120,
+    "sell": 48,
+    "desc": "Лёгкий и прочный металл.",
+    "tags": [
+      "material",
+      "ore",
+      "metal",
+      "craft"
+    ]
+  },
+  "magma_ore": {
+    "name": "Магматическая руда",
+    "type": "material",
+    "rarity": "rare",
+    "buy": 200,
+    "sell": 80,
+    "desc": "Горячая на ощупь.",
+    "tags": [
+      "material",
+      "ore",
+      "metal",
+      "craft",
+      "fire"
+    ]
+  },
+  "coal": {
+    "name": "Уголь",
+    "type": "material",
+    "rarity": "common",
+    "buy": 5,
+    "sell": 2,
+    "desc": "Топливо для печи.",
+    "tags": [
+      "material",
+      "fuel",
+      "craft"
+    ]
+  },
+  "copper_ingot": {
+    "name": "Медный слиток",
+    "type": "material",
+    "rarity": "common",
+    "buy": 20,
+    "sell": 8,
+    "desc": "Плавится из руды (нужна печь и профессия).",
+    "tags": [
+      "material",
+      "ingot",
+      "metal",
+      "craft"
+    ]
+  },
+  "iron_ingot": {
+    "name": "Железный слиток",
+    "type": "material",
+    "rarity": "common",
+    "buy": 40,
+    "sell": 16,
+    "desc": "Плавится из руды (нужна печь и профессия).",
+    "tags": [
+      "material",
+      "ingot",
+      "metal",
+      "craft"
+    ]
+  },
+  "steel_ingot": {
+    "name": "Стальной слиток",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 90,
+    "sell": 36,
+    "desc": "Железо и уголь.",
+    "tags": [
+      "material",
+      "ingot",
+      "metal",
+      "craft"
+    ]
+  },
+  "silver_ingot": {
+    "name": "Серебряный слиток",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 110,
+    "sell": 44,
+    "desc": "Блестит.",
+    "tags": [
+      "material",
+      "ingot",
+      "metal",
+      "craft"
+    ]
+  },
+  "mithril_ingot": {
+    "name": "Мифриловый слиток",
+    "type": "material",
+    "rarity": "rare",
+    "buy": 320,
+    "sell": 128,
+    "desc": "Мастерам по силам.",
+    "tags": [
+      "material",
+      "ingot",
+      "metal",
+      "craft"
+    ]
+  },
+  "rat_tail": {
+    "name": "Крысиный хвост",
+    "type": "material",
+    "rarity": "common",
+    "buy": 3,
+    "sell": 1,
+    "desc": "Годится в реагенты.",
+    "tags": [
+      "material",
+      "monster_part",
+      "reagent",
+      "rat"
+    ]
+  },
+  "rat_fur": {
+    "name": "Крысиная шкурка",
+    "type": "material",
+    "rarity": "common",
+    "buy": 4,
+    "sell": 2,
+    "desc": "Мелкая шкурка.",
+    "tags": [
+      "material",
+      "monster_part",
+      "hide",
+      "craft",
+      "rat"
+    ]
+  },
+  "plague_vial": {
+    "name": "Заражённая кровь",
+    "type": "material",
+    "rarity": "common",
+    "buy": 18,
+    "sell": 7,
+    "desc": "Реагент для ядов.",
+    "tags": [
+      "material",
+      "reagent",
+      "poison",
+      "rat"
+    ]
+  },
+  "rat_crown": {
+    "name": "Корона крысиного короля",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 60,
+    "sell": 24,
+    "desc": "Сломанный обруч.",
+    "tags": [
+      "material",
+      "trophy",
+      "rat"
+    ]
+  },
+  "goblin_dagger_scrap": {
+    "name": "Гоблинский обломок",
+    "type": "material",
+    "rarity": "common",
+    "buy": 6,
+    "sell": 2,
+    "desc": "Обломок клинка.",
+    "tags": [
+      "material",
+      "monster_part",
+      "metal",
+      "goblin"
+    ]
+  },
+  "goblin_totem": {
+    "name": "Тотем шамана",
+    "type": "material",
+    "rarity": "common",
+    "buy": 45,
+    "sell": 18,
+    "desc": "Резной костяной тотем.",
+    "tags": [
+      "material",
+      "trophy",
+      "reagent",
+      "goblin"
+    ]
+  },
+  "bone": {
+    "name": "Кость",
+    "type": "material",
+    "rarity": "common",
+    "buy": 4,
+    "sell": 2,
+    "desc": "Крепкая кость.",
+    "tags": [
+      "material",
+      "monster_part",
+      "bone",
+      "craft"
+    ]
+  },
+  "grave_dust": {
+    "name": "Могильная пыль",
+    "type": "material",
+    "rarity": "common",
+    "buy": 16,
+    "sell": 6,
+    "desc": "Реагент для проклятий.",
+    "tags": [
+      "material",
+      "reagent",
+      "undead"
+    ]
+  },
+  "rotten_flesh": {
+    "name": "Гнилая плоть",
+    "type": "material",
+    "rarity": "common",
+    "buy": 3,
+    "sell": 1,
+    "desc": "Мерзкая.",
+    "tags": [
+      "material",
+      "monster_part",
+      "undead"
+    ]
+  },
+  "ectoplasm": {
+    "name": "Эктоплазма",
+    "type": "material",
+    "rarity": "common",
+    "buy": 30,
+    "sell": 12,
+    "desc": "Холодная светящаяся слизь.",
+    "tags": [
+      "material",
+      "reagent",
+      "undead",
+      "mana"
+    ]
+  },
+  "skeleton_key": {
+    "name": "Костяной ключ",
+    "type": "material",
+    "rarity": "common",
+    "buy": 35,
+    "sell": 14,
+    "desc": "Открывает старые замки.",
+    "tags": [
+      "material",
+      "key",
+      "trophy",
+      "undead"
+    ]
+  },
+  "frog_leg": {
+    "name": "Лапка болотной лягушки",
+    "type": "material",
+    "rarity": "common",
+    "buy": 5,
+    "sell": 2,
+    "desc": "Реагент и еда.",
+    "tags": [
+      "material",
+      "monster_part",
+      "reagent",
+      "food",
+      "swamp"
+    ]
+  },
+  "leech_gland": {
+    "name": "Железа пиявки",
+    "type": "material",
+    "rarity": "common",
+    "buy": 15,
+    "sell": 6,
+    "desc": "Реагент для лечения.",
+    "tags": [
+      "material",
+      "reagent",
+      "swamp"
+    ]
+  },
+  "swamp_herb": {
+    "name": "Болотная трава",
+    "type": "material",
+    "rarity": "common",
+    "buy": 10,
+    "sell": 4,
+    "desc": "Горькая и целебная.",
+    "tags": [
+      "material",
+      "herb",
+      "reagent",
+      "swamp"
+    ]
+  },
+  "witch_eye": {
+    "name": "Глаз ведьмы",
+    "type": "material",
+    "rarity": "common",
+    "buy": 40,
+    "sell": 16,
+    "desc": "Реагент проклятий.",
+    "tags": [
+      "material",
+      "reagent",
+      "trophy",
+      "swamp"
+    ]
+  },
+  "hydra_scale": {
+    "name": "Чешуя гидры",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 70,
+    "sell": 28,
+    "desc": "Ядовитая чешуя.",
+    "tags": [
+      "material",
+      "monster_part",
+      "hide",
+      "craft",
+      "swamp"
+    ]
+  },
+  "spider_silk_roll": {
+    "name": "Паучий шёлк (моток)",
+    "type": "material",
+    "rarity": "common",
+    "buy": 14,
+    "sell": 6,
+    "desc": "Ткань и верёвки.",
+    "tags": [
+      "material",
+      "monster_part",
+      "cloth",
+      "craft",
+      "spider"
+    ]
+  },
+  "spider_venom": {
+    "name": "Яд паука",
+    "type": "material",
+    "rarity": "common",
+    "buy": 24,
+    "sell": 10,
+    "desc": "Реагент для ядов.",
+    "tags": [
+      "material",
+      "reagent",
+      "poison",
+      "spider"
+    ]
+  },
+  "spider_eye": {
+    "name": "Глаз паука",
+    "type": "material",
+    "rarity": "common",
+    "buy": 12,
+    "sell": 5,
+    "desc": "Реагент.",
+    "tags": [
+      "material",
+      "monster_part",
+      "reagent",
+      "spider"
+    ]
+  },
+  "wolf_pelt": {
+    "name": "Волчья шкура",
+    "type": "material",
+    "rarity": "common",
+    "buy": 22,
+    "sell": 9,
+    "desc": "Тёплая.",
+    "tags": [
+      "material",
+      "monster_part",
+      "hide",
+      "craft",
+      "ice"
+    ]
+  },
+  "frost_crystal": {
+    "name": "Ледяной кристалл",
+    "type": "material",
+    "rarity": "common",
+    "buy": 55,
+    "sell": 22,
+    "desc": "Холодит пальцы.",
+    "tags": [
+      "material",
+      "reagent",
+      "crystal",
+      "ice",
+      "mana"
+    ]
+  },
+  "troll_hide": {
+    "name": "Шкура тролля",
+    "type": "material",
+    "rarity": "common",
+    "buy": 50,
+    "sell": 20,
+    "desc": "Толстая и прочная.",
+    "tags": [
+      "material",
+      "monster_part",
+      "hide",
+      "craft",
+      "ice"
+    ]
+  },
+  "giant_heart": {
+    "name": "Сердце великана",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 160,
+    "sell": 64,
+    "desc": "Всё ещё тёплое.",
+    "tags": [
+      "material",
+      "trophy",
+      "reagent",
+      "ice"
+    ]
+  },
+  "imp_horn": {
+    "name": "Рог беса",
+    "type": "material",
+    "rarity": "common",
+    "buy": 25,
+    "sell": 10,
+    "desc": "Горячий.",
+    "tags": [
+      "material",
+      "monster_part",
+      "reagent",
+      "fire"
+    ]
+  },
+  "fire_essence": {
+    "name": "Эссенция огня",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 60,
+    "sell": 24,
+    "desc": "Сгусток пламени.",
+    "tags": [
+      "material",
+      "reagent",
+      "essence",
+      "fire",
+      "mana"
+    ]
+  },
+  "hellhound_fang": {
+    "name": "Клык адской гончей",
+    "type": "material",
+    "rarity": "common",
+    "buy": 35,
+    "sell": 14,
+    "desc": "Дымится.",
+    "tags": [
+      "material",
+      "monster_part",
+      "fire"
+    ]
+  },
+  "infernal_core": {
+    "name": "Инфернальное ядро",
+    "type": "material",
+    "rarity": "rare",
+    "buy": 220,
+    "sell": 88,
+    "desc": "Сердце демона-кузнеца.",
+    "tags": [
+      "material",
+      "trophy",
+      "reagent",
+      "fire",
+      "mana"
+    ]
+  },
+  "sea_pearl": {
+    "name": "Морская жемчужина",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 65,
+    "sell": 26,
+    "desc": "Переливается.",
+    "tags": [
+      "material",
+      "gem",
+      "craft",
+      "water"
+    ]
+  },
+  "kelp": {
+    "name": "Ламинария",
+    "type": "material",
+    "rarity": "common",
+    "buy": 8,
+    "sell": 3,
+    "desc": "Морская водоросль.",
+    "tags": [
+      "material",
+      "herb",
+      "reagent",
+      "water"
+    ]
+  },
+  "siren_scale": {
+    "name": "Чешуя сирены",
+    "type": "material",
+    "rarity": "common",
+    "buy": 48,
+    "sell": 19,
+    "desc": "Пела, пока не умерла.",
+    "tags": [
+      "material",
+      "monster_part",
+      "craft",
+      "water"
+    ]
+  },
+  "water_essence": {
+    "name": "Эссенция воды",
+    "type": "material",
+    "rarity": "common",
+    "buy": 58,
+    "sell": 23,
+    "desc": "Сгусток влаги.",
+    "tags": [
+      "material",
+      "reagent",
+      "essence",
+      "water",
+      "mana"
+    ]
+  },
+  "kraken_ink": {
+    "name": "Чернила кракена",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 90,
+    "sell": 36,
+    "desc": "Чёрные как ночь.",
+    "tags": [
+      "material",
+      "reagent",
+      "water"
+    ]
+  },
+  "mana_shard": {
+    "name": "Осколок маны",
+    "type": "material",
+    "rarity": "common",
+    "buy": 30,
+    "sell": 12,
+    "desc": "Лёгкий магический кристалл.",
+    "tags": [
+      "material",
+      "reagent",
+      "crystal",
+      "mana"
+    ]
+  },
+  "mana_crystal": {
+    "name": "Кристалл маны",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 90,
+    "sell": 36,
+    "desc": "Хранит много силы.",
+    "tags": [
+      "material",
+      "reagent",
+      "crystal",
+      "mana"
+    ]
+  },
+  "arcane_dust": {
+    "name": "Арканная пыль",
+    "type": "material",
+    "rarity": "common",
+    "buy": 35,
+    "sell": 14,
+    "desc": "Нужна зачарователям.",
+    "tags": [
+      "material",
+      "reagent",
+      "arcane",
+      "enchant"
+    ]
+  },
+  "rune_stone": {
+    "name": "Рунный камень",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 80,
+    "sell": 32,
+    "desc": "Руны для зачарования.",
+    "tags": [
+      "material",
+      "reagent",
+      "enchant",
+      "arcane"
+    ]
+  },
+  "construct_gear": {
+    "name": "Шестерёнка конструкта",
+    "type": "material",
+    "rarity": "common",
+    "buy": 28,
+    "sell": 11,
+    "desc": "Магические механизмы.",
+    "tags": [
+      "material",
+      "monster_part",
+      "metal",
+      "craft",
+      "arcane"
+    ]
+  },
+  "archmage_tome": {
+    "name": "Том архимага",
+    "type": "material",
+    "rarity": "epic",
+    "buy": 320,
+    "sell": 128,
+    "desc": "Запретные знания.",
+    "tags": [
+      "material",
+      "trophy",
+      "arcane"
+    ]
+  },
+  "stolen_ring": {
+    "name": "Краденое кольцо",
+    "type": "material",
+    "rarity": "common",
+    "buy": 50,
+    "sell": 20,
+    "desc": "Чьё-то украшение.",
+    "tags": [
+      "material",
+      "trophy",
+      "loot",
+      "bandit"
+    ]
+  },
+  "bandit_purse": {
+    "name": "Кошель налётчика",
+    "type": "material",
+    "rarity": "common",
+    "buy": 30,
+    "sell": 12,
+    "desc": "Тяжёлый кошель.",
+    "tags": [
+      "material",
+      "trophy",
+      "loot",
+      "bandit"
+    ]
+  },
+  "fox_mask": {
+    "name": "Маска Чёрного Лиса",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 150,
+    "sell": 60,
+    "desc": "Трофей атамана.",
+    "tags": [
+      "material",
+      "trophy",
+      "bandit"
+    ]
+  },
+  "drake_scale": {
+    "name": "Чешуя дракона",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 85,
+    "sell": 34,
+    "desc": "Тёплая и очень прочная.",
+    "tags": [
+      "material",
+      "monster_part",
+      "hide",
+      "craft",
+      "dragon"
+    ]
+  },
+  "dragon_blood": {
+    "name": "Драконья кровь",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 160,
+    "sell": 64,
+    "desc": "Мощный реагент.",
+    "tags": [
+      "material",
+      "reagent",
+      "dragon",
+      "essence"
+    ]
+  },
+  "dragon_heart": {
+    "name": "Сердце дракона",
+    "type": "material",
+    "rarity": "epic",
+    "buy": 600,
+    "sell": 240,
+    "desc": "Бьётся даже сейчас.",
+    "tags": [
+      "material",
+      "trophy",
+      "reagent",
+      "dragon"
+    ]
+  },
+  "scarab": {
+    "name": "Священный скарабей",
+    "type": "material",
+    "rarity": "common",
+    "buy": 42,
+    "sell": 17,
+    "desc": "Талисман пустыни.",
+    "tags": [
+      "material",
+      "trophy",
+      "gem",
+      "desert"
+    ]
+  },
+  "mummy_wrap": {
+    "name": "Погребальные бинты",
+    "type": "material",
+    "rarity": "common",
+    "buy": 9,
+    "sell": 4,
+    "desc": "Старый лён.",
+    "tags": [
+      "material",
+      "monster_part",
+      "cloth",
+      "craft",
+      "desert"
+    ]
+  },
+  "sand_glass": {
+    "name": "Песочное стекло",
+    "type": "material",
+    "rarity": "common",
+    "buy": 35,
+    "sell": 14,
+    "desc": "Реагент и украшение.",
+    "tags": [
+      "material",
+      "reagent",
+      "craft",
+      "desert"
+    ]
+  },
+  "sphinx_riddle": {
+    "name": "Загадка сфинкса",
+    "type": "material",
+    "rarity": "epic",
+    "buy": 280,
+    "sell": 112,
+    "desc": "Табличка с древней надписью.",
+    "tags": [
+      "material",
+      "trophy",
+      "desert"
+    ]
+  },
+  "chaos_shard": {
+    "name": "Осколок Хаоса",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 150,
+    "sell": 60,
+    "desc": "Нестабильная энергия.",
+    "tags": [
+      "material",
+      "reagent",
+      "chaos",
+      "mana",
+      "essence"
+    ]
+  },
+  "void_essence": {
+    "name": "Эссенция Пустоты",
+    "type": "material",
+    "rarity": "rare",
+    "buy": 260,
+    "sell": 104,
+    "desc": "Тянет внутрь себя.",
+    "tags": [
+      "material",
+      "reagent",
+      "chaos",
+      "essence"
+    ]
+  },
+  "chaos_core": {
+    "name": "Ядро Хаоса",
+    "type": "material",
+    "rarity": "epic",
+    "buy": 700,
+    "sell": 280,
+    "desc": "Хранит силу изумрудов.",
+    "tags": [
+      "material",
+      "trophy",
+      "chaos",
+      "reagent"
+    ]
+  },
+  "red_mushroom": {
+    "name": "Красный гриб",
+    "type": "material",
+    "rarity": "common",
+    "buy": 6,
+    "sell": 2,
+    "desc": "Реагент и еда.",
+    "tags": [
+      "material",
+      "herb",
+      "food",
+      "reagent"
+    ]
+  },
+  "moonflower": {
+    "name": "Лунный цветок",
+    "type": "material",
+    "rarity": "common",
+    "buy": 30,
+    "sell": 12,
+    "desc": "Цветёт ночью. Реагент.",
+    "tags": [
+      "material",
+      "herb",
+      "reagent",
+      "rare_herb"
+    ]
+  },
+  "troll_sweat": {
+    "name": "Тролльский корень",
+    "type": "material",
+    "rarity": "common",
+    "buy": 20,
+    "sell": 8,
+    "desc": "Реагент регенерации.",
+    "tags": [
+      "material",
+      "herb",
+      "reagent"
+    ]
+  },
+  "minnow": {
+    "name": "Пескарь",
+    "type": "material",
+    "rarity": "common",
+    "buy": 4,
+    "sell": 2,
+    "desc": "Мелкая рыба.",
+    "tags": [
+      "material",
+      "fish",
+      "food"
+    ]
+  },
+  "carp": {
+    "name": "Карп",
+    "type": "material",
+    "rarity": "common",
+    "buy": 9,
+    "sell": 4,
+    "desc": "Обычная рыба.",
+    "tags": [
+      "material",
+      "fish",
+      "food"
+    ]
+  },
+  "pike": {
+    "name": "Щука",
+    "type": "material",
+    "rarity": "common",
+    "buy": 16,
+    "sell": 6,
+    "desc": "Хищная рыба.",
+    "tags": [
+      "material",
+      "fish",
+      "food"
+    ]
+  },
+  "cave_eel": {
+    "name": "Пещерный угорь",
+    "type": "material",
+    "rarity": "common",
+    "buy": 24,
+    "sell": 10,
+    "desc": "Слепой угорь из подземных озёр.",
+    "tags": [
+      "material",
+      "fish",
+      "food",
+      "rare_fish"
+    ]
+  },
+  "glow_fish": {
+    "name": "Светящаяся рыба",
+    "type": "material",
+    "rarity": "common",
+    "buy": 55,
+    "sell": 22,
+    "desc": "Редкая находка в подземельях.",
+    "tags": [
+      "material",
+      "fish",
+      "reagent",
+      "rare_fish",
+      "mana"
+    ]
+  },
+  "golden_carp": {
+    "name": "Золотой карп",
+    "type": "material",
+    "rarity": "rare",
+    "buy": 110,
+    "sell": 44,
+    "desc": "Говорят, приносит удачу.",
+    "tags": [
+      "material",
+      "fish",
+      "rare_fish"
+    ]
+  },
+  "ancient_fish": {
+    "name": "Реликтовая рыба",
+    "type": "material",
+    "rarity": "epic",
+    "buy": 240,
+    "sell": 96,
+    "desc": "Живое ископаемое.",
+    "tags": [
+      "material",
+      "fish",
+      "rare_fish"
+    ]
+  },
+  "ruby": {
+    "name": "Рубин",
+    "type": "gem",
+    "rarity": "rare",
+    "buy": 180,
+    "sell": 72,
+    "desc": "Огненный камень.",
+    "tags": [
+      "material",
+      "gem",
+      "craft",
+      "enchant"
+    ]
+  },
+  "sapphire": {
+    "name": "Сапфир",
+    "type": "gem",
+    "rarity": "rare",
+    "buy": 180,
+    "sell": 72,
+    "desc": "Холодный камень.",
+    "tags": [
+      "material",
+      "gem",
+      "craft",
+      "enchant"
+    ]
+  },
+  "emerald_gem": {
+    "name": "Изумруд",
+    "type": "gem",
+    "rarity": "rare",
+    "buy": 200,
+    "sell": 80,
+    "desc": "Обычный изумруд (не путать с изумрудом Хаоса).",
+    "tags": [
+      "material",
+      "gem",
+      "craft",
+      "enchant"
+    ]
+  },
+  "diamond": {
+    "name": "Алмаз",
+    "type": "gem",
+    "rarity": "epic",
+    "buy": 500,
+    "sell": 200,
+    "desc": "Редчайший камень.",
+    "tags": [
+      "material",
+      "gem",
+      "craft",
+      "enchant"
+    ]
+  },
+  "enchant_scroll": {
+    "name": "Свиток зачарования",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 120,
+    "sell": 48,
+    "desc": "Пригодится магу-зачарователю.",
+    "tags": [
+      "material",
+      "scroll",
+      "enchant"
+    ]
+  },
+  "treasure_map": {
+    "name": "Карта сокровищ",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 150,
+    "sell": 60,
+    "desc": "Куда-то ведёт.",
+    "tags": [
+      "material",
+      "trophy",
+      "map"
+    ]
+  },
+  "dungeon_key": {
+    "name": "Ключ подземелья",
+    "type": "material",
+    "rarity": "uncommon",
+    "buy": 60,
+    "sell": 24,
+    "desc": "Открывает запертые двери.",
+    "tags": [
+      "material",
+      "key"
+    ]
+  }
+}

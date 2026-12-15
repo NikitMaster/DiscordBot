@@ -1,0 +1,174 @@
+{
+  "xp": {
+    "base": 50,
+    "maxLevel": 100,
+    "note": "опыта до следующего уровня = base × текущий уровень"
+  },
+  "hp": {
+    "base": 25,
+    "perCon": 3,
+    "perLevel": 4
+  },
+  "mana": {
+    "base": 10,
+    "perInt": 2,
+    "perLevel": 1
+  },
+  "stamina": {
+    "base": 10,
+    "perCon": 2,
+    "perLevel": 1
+  },
+  "hit": {
+    "base": 75,
+    "perDex": 3,
+    "perLevel": 1,
+    "min": 10,
+    "max": 95,
+    "darkPenalty": 15
+  },
+  "evasion": {
+    "perDex": 2
+  },
+  "crit": {
+    "base": 5,
+    "mult": 2,
+    "cap": 50
+  },
+  "extraTurn": {
+    "perDex": 2,
+    "cap": 40
+  },
+  "loot": {
+    "perCha": 3,
+    "cap": 2.0
+  },
+  "flee": {
+    "start": 20,
+    "step": 15,
+    "max": 95
+  },
+  "magic": {
+    "perInt": 1
+  },
+  "morale": {
+    "hpFrac": 0.25,
+    "perChaMissing": 3,
+    "base": 10
+  },
+  "combatRegenHp": 2,
+  "defeat": {
+    "goldLoss": 0.1,
+    "hpFrac": 0.3
+  },
+  "run": {
+    "ttlMin": 45
+  },
+  "traits": {
+    "every": 5
+  },
+  "achievements": {
+    "awakened": {
+      "name": "Пробуждение",
+      "desc": "Прошли (или пропустили) обучение в подземелье."
+    },
+    "first_blood": {
+      "name": "Первая кровь",
+      "desc": "Победили первого врага."
+    },
+    "level_5": {
+      "name": "Пятый уровень",
+      "desc": "Достигли 5 уровня."
+    },
+    "clear_rat_cellar": {
+      "name": "Санитар подвалов",
+      "desc": "Зачистили крысиный подвал."
+    },
+    "clear_goblin_mines": {
+      "name": "Гроза гоблинов",
+      "desc": "Победили Вожака Гроука в шахтах."
+    },
+    "clear_crypt": {
+      "name": "Могильщик",
+      "desc": "Упокоили Мордрика в Склепе забытых."
+    },
+    "clear_spider_nest": {
+      "name": "Истребитель пауков",
+      "desc": "Победили Королеву пауков Арахну."
+    },
+    "clear_bog": {
+      "name": "Покоритель болот",
+      "desc": "Победили Болотную гидру."
+    },
+    "clear_ice_caves": {
+      "name": "Покоритель льдов",
+      "desc": "Победили Ётуна в Ледяных пещерах."
+    },
+    "clear_fire_gorge": {
+      "name": "Укротитель огня",
+      "desc": "Победили Игнара в Огненном ущелье."
+    },
+    "clear_sunken_temple": {
+      "name": "Покоритель глубин",
+      "desc": "Победили Жреца Кракена."
+    },
+    "clear_arcane_tower": {
+      "name": "Укротитель магии",
+      "desc": "Победили Архимага-фантома Эльдрика."
+    },
+    "clear_bandits": {
+      "name": "Гроза разбойников",
+      "desc": "Победили Чёрного Лиса."
+    },
+    "clear_sand_tomb": {
+      "name": "Расхититель гробниц",
+      "desc": "Победили Сфинкса-стража."
+    },
+    "clear_dragon_lair": {
+      "name": "Убийца драконов",
+      "desc": "Победили Древнего дракона Вальдрагора."
+    },
+    "clear_chaos_rift": {
+      "name": "Хранитель Хаоса",
+      "desc": "Победили Стража Изумрудов."
+    },
+    "first_travel": {
+      "name": "Путешественник",
+      "desc": "Совершили первое путешествие между городами."
+    },
+    "road_fighter": {
+      "name": "Дорожный боец",
+      "desc": "Отбились от нападения на дороге."
+    }
+  },
+  "levelUp": {
+    "points": 3,
+    "statCost": 2,
+    "statCap": 0,
+    "upgradeCap": 2,
+    "learnedBase": 2,
+    "learnedEvery": 3,
+    "note": "points — очков расы за уровень; statCost — цена +1 к характеристике; statCap — предел базовой характеристики (0 = без предела: качать можно бесконечно, были бы очки); upgradeCap — на сколько ступеней выше максимума механики можно прокачать навык; лимит выученных навыков = learnedBase + floor(уровень / learnedEvery)"
+  },
+  "itemGen": {
+    "maxValue": 30,
+    "feeFrac": 3,
+    "cooldownSec": 60,
+    "priceMul": 3,
+    "sellFrac": 0.4,
+    "note": "maxValue — потолок «силы» предмета от ИИ для игрока; feeFrac — доля цены, которую игрок платит золотом за создание"
+  },
+  "race": {
+    "cap": 16,
+    "note": "cap — максимум очков расы; разница между cap и потраченным можно забрать свободными очками (один раз)"
+  },
+  "professions": {
+    "minLevel": 5,
+    "changeFee": 200
+  },
+  "town": {
+    "innBase": 10,
+    "innPerLevel": 3,
+    "sellCap": 1.6
+  }
+}

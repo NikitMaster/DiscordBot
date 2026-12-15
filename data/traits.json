@@ -1,0 +1,165 @@
+{
+  "sturdy": {
+    "name": "Выносливый",
+    "desc": "Крепкое здоровье: +6 к максимуму здоровья.",
+    "pool": "human",
+    "mods": {
+      "maxHp": 6
+    }
+  },
+  "sharp_eyes": {
+    "name": "Зоркий глаз",
+    "desc": "Меткость +5.",
+    "pool": "human",
+    "mods": {
+      "accuracy": 5
+    }
+  },
+  "lucky": {
+    "name": "Везунчик",
+    "desc": "Шанс добычи +10%, шанс крита +2%.",
+    "pool": "human",
+    "mods": {
+      "loot": 10,
+      "crit": 2
+    }
+  },
+  "silver_tongue": {
+    "name": "Серебряный язык",
+    "desc": "Харизма +1, золото с добычи +15%.",
+    "pool": "human",
+    "stats": {
+      "cha": 1
+    },
+    "mods": {
+      "goldBonus": 15
+    }
+  },
+  "tough_skin": {
+    "name": "Толстая кожа",
+    "desc": "Броня +1.",
+    "pool": "human",
+    "mods": {
+      "armor": 1
+    }
+  },
+  "nimble": {
+    "name": "Проворный",
+    "desc": "Ловкость +1, уклонение +3.",
+    "pool": "human",
+    "stats": {
+      "dex": 1
+    },
+    "mods": {
+      "evasion": 3
+    }
+  },
+  "strong_back": {
+    "name": "Крепкая спина",
+    "desc": "Сила +1, урон +1.",
+    "pool": "human",
+    "stats": {
+      "str": 1
+    },
+    "mods": {
+      "dmgFlat": 1
+    }
+  },
+  "scholar": {
+    "name": "Начитанный",
+    "desc": "Интеллект +1, мана +4.",
+    "pool": "human",
+    "stats": {
+      "int": 1
+    },
+    "mods": {
+      "maxMana": 4
+    }
+  },
+  "survivor": {
+    "name": "Выживальщик",
+    "desc": "Регенерация в бою: лечит каждый ваш ход (только в бою).",
+    "pool": "human",
+    "mods": {
+      "combatRegen": 1
+    }
+  },
+  "second_wind": {
+    "name": "Второе дыхание",
+    "desc": "Выносливость +6.",
+    "pool": "human",
+    "mods": {
+      "maxStamina": 6
+    }
+  },
+  "keen_mind": {
+    "name": "Острый ум",
+    "desc": "Мудрость +1: лучше сопротивление эффектам и шанс крита.",
+    "pool": "human",
+    "stats": {
+      "wis": 1
+    }
+  },
+  "adrenaline": {
+    "name": "Адреналин",
+    "desc": "Шанс второго хода +6%.",
+    "pool": "human",
+    "mods": {
+      "extraTurn": 6
+    }
+  },
+  "duelist": {
+    "name": "Дуэлянт",
+    "desc": "Шанс крита +6%, меткость +2.",
+    "pool": "human",
+    "mods": {
+      "crit": 6,
+      "accuracy": 2
+    }
+  },
+  "resolve": {
+    "name": "Стойкость",
+    "desc": "Входящий урон снижен на 10%.",
+    "pool": "human",
+    "mods": {
+      "resist": 10
+    }
+  },
+  "scavenger": {
+    "name": "Мародёр",
+    "desc": "Шанс добычи +8%, золото +10%.",
+    "pool": "human",
+    "mods": {
+      "loot": 8,
+      "goldBonus": 10
+    }
+  },
+  "perseverance": {
+    "name": "Упорство",
+    "desc": "Телосложение +1, здоровье +3.",
+    "pool": "human",
+    "stats": {
+      "con": 1
+    },
+    "mods": {
+      "maxHp": 3
+    }
+  },
+  "quick_learner": {
+    "name": "Быстро учится",
+    "desc": "Опыт за победы +10%.",
+    "pool": "human",
+    "mods": {
+      "xpBonus": 10
+    }
+  },
+  "iron_grip": {
+    "name": "Железная хватка",
+    "desc": "Урон +2, но выносливость -2.",
+    "pool": "human",
+    "mods": {
+      "dmgFlat": 2,
+      "maxStamina": -2
+    }
+  }
+}

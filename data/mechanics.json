@@ -1,0 +1,339 @@
+{
+  "flavor": {
+    "label": "Особенность",
+    "cost": 1,
+    "max": 1,
+    "res": "stamina",
+    "desc": "Мелкие полезные бонусы за ступень: меткость +2, инициатива +1, шанс добычи +3%. Для сюжетных навыков без особой механики.",
+    "passive": {
+      "accuracy": 2,
+      "initiative": 1,
+      "loot": 3
+    },
+    "active": []
+  },
+  "darkvision": {
+    "label": "Тёмное зрение",
+    "cost": 2,
+    "max": 1,
+    "res": "stamina",
+    "desc": "Игнорирует штраф тёмных комнат и повышает меткость на +5 за ступень.",
+    "passive": {
+      "darkvision": 1,
+      "accuracy": 5
+    },
+    "active": []
+  },
+  "speed": {
+    "label": "Скорость",
+    "cost": 1,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Шанс второго хода, уклонение и инициатива. Активный: ускорение на 3 хода.",
+    "passive": {
+      "extraTurn": 8,
+      "evasion": 2,
+      "initiative": 2
+    },
+    "active": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "haste",
+        "turns": 3
+      }
+    ]
+  },
+  "natural_armor": {
+    "label": "Природная броня",
+    "cost": 2,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Плоская защита от физических ударов. Активный: защитная стойка на 3 хода.",
+    "passive": {
+      "armor": 1
+    },
+    "active": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "guard",
+        "turns": 3
+      }
+    ]
+  },
+  "resist": {
+    "label": "Сопротивление урону",
+    "cost": 2,
+    "max": 1,
+    "res": "mana",
+    "desc": "Снижает весь входящий урон. Активный: оберег на 3 хода.",
+    "passive": {
+      "resist": 15
+    },
+    "active": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "ward",
+        "turns": 3
+      }
+    ]
+  },
+  "skill_bonus": {
+    "label": "Бонус к проверкам",
+    "cost": 2,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Меткость. Активный: сосредоточение (меткость и крит) на 3 хода.",
+    "passive": {
+      "accuracy": 5
+    },
+    "active": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "focus",
+        "turns": 3
+      }
+    ]
+  },
+  "minor_magic": {
+    "label": "Малая магия",
+    "cost": 2,
+    "max": 2,
+    "res": "mana",
+    "desc": "Сила магии. Активный: магический снаряд (урон от Интеллекта, игнорирует броню).",
+    "passive": {
+      "magicPower": 1
+    },
+    "active": [
+      {
+        "type": "damage",
+        "school": "magic",
+        "stat": "int",
+        "base": 2,
+        "perPower": 2
+      }
+    ]
+  },
+  "regen": {
+    "label": "Регенерация (только в бою)",
+    "cost": 3,
+    "max": 1,
+    "res": "stamina",
+    "desc": "Лечит в бою каждый ваш ход. Вне боя не работает: там действует только медленное естественное восстановление. Активный: исцеление и эффект «Регенерация».",
+    "passive": {
+      "combatRegen": 1
+    },
+    "active": [
+      {
+        "type": "heal",
+        "base": 3,
+        "perPower": 2,
+        "stat": "con"
+      },
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "regen",
+        "turns": 3
+      }
+    ]
+  },
+  "flight": {
+    "label": "Полёт",
+    "cost": 4,
+    "max": 1,
+    "res": "mana",
+    "desc": "Уклонение. Активный: взлёт, резкий рост уклонения на 2 хода.",
+    "passive": {
+      "evasion": 5
+    },
+    "active": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "airborne",
+        "turns": 2
+      }
+    ]
+  },
+  "stat_boost": {
+    "label": "Усиление характеристики",
+    "cost": 2,
+    "max": 2,
+    "res": "stamina",
+    "desc": "+1 к выбранной характеристике за ступень силы (поле stat в навыке).",
+    "passive": {},
+    "active": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "focus",
+        "turns": 2
+      }
+    ]
+  },
+  "strike": {
+    "label": "Мощный удар",
+    "cost": 2,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Урон. Активный: удар оружием с бонусом к урону.",
+    "passive": {
+      "dmgFlat": 1
+    },
+    "active": [
+      {
+        "type": "damage",
+        "school": "physical",
+        "weapon": true,
+        "perPower": 2
+      }
+    ]
+  },
+  "crit_up": {
+    "label": "Критический удар",
+    "cost": 2,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Шанс критического удара. Активный: боевой азарт (крит и меткость).",
+    "passive": {
+      "crit": 5
+    },
+    "active": [
+      {
+        "type": "effect",
+        "target": "self",
+        "effect": "focus",
+        "turns": 3
+      }
+    ]
+  },
+  "venom": {
+    "label": "Яд",
+    "cost": 2,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Активный: укол с отравлением цели.",
+    "passive": {},
+    "active": [
+      {
+        "type": "damage",
+        "school": "physical",
+        "weapon": true,
+        "perPower": 0,
+        "apply": {
+          "effect": "poison",
+          "chance": 75,
+          "turns": 4
+        }
+      }
+    ]
+  },
+  "healing": {
+    "label": "Исцеление",
+    "cost": 3,
+    "max": 2,
+    "res": "mana",
+    "desc": "Активный: мгновенное лечение (зависит от Мудрости).",
+    "passive": {
+      "combatRegen": 1
+    },
+    "active": [
+      {
+        "type": "heal",
+        "base": 5,
+        "perPower": 4,
+        "stat": "wis"
+      }
+    ]
+  },
+  "lifesteal": {
+    "label": "Вампиризм",
+    "cost": 3,
+    "max": 1,
+    "res": "stamina",
+    "desc": "Возвращает часть нанесённого урона в здоровье. Активный: удар с похищением жизни.",
+    "passive": {
+      "lifesteal": 25
+    },
+    "active": [
+      {
+        "type": "damage",
+        "school": "physical",
+        "weapon": true,
+        "perPower": 1,
+        "drain": 0.5
+      }
+    ]
+  },
+  "loot_luck": {
+    "label": "Удача добычи",
+    "cost": 1,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Повышает шанс выпадения добычи.",
+    "passive": {
+      "loot": 6
+    },
+    "active": []
+  },
+  "stun": {
+    "label": "Оглушение",
+    "cost": 3,
+    "max": 1,
+    "res": "stamina",
+    "desc": "Активный: удар с шансом оглушить цель на ход.",
+    "passive": {},
+    "active": [
+      {
+        "type": "damage",
+        "school": "physical",
+        "weapon": true,
+        "perPower": 0,
+        "apply": {
+          "effect": "stun",
+          "chance": 55,
+          "turns": 1
+        }
+      }
+    ]
+  },
+  "melee_mastery": {
+    "label": "Мастерство ближнего боя",
+    "cost": 1,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Урон оружием +1 и меткость +1 за ступень.",
+    "passive": {
+      "dmgFlat": 1,
+      "accuracy": 1
+    },
+    "active": []
+  },
+  "lore": {
+    "label": "Знания",
+    "cost": 1,
+    "max": 2,
+    "res": "mana",
+    "desc": "Опыт за победы +6% за ступень.",
+    "passive": {
+      "xpBonus": 6
+    },
+    "active": []
+  },
+  "tracking": {
+    "label": "Следопытство",
+    "cost": 1,
+    "max": 2,
+    "res": "stamina",
+    "desc": "Инициатива +2 и шанс добычи +4% за ступень.",
+    "passive": {
+      "initiative": 2,
+      "loot": 4
+    },
+    "active": []
+  }
+}
